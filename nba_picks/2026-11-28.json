@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 14.0,
    "why": "19+ points. Model has him at 24.9 tonight. Cleared 19 in 9 of his last 10 and 17 of his last 20. CHI gives up 8 percent more points than average to his position. Teammates out: Quenton Jackson, Tyrese Haliburton. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 7.0,
    "why": "6+ rebounds. Model has him at 8.8 tonight. Cleared 6 in 9 of his last 10 and 19 of his last 20. WSH gives up 12 percent more rebounds than average to his position. Teammates out: Paolo Banchero, Anthony Black. Spread is 6.5, so some blowout risk."
   },
   {
@@ -145,8 +145,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 4.0,
    "why": "5+ rebounds. Model has him at 6.8 tonight. Cleared 5 in 10 of his last 10 and 16 of his last 20. WSH gives up 10 percent more rebounds than average to his position. Teammates out: Paolo Banchero, Anthony Black. Spread is 6.5, so some blowout risk."
   },
   {
@@ -194,8 +194,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 19.0,
    "why": "22+ pts+reb+ast. Model has him at 27.3 tonight. Cleared 22 in 8 of his last 10 and 17 of his last 20. CHI gives up 3 percent more pts+reb+ast than average to his position. Teammates out: Quenton Jackson, Tyrese Haliburton. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -245,8 +245,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 27.0,
    "why": "14+ points. Model has him at 19.0 tonight. Cleared 14 in 8 of his last 10 and 15 of his last 20. BKN gives up 4 percent more points than average to his position. Teammates out: Kon Knueppel, Grayson Allen, Dennis Schroder. Spread is 6.5, so some blowout risk."
   }
  ]
