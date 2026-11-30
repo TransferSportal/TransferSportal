@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 11.0,
    "why": "9+ rebounds. Model has him at 13.3 tonight. Cleared 9 in 10 of his last 10 and 20 of his last 20. ATL gives up 9 percent more rebounds than average to his position. Teammates out: Andre Drummond. Spread is 9.4, so some blowout risk."
   },
   {
@@ -95,8 +95,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 19.0,
    "why": "22+ pts+reb+ast. Model has him at 28.4 tonight. Cleared 22 in 8 of his last 10 and 17 of his last 20. GS gives up 4 percent more pts+reb+ast than average to his position. Teammates out: Jordan Miller. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -143,8 +143,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 8.0,
    "why": "5+ rebounds. Model has him at 7.0 tonight. Cleared 5 in 10 of his last 10 and 16 of his last 19. LAC gives up 1 percent more rebounds than average to his position. Teammates out: Moses Moody. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -194,8 +194,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 3.0,
    "why": "2+ threes. Model has him at 2.8 tonight. Cleared 2 in 10 of his last 10 and 15 of his last 20. DET gives up 1 percent more threes than average to his position. Teammates out: Paolo Banchero. Back to back, so watch the minutes. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -240,8 +240,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 40.0,
    "why": "25+ pts+reb+ast. Model has him at 31.3 tonight. Cleared 25 in 8 of his last 10 and 15 of his last 20. PHX gives up 0 percent more pts+reb+ast than average to his position. Close game, 4.5 points either way, so he should play to the end."
   }
  ]
