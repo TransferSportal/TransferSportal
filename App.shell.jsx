@@ -1,4 +1,4 @@
-// ============ Shell: two main tabs (NFL, NBA), one sidebar under each ============
+// ============ Shell: slide-out menu, home page, one content column ============
 function SegBar({ items, v, set }) {
   return (
     <div className="seg">
@@ -77,73 +77,190 @@ function DailyBoard({ DATA, meta, go }) {
           {hist ? hist.picks.map((c, i) => (
             <div className="dbRow" key={i}><b>{c.name}</b><span className="dbNote">{c.side} {c.line} {c.stat}{c.actual != null ? ' · got ' + c.actual : ''}</span><span className={'dbRes ' + (c.result || '')}>{res(c.result)}</span></div>
           )) : <div className="dbNote">Nothing graded yet.</div>}
-          {P.record ? <div className="dbNote" style={{ marginTop: 8 }}>Record {P.record.w}-{P.record.l}{P.record.v ? '-' + P.record.v : ''}. Lines are the model's own, not sportsbook lines.</div> : null}
+          {P.record ? <div className="dbNote" style={{ marginTop: 8 }}>All graded picks: {P.record.w}-{P.record.l}{P.record.v ? '-' + P.record.v : ''}. This mixes sportsbook lines and the model's own lines. The home page shows each one.</div> : null}
         </div>
       </div>
     </section>
   );
 }
+const SPORT_NAME = { nfl: 'NFL', nba: 'NBA', ncaa: 'NCAAB' };
+// One entry per feature. nfl / nba / ncaa is the view that entry opens for that sport.
+const NAV = [
+  ['Models', [
+    { label: 'NBA Best 5', nba: 'picks', blurb: 'Up to five overs a day, locked after the 4 PM Eastern injury check.' },
+    { label: 'NFL daily board', nfl: 'today', blurb: 'Injury watch, top touchdown chances and the latest NBA results.' },
+    { label: 'Anytime touchdown', nfl: 'board', blurb: "Each player's modeled chance to score this week." },
+    { label: 'The Card', nfl: 'card', blurb: 'The locked weekly NFL picks and how they graded.' },
+    { label: 'Best Bets', nfl: 'best', blurb: 'The highest ranked NFL model edges.' },
+    { label: 'Game picks', nfl: 'preds', nba: 'gpred', blurb: 'Moneyline and spread projections.' },
+    { label: 'College basketball', ncaa: 'ncaa', blurb: 'Projections for Top 25 games.' },
+  ]],
+  ['Tools', [
+    { label: 'Player Research Center', nfl: 'research', nba: 'research', blurb: "Check a player's line against recent games and the matchup." },
+    { label: 'Matchups', nfl: 'slides', nba: 'matchups', blurb: 'Projected scores and key player matchups.' },
+    { label: 'Defense vs Position', nfl: 'dvp', nba: 'dvp', blurb: 'What each defense gives up by position.' },
+    { label: 'NBA player list', nba: 'all', blurb: 'Projections for the top 100 players.' },
+    { label: 'NFL stats', nfl: 'stats:matchups', subs: [['stats:matchups', 'Matchup table'], ['stats:games', 'Games'], ['stats:team', 'Teams'], ['stats:players', 'Players']], blurb: 'Matchup, game, team and player tables.' },
+    { label: 'Parlay builder', nfl: 'tools:pairs', blurb: 'Put NFL player props together.' },
+    { label: 'Cheatsheets', nfl: 'tools:sheets', blurb: 'NFL prop trends in one place.' },
+    { label: 'Full board and prices', nfl: 'tools:full', blurb: 'Every player with the model next to the price.' },
+    { label: 'Injuries and news', nfl: 'news', nba: 'news', subs: [['news', 'News'], ['inj', 'Injury list']], blurb: 'The latest player status flags.' },
+    { label: 'Calculators', nfl: 'calc', blurb: 'Odds, expected value, no-vig, parlay and round robin.' },
+  ]],
+  ['Bankroll', [
+    { label: 'Bet tracker', nfl: 'bank', blurb: 'Stake, odds and profit on logged bets.' },
+    { label: 'My game picks', nfl: 'mine', blurb: 'Saved game picks next to the model.' },
+    { label: 'NBA pick record', nba: 'record', blurb: 'Every graded NBA Best 5 pick.' },
+  ]],
+  ['Learn', [
+    { label: 'How it works', nfl: 'learn', blurb: 'How picks are made, plus a betting glossary.' },
+    { label: 'About the NFL model', nfl: 'about', blurb: 'Testing notes and the live record.' },
+  ]],
+];
+// Pages that are the same in every sport carry no sport switch or sport label.
+const ANY_SPORT = ['calc', 'bank', 'learn'];
+const navSports = it => ['nfl', 'nba', 'ncaa'].filter(s => it[s]);
+const SHELL_CSS = `
+.tsBar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(10,14,20,.82);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}
+.tsBurger{appearance:none;width:44px;height:44px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer}
+.tsBurger i{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink)}
+.tsLogo{appearance:none;border:none;background:none;padding:0;display:flex;align-items:center;gap:10px;color:var(--ink);font:800 17px var(--ui);cursor:pointer}
+.tsLogo img{width:30px;height:30px;border-radius:7px}
+.tsCrumb{margin-left:auto;font-size:12px;color:var(--ink2);text-align:right;min-width:0}
+.tsScrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.6)}
+.tsDrawer{position:fixed;top:0;bottom:0;left:0;z-index:41;width:min(320px,86vw);overflow-y:auto;background:#0b0f16;border-right:1px solid var(--line);padding:calc(env(safe-area-inset-top,0px) + 12px) 14px calc(env(safe-area-inset-bottom,0px) + 24px) max(14px,env(safe-area-inset-left,0px))}
+.tsDrawer h6{margin:18px 8px 6px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink2)}
+.tsDrawer button{appearance:none;display:block;width:100%;text-align:left;border:none;background:none;color:var(--ink);font:500 15px var(--ui);padding:11px 10px;border-radius:10px;cursor:pointer}
+.tsDrawer button:hover{background:var(--raise)}
+.tsDrawer button.on{background:var(--posBg);color:var(--pos);font-weight:600}
+.tsDrawer button.tsClose{width:auto;margin-left:auto;font-size:13px;color:var(--ink2);border:1px solid var(--line)}
+.tsBar button:focus-visible,.tsDrawer button:focus-visible,.hm button:focus-visible{outline:2px solid var(--pos);outline-offset:2px}
+body .tsFrame .bd{display:block}
+.tsPageNav{display:flex;flex-wrap:wrap;gap:0 10px}
+.tsLegal{margin-top:28px;padding-top:12px;border-top:1px solid var(--line2);font-size:11.5px;color:var(--ink3);line-height:1.6}
+.hm{max-width:980px;margin:0 auto}
+.hmHero{padding:26px 0 30px}
+.hmHero h1{margin:0 0 14px;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;font-size:clamp(46px,9vw,78px);line-height:.98;color:#f6f1e7;text-wrap:balance}
+.hmHero p{margin:0 0 20px;max-width:56ch;font-size:16px;line-height:1.6;color:var(--ink2)}
+.hmCta{display:flex;flex-wrap:wrap;gap:10px}
+.hmCta button{appearance:none;font:600 14px var(--ui);padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.hmCta button.go{background:var(--pos);border-color:var(--pos);color:#04120b}
+.hm h2{margin:30px 0 4px;font-size:21px}
+.hm .lead{margin:0 0 12px;font-size:14px;line-height:1.6;color:var(--ink2);max-width:62ch}
+.hmGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.hmGrid button{appearance:none;display:flex;flex-direction:column;gap:5px;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;font-family:var(--ui)}
+.hmGrid button:hover{border-color:var(--posLine);background:var(--raise)}
+.hmGrid b{font-size:15px}
+.hmGrid span{font-size:13px;line-height:1.5;color:var(--ink2)}
+.hmRec{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.hmRec div{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.hmRec b{display:block;font:500 28px var(--num);margin:6px 0 4px}
+.hmRec span{font-size:12.5px;line-height:1.5;color:var(--ink2)}
+`;
+const wl = r => r && r.w + r.l ? { rec: r.w + '-' + r.l, pct: (r.w / (r.w + r.l) * 100).toFixed(1) + '%' } : null;
+function HomePage({ DATA, meta, openItem, show }) {
+  const R = (DATA.nba_picks || {}).record || {};
+  const src = R.by_line_src || {};
+  const book = wl(src.book), own = wl(src.model);
+  const lr = meta.live_record && meta.live_record.totals;
+  const intro = {
+    Models: 'Picks and projections built from player and team stats.',
+    Tools: 'Research a player or matchup yourself.',
+    Bankroll: 'Track what was bet and how it turned out.',
+    Learn: 'See how the numbers are made.',
+  };
+  return (
+    <div className="hm">
+      <div className="hmHero">
+        <h1>Player projections you can check</h1>
+        <p>TransferSportal puts NFL and NBA models, matchup research and bet tracking in one place. The main pick cards are graded, wins and losses both.</p>
+        <div className="hmCta">
+          <button className="go" onClick={() => show('nba', 'picks')}>See today's NBA Best 5</button>
+          <button onClick={() => show('nfl', 'board')}>Open the touchdown board</button>
+        </div>
+      </div>
+      {(book || own || (lr && lr.top12_of)) ? (<>
+        <h2>The record so far</h2>
+        <p className="lead">Sportsbook lines and model lines are counted separately, because they are different tests. At -110 odds, a bet has to win 52.4% of the time to break even.</p>
+        <div className="hmRec">
+          {book ? <div><span>NBA, sportsbook lines</span><b>{book.rec}</b><span>{book.pct} won. This is the test against a real market.</span></div> : null}
+          {own ? <div><span>NBA, model's own lines</span><b>{own.rec}</b><span>{own.pct} won. The model set these numbers, so this does not show an edge over a sportsbook.</span></div> : null}
+          {lr && lr.top12_of ? <div><span>NFL top 12 touchdown picks</span><b>{lr.top12}/{lr.top12_of}</b><span>Players who scored, graded week by week. This does not measure profit.</span></div> : null}
+        </div>
+      </>) : null}
+      {NAV.map(([group, items]) => (
+        <React.Fragment key={group}>
+          <h2>{group}</h2>
+          <p className="lead">{intro[group]}</p>
+          <div className="hmGrid">
+            {items.map(it => <button key={it.label} onClick={() => openItem(it)}><b>{it.label}</b><span>{it.blurb}</span></button>)}
+          </div>
+        </React.Fragment>
+      ))}
+    </div>
+  );
+}
 function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
+  const [home, setHome] = useState(true);
+  const [menu, setMenu] = useState(false);
   const [top, setTop] = useState('nfl');
   const [sec, setSec] = useState('today');
-  const [stats, setStats] = useState('games');
+  const [stats, setStats] = useState('matchups');
   const [tools, setTools] = useState('sheets');
   const [nsec, setNsec] = useState('picks');
-  const lr = meta.live_record && meta.live_record.totals;
-  const P = DATA.nba_picks;
-  const rec = P && P.record && (P.record.w + P.record.l) ? P.record.w + '-' + P.record.l : null;
-  const nflSecs = [['today', 'Daily board'], ['board', 'Anytime TD'], ['card', 'The Card'], ['stats', 'Games & Stats'], ['tools', 'Tools'], ['inj', 'Injuries'], ['about', 'About the model'], ['preds', 'Game picks (ML & spread)']];
-  const nbaSecs = [['picks', 'Best 5 today'], ['record', 'Pick record' + (rec ? ' · ' + rec : '')], ['all', 'All 100 players'], ['gpred', 'Game picks (ML & spread)']];
-  const secs = top === 'nfl' ? nflSecs : nbaSecs;
-  const cur = top === 'nfl' ? sec : nsec;
-  const setCur = top === 'nfl' ? setSec : setNsec;
-  const GRP = top === 'ncaa' ? [['Games', [['ncaa', 'Top 25 games']]]] : top === 'nfl' ? [
-    ['Today', [['today', 'Daily board']]],
-    ['Picks', [['best', 'Best Bets'], ['board', 'Anytime TD'], ['card', 'The Card'], ['preds', 'Game picks (ML & spread)'], ['mine', 'My game picks']]],
-    ['Games', [['slides', 'Matchups'], ['stats:matchups', 'Matchup table'], ['stats:games', 'Game stats'], ['dvp', 'Defense vs Position'], ['stats:team', 'Team stats']]],
-    ['Players', [['research', 'Research Center'], ['stats:players', 'Player stats'], ['tools:sheets', 'Cheatsheets'], ['tools:pairs', 'Parlay builder'], ['tools:full', 'Full board + prices']]],
-    ['News', [['news', 'Injuries & news'], ['inj', 'Injuries']]],
-    ['Bankroll', [['bank', 'Bankroll']]],
-    ['Toolbox', [['calc', 'Calculators'], ['learn', 'How it works']]],
-    ['About', [['about', 'About the model']]],
-  ] : [
-    ['Picks', [['picks', 'Best 5 today'], ['record', 'Pick record' + (rec ? ' · ' + rec : '')], ['gpred', 'Game picks (ML & spread)']]],
-    ['Games', [['matchups', 'Matchups'], ['dvp', 'Defense vs Position']]],
-    ['Players', [['research', 'Research Center'], ['all', 'All 100 players']]],
-    ['News', [['news', 'Injuries & news']]],
-    ['Bankroll', [['bank', 'Bankroll']]],
-    ['Toolbox', [['calc', 'Calculators'], ['learn', 'How it works']]],
-  ];
   const curKey = top === 'nfl' ? (sec === 'stats' ? 'stats:' + stats : sec === 'tools' ? 'tools:' + tools : sec) : top === 'ncaa' ? 'ncaa' : nsec;
-  const goKey = k => { if (top === 'ncaa') return; if (top === 'nba') { setNsec(k); return; } const [a, b] = k.split(':'); setSec(a); if (a === 'stats') setStats(b); if (a === 'tools') setTools(b); };
-  const grp = GRP.find(g => g[1].some(x => x[0] === curKey)) || GRP[0];
+  const ALL = NAV.reduce((a, g) => a.concat(g[1]), []);
+  const item = home ? null : ALL.find(it => it[top] === curKey || (top === 'nfl' && it.subs && it.subs.some(x => x[0] === curKey)));
+  const toTop = () => { try { window.scrollTo(0, 0); } catch (e) {} };
+  const show = (sport, key) => {
+    setHome(false); setMenu(false); setTop(sport);
+    if (sport === 'nba') setNsec(key);
+    if (sport === 'nfl') { const [a, b] = key.split(':'); setSec(a); if (a === 'stats') setStats(b); if (a === 'tools') setTools(b); }
+    toTop();
+  };
+  const openItem = it => { const s = it[top] ? top : navSports(it)[0]; show(s, it[s]); };
+  const goHome = () => { setHome(true); setMenu(false); toTop(); };
+  useEffect(() => {
+    const esc = e => { if (e.key === 'Escape') setMenu(false); };
+    window.addEventListener('keydown', esc);
+    return () => window.removeEventListener('keydown', esc);
+  }, []);
+  const subs = item && item.subs && top === 'nfl' ? item.subs : null;
+  const sports = item ? navSports(item) : [];
   return (
     <>
       <style>{BOARD_CSS}</style>
-      <div className="tsTop">
-        <div className="brand"><img src={LOGO} alt="" />TransferSportal</div>
-        <div className="main">
-          <button className={top === 'nfl' ? 'on' : ''} onClick={() => setTop('nfl')}>NFL</button>
-          <button className={top === 'nba' ? 'on' : ''} onClick={() => setTop('nba')}>NBA</button>
-          <button className={top === 'ncaa' ? 'on' : ''} onClick={() => setTop('ncaa')}>NCAAB</button>
-        </div>
-        <div className="stat">
-          {top === 'nfl'
-            ? <>{lr && lr.top12_of ? <>Live top 12: <b>{lr.top12}/{lr.top12_of}</b> · </> : null}Through week {meta.weeks_played}</>
-            : top === 'ncaa' ? <>AP Top 25 · {((DATA.ncaa && DATA.ncaa.games) || []).length} games on the board</>
-            : <>{rec ? <>Best 5 record: <b>{rec}</b> · </> : null}ESPN data</>}
-        </div>
+      <style>{SHELL_CSS}</style>
+      <div className="tsBar">
+        <button className="tsBurger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}><i /><i /><i /></button>
+        <button className="tsLogo" onClick={goHome}><img src={LOGO} alt="" />TransferSportal</button>
+        {item ? <div className="tsCrumb">{ANY_SPORT.indexOf(curKey) < 0 ? SPORT_NAME[top] + ' · ' : ''}{item.label}</div> : null}
       </div>
+      {menu ? (<>
+        <div className="tsScrim" onClick={() => setMenu(false)} />
+        <nav className="tsDrawer" aria-label="Menu">
+          <button className="tsClose" onClick={() => setMenu(false)}>Close</button>
+          <button className={home ? 'on' : ''} onClick={goHome}>Home</button>
+          {NAV.map(([group, items]) => (
+            <React.Fragment key={group}>
+              <h6>{group}</h6>
+              {items.map(it => <button key={it.label} className={item === it ? 'on' : ''} onClick={() => openItem(it)}>{it.label}</button>)}
+            </React.Fragment>
+          ))}
+        </nav>
+      </>) : null}
       <div className="tsFrame">
         <div className="bd">
-          <aside className="sb">
-            <h6>{top === 'nfl' ? 'NFL · ' + (meta.predict_week || '') : top === 'ncaa' ? 'NCAA basketball' : 'NBA'}</h6>
-            {GRP.map(([name, items]) => <button key={name} className={grp[0] === name ? 'on' : ''} onClick={() => goKey(items[0][0])}>{name}</button>)}
-            <div className="live">{meta.generated}<br />Model estimates, not guarantees</div>
-          </aside>
           <div className="mn">
-            {grp[1].length > 1 && <SegBar v={curKey} set={goKey} items={grp[1]} />}
-            {top === 'nfl' && sec === 'today' && <DailyBoard DATA={DATA} meta={meta} go={setTop} />}
+            {home ? <HomePage DATA={DATA} meta={meta} openItem={openItem} show={show} /> : null}
+            {sports.length > 1 || subs ? (
+              <div className="tsPageNav">
+                {sports.length > 1 ? <SegBar v={top} set={s => show(s, item[s])} items={sports.map(s => [s, SPORT_NAME[s]])} /> : null}
+                {subs ? <SegBar v={curKey} set={k => show('nfl', k)} items={subs} /> : null}
+              </div>
+            ) : null}
+            {!home && (<>
+            {top === 'nfl' && sec === 'today' && <DailyBoard DATA={DATA} meta={meta} go={s => show(s, 'picks')} />}
             {top === 'nfl' && sec === 'board' && <BoardTab DATA={DATA} />}
             {top === 'nfl' && sec === 'card' && <CardTab DATA={DATA} />}
             {top === 'nfl' && sec === 'stats' && (<>
@@ -169,6 +286,8 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
             {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'calc' && <Calculators />}
             {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'learn' && <HowItWorks />}
             {top === 'ncaa' && <NcaaTab DATA={DATA} />}
+            </>)}
+            <div className="tsLegal">{String(meta.generated || '').replace(/^u/, 'U')}. Model estimates, not guarantees. If gambling stops being fun, call 1-800-GAMBLER.</div>
           </div>
         </div>
       </div>
