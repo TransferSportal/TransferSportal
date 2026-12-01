@@ -104,6 +104,7 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
     ['Players', [['research', 'Research Center'], ['stats:players', 'Player stats'], ['tools:sheets', 'Cheatsheets'], ['tools:pairs', 'Parlay builder'], ['tools:full', 'Full board + prices']]],
     ['News', [['news', 'Injuries & news'], ['inj', 'Injuries']]],
     ['Bankroll', [['bank', 'Bankroll']]],
+    ['Toolbox', [['calc', 'Calculators'], ['learn', 'How it works']]],
     ['About', [['about', 'About the model']]],
   ] : [
     ['Picks', [['picks', 'Best 5 today'], ['record', 'Pick record' + (rec ? ' · ' + rec : '')], ['gpred', 'Game picks (ML & spread)']]],
@@ -111,6 +112,7 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
     ['Players', [['research', 'Research Center'], ['all', 'All 100 players']]],
     ['News', [['news', 'Injuries & news']]],
     ['Bankroll', [['bank', 'Bankroll']]],
+    ['Toolbox', [['calc', 'Calculators'], ['learn', 'How it works']]],
   ];
   const curKey = top === 'nfl' ? (sec === 'stats' ? 'stats:' + stats : sec === 'tools' ? 'tools:' + tools : sec) : top === 'ncaa' ? 'ncaa' : nsec;
   const goKey = k => { if (top === 'ncaa') return; if (top === 'nba') { setNsec(k); return; } const [a, b] = k.split(':'); setSec(a); if (a === 'stats') setStats(b); if (a === 'tools') setTools(b); };
@@ -164,6 +166,8 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
             {top === 'nfl' && sec === 'about' && <Notes meta={meta} />}
             {top === 'nfl' && sec === 'preds' && <GamePreds sport="nfl" DATA={DATA} />}
             {top === 'nba' && <NbaTab DATA={DATA} view={nsec} noBar />}
+            {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'calc' && <Calculators />}
+            {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'learn' && <HowItWorks />}
             {top === 'ncaa' && <NcaaTab DATA={DATA} />}
           </div>
         </div>
