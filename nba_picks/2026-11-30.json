@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 2.0,
    "why": "2+ threes. Model has him at 2.5 tonight. Cleared 2 in 8 of his last 10 and 15 of his last 20. WSH gives up 23 percent more threes than average to his position. Teammates out: Kon Knueppel, Dennis Schroder. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 7.0,
    "why": "8+ rebounds. Model has him at 11.6 tonight. Cleared 8 in 9 of his last 10 and 16 of his last 20. WSH gives up 10 percent more rebounds than average to his position. Teammates out: Kon Knueppel, Dennis Schroder. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -142,8 +142,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 2.0,
    "why": "2+ threes. Model has him at 2.8 tonight. Cleared 2 in 9 of his last 10 and 17 of his last 19. NO gives up 9 percent more threes than average to his position. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -188,8 +188,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 7.0,
    "why": "9+ rebounds. Model has him at 13.1 tonight. Cleared 9 in 9 of his last 10 and 17 of his last 20. NO gives up 6 percent more rebounds than average to his position. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -238,8 +238,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 27.0,
    "why": "15+ points. Model has him at 20.2 tonight. Cleared 15 in 8 of his last 10 and 14 of his last 20. MIL gives up 5 percent more points than average to his position. Teammates out: Victor Wembanyama, Dylan Harper. Back to back, so watch the minutes. Spread is 8.5, so some blowout risk."
   }
  ]
