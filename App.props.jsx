@@ -508,7 +508,7 @@ function ProbBar({ v, hit }) {
 
 // What the card said before kickoff, next to who scored. Read from the graded record, never recomputed.
 function ReceiptsView({ R }) {
-  const weeks = (R && R.weeks || []).filter(w => w.td15 && w.td15.picks && w.td15.picks.length);
+  const weeks = (R && R.weeks || []).filter(w => w.td15 && w.td15.picks && w.td15.picks.length).slice().sort((a, b) => a.week - b.week);
   const [wk, setWk] = useState(weeks.length ? weeks[weeks.length - 1].week : null);
   const [pos, setPos] = useState('All');
   if (!weeks.length) return <div className="empty">No graded weeks yet. Receipts appear once a locked card's games are final.</div>;
