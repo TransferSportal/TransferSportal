@@ -122,15 +122,16 @@ function ndvpOrd(n) {
 }
 
 const NDVP_CARD_CSS = `
-.ndWrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin-top:14px}
+.ndWrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin-top:18px}
+.dvp .dvpWk{margin:4px 0 14px}
 .ndGame{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px 14px 10px}
-.ndHead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:2px 2px 12px;border-bottom:1px solid var(--line)}
-.ndTm{display:flex;align-items:center;gap:10px;min-width:0}
+.ndHead{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;padding:2px 2px 12px;border-bottom:1px solid var(--line)}
+.ndTm{display:flex;align-items:center;gap:8px;min-width:0}
 .ndTm.r{justify-content:flex-end;text-align:right}
-.ndTm b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ndTm b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:21px;letter-spacing:.02em;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ndAt{display:flex;flex-direction:column;align-items:center;gap:3px}
 .ndAt span{font-family:var(--num);font-size:10px;letter-spacing:.14em;color:var(--ink3)}
-.ndAt em{font-style:normal;font-family:var(--num);font-size:11px;color:var(--ink2);white-space:nowrap}
+.ndAt em{font-style:normal;font-family:var(--num);font-size:10px;color:var(--ink2);white-space:nowrap}
 .ndBlock{padding-top:12px}
 .ndTitle{display:flex;align-items:center;gap:8px;font-family:var(--num);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 2px 8px}
 .ndTitle i{flex:1;height:1px;background:var(--line2)}
@@ -209,7 +210,7 @@ function NbaDvpCards({ DATA, A, G, mode, setMode }) {
           <div key={i} className={'ndRow ' + (c.soft ? 'soft' : 'tough')}>
             <div className="ndRank"><b>{ndvpOrd(c.soft ? c.r : n + 1 - c.r)}</b><i>{c.soft ? 'MOST' : 'FEWEST'}</i></div>
             <div className="ndMid">
-              <b>{c.p ? c.p.name : NDVP_GN[c.gk]}</b>
+              <b>{c.p ? c.p.name : 'Opposing ' + NDVP_GN[c.gk]}</b>
               <span>{c.sl} allowed to {NDVP_GN[c.gk]}</span>
             </div>
             <div className="ndVal"><b>{c.v.toFixed(1)}</b><i>PER GAME</i></div>
@@ -233,9 +234,9 @@ function NbaDvpCards({ DATA, A, G, mode, setMode }) {
         {games.map(g => (
           <div className="ndGame" key={g.away + g.home}>
             <div className="ndHead">
-              <div className="ndTm"><MuLogo t={g.away} size={34} /><b>{nick(g.away)}</b></div>
+              <div className="ndTm"><MuLogo t={g.away} size={30} /><b>{nick(g.away)}</b></div>
               <div className="ndAt"><span>AT</span><em>{tip(g)}</em></div>
-              <div className="ndTm r"><b>{nick(g.home)}</b><MuLogo t={g.home} size={34} /></div>
+              <div className="ndTm r"><b>{nick(g.home)}</b><MuLogo t={g.home} size={30} /></div>
             </div>
             {block(g.away, g.home)}
             {block(g.home, g.away)}
