@@ -41,7 +41,7 @@ const BOARD_CSS = `
 .bd .tag.r{color:#fca5a5;border-color:#5b2121}
 .bd .big{font-size:26px;font-weight:800;color:var(--gr)}
 .bd .fair{font-size:10px;color:var(--mu);margin-left:6px}
-.bd .bar{height:7px;background:#232831;border-radius:4px;overflow:hidden;margin-top:6px}
+.bd .bar:has(>i){height:7px;background:#232831;border-radius:4px;overflow:hidden;margin-top:6px}
 .bd .bar i{display:block;height:100%;background:var(--gr);border-radius:4px}
 .bd .rows{border:1px solid var(--ln);border-radius:12px;overflow:hidden}
 .bd .rw{display:grid;grid-template-columns:34px 44px minmax(150px,1.3fr) minmax(120px,2fr) 84px;gap:10px;align-items:center;padding:9px 14px;border-top:1px solid var(--ln);background:var(--pn)}

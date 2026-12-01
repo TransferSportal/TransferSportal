@@ -102,7 +102,7 @@ html body .tsFrame .pill,html body .bd .pill,html body .rchip,html body .tsFrame
 html body .tsFrame .tag.r,html body .bd .tag.r{color:#b13d1b;border-color:rgba(208,80,42,.4);background:rgba(208,80,42,.08)}
 html body .tsFrame .pill.on,html body .bd .pill.on{color:var(--pos);border-color:var(--posLine);background:rgba(44,138,85,.10)}
 html body .lcTag.l{color:#a8690a}
-html body .bd .bar{background:#e0d4c3;box-shadow:var(--dent)}
+html body .bd .bar:has(>i){background:#e0d4c3;box-shadow:var(--dent)}
 html body .bd .bar i{background:linear-gradient(180deg,#f19a52,#d2622a)}
 html body .bd .tile,html body .bd .av{background:linear-gradient(160deg,#4a3b33,#241b16);color:#f4a66b;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
