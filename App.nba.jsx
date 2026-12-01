@@ -360,6 +360,10 @@ function NbaPicks({ P }) {
       <div className="calNote"><b>No card yet today.</b> The Best 5 locks once at the 4 PM Eastern refresh, after the injury check and before most tips. If
         there is no game day or nothing clears the bar, it stays empty.</div>
       <NbaEv P={P} />
+      {P && P.history && P.history[0] && P.history[0].picks && P.history[0].picks.length ? (<>
+        <h3 className="nbaLast">Last card: {P.history[0].date}</h3>
+        <NbaPicks P={{ card: P.history[0] }} />
+      </>) : null}
       </>
     );
   }
@@ -368,7 +372,7 @@ function NbaPicks({ P }) {
     <>
       <div className="muKey">
         <span><b>{card.date}</b> · locked {card.made_at}</span>
-        {done.length > 0 && <span>{done.filter(c => c.result === 'win').length}-{done.filter(c => c.result === 'loss').length} so far</span>}
+        {done.length > 0 && <span>{done.filter(c => c.result === 'win').length}-{done.filter(c => c.result === 'loss').length}{done.length < card.picks.length ? ' so far' : ''}</span>}
         <span style={{ marginLeft: 'auto' }}>Model lines, not sportsbook lines.</span>
       </div>
       <div className="kmHead">
@@ -381,10 +385,13 @@ function NbaPicks({ P }) {
       </div>
       <NbaEv P={P} />
       <div className="calNote">
+        {card.picks.every(c => c.floor_mode) ? (<><b>How these are picked.</b> Overs only. Each number is a floor the model sets below its projection. A pick has to clear it
+        in at least 8 of the last 10 games and at least 70% of the last 20. These are not sportsbook lines, so check the real line and price first.</>) : (<>
         <b>How these are picked.</b> Each line is the player's season average rounded to a half point. A pick needs the model's
         number for tonight to sit well off that line, and the player to have gone that way in at least 7 of his last 10. Last
         season, that rule beat its line about 64% of the time on Overs and 70% on Unders. That finds real gaps but does not
         beat a sportsbook by itself. Check the real number first. Leans have a smaller gap or a shakier last 10.
+        </>)}
       </div>
     </>
   );

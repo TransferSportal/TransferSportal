@@ -1,4 +1,4 @@
-// ============ Shell: slide-out menu, home page, one content column ============
+// ============ Shell: top navigation, home page, one content column ============
 function SegBar({ items, v, set }) {
   return (
     <div className="seg">
@@ -121,43 +121,150 @@ const NAV = [
 const ANY_SPORT = ['calc', 'bank', 'learn'];
 const navSports = it => ['nfl', 'nba', 'ncaa'].filter(s => it[s]);
 const SHELL_CSS = `
-.tsBar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(10,14,20,.82);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}
-.tsBurger{appearance:none;width:44px;height:44px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer}
-.tsBurger i{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink)}
-.tsLogo{appearance:none;border:none;background:none;padding:0;display:flex;align-items:center;gap:10px;color:var(--ink);font:800 17px var(--ui);cursor:pointer}
-.tsLogo img{width:30px;height:30px;border-radius:7px}
-.tsCrumb{margin-left:auto;font-size:12px;color:var(--ink2);text-align:right;min-width:0}
-.tsScrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.6)}
-.tsDrawer{position:fixed;top:0;bottom:0;left:0;z-index:41;width:min(320px,86vw);overflow-y:auto;background:#0b0f16;border-right:1px solid var(--line);padding:calc(env(safe-area-inset-top,0px) + 12px) 14px calc(env(safe-area-inset-bottom,0px) + 24px) max(14px,env(safe-area-inset-left,0px))}
-.tsDrawer h6{margin:18px 8px 6px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink2)}
-.tsDrawer button{appearance:none;display:block;width:100%;text-align:left;border:none;background:none;color:var(--ink);font:500 15px var(--ui);padding:11px 10px;border-radius:10px;cursor:pointer}
-.tsDrawer button:hover{background:var(--raise)}
-.tsDrawer button.on{background:var(--posBg);color:var(--pos);font-weight:600}
-.tsDrawer button.tsClose{width:auto;margin-left:auto;font-size:13px;color:var(--ink2);border:1px solid var(--line)}
-.tsBar button:focus-visible,.tsDrawer button:focus-visible,.hm button:focus-visible{outline:2px solid var(--pos);outline-offset:2px}
-body .tsFrame .bd{display:block}
+.tsBar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#161719;border-bottom:1px solid var(--line)}
+.tsBarIn{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:28px;min-height:68px;padding:0 max(20px,env(safe-area-inset-right,0px)) 0 max(20px,env(safe-area-inset-left,0px))}
+.tsLogo{appearance:none;border:none;background:none;padding:0;display:flex;align-items:center;gap:10px;color:var(--ink);font:700 21px var(--ui);letter-spacing:-.3px;cursor:pointer;flex:none}
+.tsLogo img{width:34px;height:34px;border-radius:8px}
+.tsNav{display:flex;flex-wrap:wrap;align-items:center;gap:2px;min-width:0}
+.tsNav button{appearance:none;display:flex;align-items:center;gap:6px;border:none;background:none;color:#b4b8c0;font:500 15px var(--ui);padding:10px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.tsNav button:hover,.tsNav button[aria-expanded="true"]{color:#fff;background:#222427}
+.tsNav button.on{color:var(--pos)}
+.tsCaret{width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translate(-1px,-1px)}
+.tsStamp{margin-left:auto;flex:none;font:500 12.5px var(--ui);color:var(--ink2);border:1px solid var(--line);border-radius:8px;padding:7px 11px;white-space:nowrap}
+.tsScrim{position:fixed;inset:0;z-index:25}
+.tsDrop{position:absolute;top:calc(100% + 6px);z-index:31;width:340px;max-height:min(70vh,560px);overflow-y:auto;background:#1b1c1f;border:1px solid #33363b;border-radius:12px;padding:6px;box-shadow:0 18px 50px rgba(0,0,0,.6)}
+.tsDrop button{appearance:none;display:block;width:100%;text-align:left;border:none;background:none;color:var(--ink);padding:10px 12px;border-radius:8px;cursor:pointer;font-family:var(--ui)}
+.tsDrop button:hover{background:#26282c}
+.tsDrop button.on b{color:var(--pos)}
+.tsDrop b{display:block;font-size:14.5px;font-weight:600}
+.tsDrop span{display:block;margin-top:2px;font-size:12.5px;line-height:1.4;color:var(--ink2)}
+.tsBar button:focus-visible,.hm button:focus-visible{outline:2px solid var(--pos);outline-offset:2px}
+body .tsFrame{max-width:1320px;margin:0 auto;padding:0 20px 40px}
+body .tsFrame .bd{display:block;background:none;border:none;border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;overflow:visible}
+body .tsFrame .bd > .mn{padding:22px 0 0}
+.tsPageHead{margin:0 0 10px;font-size:13px;color:var(--ink2)}
 .tsPageNav{display:flex;flex-wrap:wrap;gap:0 10px}
-.tsLegal{margin-top:28px;padding-top:12px;border-top:1px solid var(--line2);font-size:11.5px;color:var(--ink3);line-height:1.6}
-.hm{max-width:980px;margin:0 auto}
-.hmHero{padding:26px 0 30px}
-.hmHero h1{margin:0 0 14px;font-family:'Bebas Neue','Arial Narrow',sans-serif;font-weight:400;font-size:clamp(46px,9vw,78px);line-height:.98;color:#f6f1e7;text-wrap:balance}
-.hmHero p{margin:0 0 20px;max-width:56ch;font-size:16px;line-height:1.6;color:var(--ink2)}
-.hmCta{display:flex;flex-wrap:wrap;gap:10px}
-.hmCta button{appearance:none;font:600 14px var(--ui);padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.hmCta button.go{background:var(--pos);border-color:var(--pos);color:#04120b}
-.hm h2{margin:30px 0 4px;font-size:21px}
-.hm .lead{margin:0 0 12px;font-size:14px;line-height:1.6;color:var(--ink2);max-width:62ch}
+.tsLegal{margin-top:32px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink3);line-height:1.6}
+.hmHero{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:40px;align-items:center;margin:-22px calc(50% - 50vw) 0;padding:56px max(20px,calc(50vw - 640px)) 64px;border-bottom:1px solid var(--line);
+ background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px),radial-gradient(700px 420px at 62% 42%,rgba(46,230,168,.07),transparent 70%);background-size:96px 96px,96px 96px,100% 100%}
+.hmCopy{min-width:0;padding-left:clamp(0px,3vw,40px)}
+.hmHero h1{margin:0 0 28px;font:800 clamp(40px,5.1vw,76px)/1.08 var(--ui);letter-spacing:-.035em;color:#fff}
+.hmHero h1 em{font-style:normal;color:var(--pos)}
+.hmHero h1 span{display:block}
+.hmHero p{margin:0 0 24px;max-width:50ch;font-size:19px;line-height:1.7;color:#a7acb5}
+.hmHero p.hmTags{font-size:18px;color:#c3c7ce;margin-bottom:36px}
+.hmCta button{appearance:none;font:600 17px var(--ui);padding:16px 30px;border-radius:8px;border:1px solid transparent;background:var(--pos);color:#06150f;cursor:pointer}
+.hmCta button:hover{background:#55efbb}
+.hmPhone{justify-self:center;width:100%;max-width:390px;min-width:0;padding:9px;border-radius:52px;background:#050506;border:2px solid #4a4e57;box-shadow:0 30px 80px rgba(0,0,0,.65)}
+.hmScreen{border-radius:42px;overflow:hidden;background:#141517}
+.hmIsland{width:110px;height:28px;border-radius:20px;background:#000;margin:10px auto 6px}
+.hmTag{padding:8px 18px 0;font-size:11.5px;font-weight:600;color:var(--gold)}
+.hmWho{display:flex;align-items:center;gap:12px;padding:10px 18px 14px;border-bottom:1px solid #2a2c30}
+.hmWho .ring{flex:none;border:2px solid var(--pos);border-radius:50%;padding:2px;display:flex}
+.hmWho .txt{min-width:0;flex:1}
+.hmWho b{display:block;font-size:16.5px;color:#fff}
+.hmWho small{display:block;font-size:11.5px;color:#9aa0a9;margin-top:2px}
+.hmWho strong{display:block;font-size:12.5px;color:#e8eaed;margin-top:3px}
+.hmRes{flex:none;text-align:right;font:700 15px var(--ui);color:var(--ink2)}
+.hmRes small{font-weight:500}
+.hmRes.win{color:var(--pos)}.hmRes.loss{color:var(--neg)}
+.hmSec{padding:12px 18px 0}
+.hmSec h6{margin:0 0 6px;font-size:12px;font-weight:600;color:#b4b8c0}
+.hmCells{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;border:1px solid #2d3035;border-radius:8px;overflow:hidden}
+.hmCells div{padding:8px 4px;text-align:center;border-left:1px solid #2d3035;min-width:0}
+.hmCells div:first-child{border-left:none}
+.hmCells span{display:block;font-size:10.5px;color:#9aa0a9}
+.hmCells b{display:block;margin-top:3px;font-size:15px;color:#fff;font-variant-numeric:tabular-nums}
+.hmCells small{display:block;font-size:10px;color:#c6cad0}
+.hmCells div.hot{background:#1f7a58}.hmCells div.warm{background:#245c47}
+.hmCells div.hot span,.hmCells div.hot small,.hmCells div.warm span,.hmCells div.warm small{color:#e4f7ee}
+.hmHero p.hmNote{margin:0;font-size:11.5px;line-height:1.5;color:#9aa0a9}
+.hmFoot{display:flex;align-items:center;gap:8px;margin-top:14px;padding:12px 18px 20px;border-top:1px solid #2a2c30;font-size:12.5px;font-weight:600;color:#e8eaed}
+.hmFoot img{width:22px;height:22px;border-radius:5px}
+.hmFoot button{appearance:none;margin-left:auto;border:1px solid #3a3e44;background:#1f2124;color:#fff;font:600 12px var(--ui);border-radius:8px;padding:7px 12px;cursor:pointer}
+.hmBody{max-width:1100px;margin:0 auto}
+.hm h2{margin:44px 0 6px;font-size:26px;letter-spacing:-.4px;color:#fff}
+.hm .lead{margin:0 0 14px;font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:64ch}
 .hmGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
-.hmGrid button{appearance:none;display:flex;flex-direction:column;gap:5px;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer;font-family:var(--ui)}
+.hmGrid button{appearance:none;display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;font-family:var(--ui)}
 .hmGrid button:hover{border-color:var(--posLine);background:var(--raise)}
-.hmGrid b{font-size:15px}
+.hmGrid b{font-size:15.5px}
 .hmGrid span{font-size:13px;line-height:1.5;color:var(--ink2)}
-.hmRec{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
-.hmRec div{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
-.hmRec b{display:block;font:500 28px var(--num);margin:6px 0 4px}
+.hmRec{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.hmRec div{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.hmRec b{display:block;font:700 32px var(--ui);margin:6px 0 4px;font-variant-numeric:tabular-nums}
 .hmRec span{font-size:12.5px;line-height:1.5;color:var(--ink2)}
+@media(max-width:1180px){.tsStamp{display:none}}
+@media(max-width:980px){
+ .tsBarIn{flex-direction:column;align-items:flex-start;gap:2px;padding-top:10px;padding-bottom:6px}
+ .tsBar{position:relative;top:0}
+ .tsNav{margin-left:-8px}
+ .tsNav button{font-size:13.5px;padding:8px}
+ .tsDrop{left:12px!important;right:12px;width:auto}
+ .hmHero{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:36px;padding-bottom:40px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+ .hmCopy{padding-left:0}
+ .hmHero h1{font-size:clamp(36px,10.4vw,72px)}
+ .hmHero p{font-size:16.5px}
+ .hmHero p.hmTags{font-size:15px;margin-bottom:26px}
+}
+@media(max-width:480px){body .tsFrame{padding-left:12px;padding-right:12px}}
 `;
 const wl = r => r && r.w + r.l ? { rec: r.w + '-' + r.l, pct: (r.w / (r.w + r.l) * 100).toFixed(1) + '%' } : null;
+const CALC_NAMES = ['Odds and break-even', 'Expected value', 'No-vig fair odds', 'Parlay', 'Round robin'];
+const STAT_WORD = { pts: 'Points', reb: 'Rebounds', ast: 'Assists', fg3: 'Threes', pra: 'Pts + reb + ast' };
+const dayText = d => { const x = new Date(d + 'T12:00:00Z'); return isNaN(x) ? d : x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); };
+// The phone on the home page always shows the first pick on the newest card, win or lose.
+function HeroPhone({ DATA, show }) {
+  const P = DATA.nba_picks || {};
+  const live = P.card && P.card.picks && P.card.picks.length ? P.card : null;
+  const last = (P.history || [])[0];
+  const card = live || (last && last.picks && last.picks.length ? last : null);
+  if (!card) return null;
+  const c = card.picks[0];
+  const when = new Date(c.tip);
+  const tip = isNaN(when) ? '' : when.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
+  const rate = (v, n) => v == null || !n ? null : { pct: Math.round(v * 100) + '%', frac: Math.round(v * n) + '/' + n, cls: v >= .8 ? 'hot' : v >= .6 ? 'warm' : '' };
+  const trend = [['Last 10', rate(c.hit10, Math.min(10, c.n20 || 10))], ['Last ' + (c.n20 || 20), rate(c.hit20, c.n20)]].filter(x => x[1]);
+  const num = v => v == null ? 'n/a' : v;
+  const gap = c.matchup == null ? null : Math.round((c.matchup - 1) * 100);
+  const need = c.floor != null && c.line_src === 'model' ? c.floor + '+' : c.line;
+  const res = live ? null : c.result;
+  const tally = !live ? card.picks.reduce((a, x) => { if (x.result === 'win') a.w++; if (x.result === 'loss') a.l++; return a; }, { w: 0, l: 0 }) : null;
+  return (
+    <div className="hmPhone">
+      <div className="hmScreen">
+        <div className="hmIsland" />
+        <div className="hmTag">{live ? "Today's first pick" : 'Last card, ' + dayText(card.date) + ': first pick. That card went ' + tally.w + '-' + tally.l + '.'}</div>
+        <div className="hmWho">
+          <span className="ring"><Face nba id={c.pid} name={c.name} size={46} /></span>
+          <div className="txt">
+            <b>{c.name}</b>
+            <small>{c.home ? c.opp + ' at ' + c.team : c.team + ' at ' + c.opp}{tip ? ' · ' + tip : ''}</small>
+            <strong>{STAT_WORD[c.stat] || c.stat} · {c.side === 'under' ? 'Under ' : 'Over '}{c.line}</strong>
+          </div>
+          {res ? <div className={'hmRes ' + res}>{res === 'win' ? 'Won' : res === 'loss' ? 'Lost' : 'Void'}{c.actual != null ? <small> · got {c.actual}</small> : null}</div> : null}
+        </div>
+        <div className="hmSec"><div className="hmCells">
+          <div><span>{c.line_src === 'model' ? 'Model floor' : 'Book line'}</span><b>{need}</b></div>
+          <div><span>Projection</span><b>{num(c.proj)}</b></div>
+          <div><span>Opp. allows</span><b>{gap == null ? 'n/a' : (gap > 0 ? '+' : '') + gap + '%'}</b></div>
+        </div></div>
+        <div className="hmSec"><h6>Hit rate before the game</h6><div className="hmCells">
+          {trend.map(([l, r]) => <div key={l} className={r.cls}><span>{l}</span><b>{r.pct}</b><small>{r.frac}</small></div>)}
+        </div></div>
+        <div className="hmSec"><h6>Averages before the game</h6><div className="hmCells">
+          <div><span>Last 5</span><b>{num(c.l5)}</b></div>
+          <div><span>Last 10</span><b>{num(c.l10)}</b></div>
+          <div><span>Season</span><b>{num(c.avg)}</b></div>
+        </div></div>
+        <div className="hmSec"><h6>Sportsbook price</h6>
+          <p className="hmNote">{c.price != null && c.book ? c.book + ' ' + (c.price > 0 ? '+' : '') + c.price : "None on this pick. The number is the model's own, so check the real line and price."}</p>
+        </div>
+        <div className="hmFoot"><img src={LOGO} alt="" />TransferSportal<button onClick={() => show('nba', 'picks')}>Open Best 5</button></div>
+      </div>
+    </div>
+  );
+}
 function HomePage({ DATA, meta, openItem, show }) {
   const R = (DATA.nba_picks || {}).record || {};
   const src = R.by_line_src || {};
@@ -172,13 +279,15 @@ function HomePage({ DATA, meta, openItem, show }) {
   return (
     <div className="hm">
       <div className="hmHero">
-        <h1>Player projections you can check</h1>
-        <p>TransferSportal puts NFL and NBA models, matchup research and bet tracking in one place. The main pick cards are graded, wins and losses both.</p>
-        <div className="hmCta">
-          <button className="go" onClick={() => show('nba', 'picks')}>See today's NBA Best 5</button>
-          <button onClick={() => show('nfl', 'board')}>Open the touchdown board</button>
+        <div className="hmCopy">
+          <h1><span>Know the <em>Numbers.</em></span><span>Check the <em>Record.</em></span></h1>
+          <p>NBA and NFL player projections, matchup research and bet tracking, all in one place. The main pick cards are graded, wins and losses both.</p>
+          <p className="hmTags">Pick Cards • Matchup Research • Bet Tracker</p>
+          <div className="hmCta"><button onClick={() => show('nba', 'picks')}>See Today's Picks</button></div>
         </div>
+        <HeroPhone DATA={DATA} show={show} />
       </div>
+      <div className="hmBody">
       {(book || own || (lr && lr.top12_of)) ? (<>
         <h2>The record so far</h2>
         <p className="lead">Sportsbook lines and model lines are counted separately, because they are different tests. At -110 odds, a bet has to win 52.4% of the time to break even.</p>
@@ -197,12 +306,13 @@ function HomePage({ DATA, meta, openItem, show }) {
           </div>
         </React.Fragment>
       ))}
+      </div>
     </div>
   );
 }
 function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
   const [home, setHome] = useState(true);
-  const [menu, setMenu] = useState(false);
+  const [drop, setDrop] = useState(null);
   const [top, setTop] = useState('nfl');
   const [sec, setSec] = useState('today');
   const [stats, setStats] = useState('matchups');
@@ -213,46 +323,74 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
   const item = home ? null : ALL.find(it => it[top] === curKey || (top === 'nfl' && it.subs && it.subs.some(x => x[0] === curKey)));
   const toTop = () => { try { window.scrollTo(0, 0); } catch (e) {} };
   const show = (sport, key) => {
-    setHome(false); setMenu(false); setTop(sport);
+    setHome(false); setDrop(null); setTop(sport);
     if (sport === 'nba') setNsec(key);
     if (sport === 'nfl') { const [a, b] = key.split(':'); setSec(a); if (a === 'stats') setStats(b); if (a === 'tools') setTools(b); }
     toTop();
   };
   const openItem = it => { const s = it[top] ? top : navSports(it)[0]; show(s, it[s]); };
-  const goHome = () => { setHome(true); setMenu(false); toTop(); };
+  const goHome = () => { setHome(true); setDrop(null); toTop(); };
   useEffect(() => {
-    const esc = e => { if (e.key === 'Escape') setMenu(false); };
+    const esc = e => { if (e.key === 'Escape') setDrop(null); };
     window.addEventListener('keydown', esc);
     return () => window.removeEventListener('keydown', esc);
   }, []);
   const subs = item && item.subs && top === 'nfl' ? item.subs : null;
   const sports = item ? navSports(item) : [];
+  // The top row: two direct links to the main cards, then the dropdowns.
+  const group = name => NAV.find(g => g[0] === name)[1];
+  const byLabel = l => ALL.find(it => it.label === l);
+  const DIRECT = [['NBA Best 5', byLabel('NBA Best 5')], ['TD Board', byLabel('Anytime touchdown')]];
+  const calcItem = byLabel('Calculators');
+  const MENUS = {
+    Tools: group('Tools').filter(it => it !== calcItem),
+    Models: group('Models').filter(it => !DIRECT.some(d => d[1] === it)),
+    Learn: group('Learn'),
+    Calculators: CALC_NAMES.map(n => ({ label: n, calc: n })),
+    Bankroll: group('Bankroll'),
+  };
+  const inMenu = name => !!item && (name === 'Calculators' ? item === calcItem : MENUS[name].indexOf(item) >= 0);
+  const openDrop = (name, el) => {
+    if (drop && drop.name === name) { setDrop(null); return; }
+    const bar = el.closest('.tsBar').getBoundingClientRect(), r = el.getBoundingClientRect();
+    setDrop({ name, left: Math.max(12, Math.min(r.left - bar.left, bar.width - 352)), top: window.innerWidth <= 980 ? r.bottom - bar.top + 6 : null });
+  };
+  const pick = it => {
+    if (!it.calc) { openItem(it); return; }
+    openItem(calcItem);
+    setTimeout(() => {
+      const h = Array.prototype.find.call(document.querySelectorAll('.calcBox h3'), x => x.textContent === it.calc);
+      if (h) h.parentNode.scrollIntoView({ block: 'center' });
+    }, 80);
+  };
+  const stamp = (String(meta.generated || '').match(/\d{4}-\d{2}-\d{2}/) || [])[0];
   return (
     <>
       <style>{BOARD_CSS}</style>
       <style>{SHELL_CSS}</style>
-      <div className="tsBar">
-        <button className="tsBurger" aria-label="Open menu" aria-expanded={menu} onClick={() => setMenu(true)}><i /><i /><i /></button>
-        <button className="tsLogo" onClick={goHome}><img src={LOGO} alt="" />TransferSportal</button>
-        {item ? <div className="tsCrumb">{ANY_SPORT.indexOf(curKey) < 0 ? SPORT_NAME[top] + ' · ' : ''}{item.label}</div> : null}
-      </div>
-      {menu ? (<>
-        <div className="tsScrim" onClick={() => setMenu(false)} />
-        <nav className="tsDrawer" aria-label="Menu">
-          <button className="tsClose" onClick={() => setMenu(false)}>Close</button>
-          <button className={home ? 'on' : ''} onClick={goHome}>Home</button>
-          {NAV.map(([group, items]) => (
-            <React.Fragment key={group}>
-              <h6>{group}</h6>
-              {items.map(it => <button key={it.label} className={item === it ? 'on' : ''} onClick={() => openItem(it)}>{it.label}</button>)}
-            </React.Fragment>
-          ))}
-        </nav>
-      </>) : null}
+      <header className="tsBar">
+        <div className="tsBarIn">
+          <button className="tsLogo" onClick={goHome}><img src={LOGO} alt="" />TransferSportal</button>
+          <nav className="tsNav" aria-label="Main">
+            {DIRECT.map(([l, it]) => <button key={l} className={item === it ? 'on' : ''} onClick={() => openItem(it)}>{l}</button>)}
+            {Object.keys(MENUS).map(name => (
+              <button key={name} className={'hasDrop' + (inMenu(name) ? ' on' : '')} aria-expanded={!!drop && drop.name === name} onClick={e => openDrop(name, e.currentTarget)}>{name}<i className="tsCaret" /></button>
+            ))}
+          </nav>
+          {stamp ? <div className="tsStamp">Updated {dayText(stamp)}</div> : null}
+        </div>
+        {drop ? (
+          <div className="tsDrop" style={drop.top != null ? { left: drop.left, top: drop.top } : { left: drop.left }}>
+            {MENUS[drop.name].map(it => <button key={it.label} className={item === it ? 'on' : ''} onClick={() => pick(it)}><b>{it.label}</b>{it.blurb ? <span>{it.blurb}</span> : null}</button>)}
+          </div>
+        ) : null}
+      </header>
+      {drop ? <div className="tsScrim" onClick={() => setDrop(null)} /> : null}
       <div className="tsFrame">
         <div className="bd">
           <div className="mn">
             {home ? <HomePage DATA={DATA} meta={meta} openItem={openItem} show={show} /> : null}
+            {item ? <div className="tsPageHead">{ANY_SPORT.indexOf(curKey) < 0 ? SPORT_NAME[top] + ' · ' : ''}{item.label}</div> : null}
             {sports.length > 1 || subs ? (
               <div className="tsPageNav">
                 {sports.length > 1 ? <SegBar v={top} set={s => show(s, item[s])} items={sports.map(s => [s, SPORT_NAME[s]])} /> : null}

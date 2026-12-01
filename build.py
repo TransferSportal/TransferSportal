@@ -173,7 +173,7 @@ head = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
     '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&'
-    'family=IBM+Plex+Sans:wght@400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet"><style>'
+    'family=IBM+Plex+Sans:wght@400;500;600&family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>'
 )
 scripts = (
     '</style></head><body><div id="root"></div>'
