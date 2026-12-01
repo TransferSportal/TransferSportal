@@ -92,6 +92,18 @@ def load_extras():
     return adopt, gm
 
 
+def load_market(today):
+    """Optional market read from nba_market.json (SGP Lab projections, written by the 4 PM routine).
+    rows: {"Name|stat": [p10, p25, median]}. Used only when the file is for today; otherwise ignored."""
+    try:
+        m = json.loads((HERE / "nba_market.json").read_text())
+        if m.get("day") == today:
+            return m.get("rows") or {}
+    except Exception:
+        pass
+    return {}
+
+
 def model_margin(gm, today, team, opp):
     """The game model's projected margin (absolute), for today's game between these two teams."""
     for g in (gm or {}).get("games") or []:
@@ -281,6 +293,7 @@ def floor_candidates(n, now, min_mu=FLOOR_MU):
     today = now.astimezone(ET).date().isoformat()
     flagged = flagged_names(today)
     adopt, gm = load_extras()
+    mkt = load_market(today)
     out = []
     for p in n["players"]:
         if p["name"] in flagged:
@@ -328,8 +341,15 @@ def floor_candidates(n, now, min_mu=FLOOR_MU):
             score = 40.0 * (mu - 1.0) + 6.0 * cushion + 2.0 * (h10 - 0.8) + 1.0 * (h20 - 0.7)
             if spread is not None:
                 score += 1.5 if spread <= FLOOR_CLOSE_SPREAD else -1.5
+            # Market check: the fitted market range must support the floor (its 25th percentile at or above it, one point of slack).
+            mk = mkt.get(p["name"] + "|" + s)
+            if mk:
+                if mk[1] + 1 < floor:
+                    continue
+                score += 3.0 * min(max((mk[1] - floor) / max(floor, 1), -0.2), 0.3)
             f = (p.get("factors") or {}).get(s) or {}
             out.append({
+                "mkt_p25": mk[1] if mk else None, "mkt_med": mk[2] if mk else None,
                 "pid": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"],
                 "opp": nx["opp"], "home": nx["home"], "tip": nx["date"], "b2b": nx.get("b2b", False),
                 "stat": s, "line": floor - 0.5, "floor": floor, "side": "over", "line_src": "model", "floor_mode": True, "book": None, "price": None,
