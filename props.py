@@ -191,7 +191,7 @@ def selftest():
                     game_id=f"{season}_{week:02d}_{opp if home else team}_{team if home else opp}",
                     player_display_name=name, position=pos, completions=0, attempts=0, passing_yards=0,
                     carries=0, rushing_yards=0, rushing_tds=0, receptions=0, targets=0,
-                    receiving_yards=0, receiving_tds=0)
+                    receiving_yards=0, receiving_tds=0, passing_tds=0)
         base.update(k); rows.append(base)
     for w in range(1, 7):
         for team, opp, home in (("CCC", "DDD", 1), ("DDD", "CCC", 0)):
