@@ -497,7 +497,7 @@ function CardTab({ DATA }) {
                 </div>
               )}
 
-              {R.weeks.slice().reverse().map(w => (
+              {R.weeks.slice().sort((a, b) => b.week - a.week).map(w => (
                 <div className="recWeek" key={w.week}>
                   <div className="recWeekHead">
                     <b>Week {w.week}</b>

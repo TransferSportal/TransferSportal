@@ -526,7 +526,7 @@ def build(season=None, amend=None, td_only=False):
         stats = None
 
     graded = []
-    for fn in sorted(os.listdir(PICK_DIR)):
+    for fn in sorted(os.listdir(PICK_DIR), key=lambda f: (f.split("-")[0], int(f.rsplit("-", 1)[1].split(".")[0]) if f.rsplit("-", 1)[1].split(".")[0].isdigit() else 0)):
         if not fn.endswith(".json"):
             continue
         d = json.load(open(os.path.join(PICK_DIR, fn)))
