@@ -158,7 +158,7 @@ function PropDetail({ p, m, T0, onClose }) {
   );
 }
 
-function CheatsheetsTab({ DATA }) {
+function CheatsheetsBest({ DATA }) {
   const P = DATA.props;
   const [mk, setMk] = useState('ry');
   const [mode, setMode] = useState('form');
@@ -647,5 +647,149 @@ function TopPicksView({ P, players }) {
         </>
       )}
     </>
+  );
+}
+
+
+// ---------------------------------------------------------------- NFL alt line cheatsheets
+// One section per prop, in the order a bettor reads them. Every player gets a row; every column is an alt line
+// (the number is how many games in the window cleared it), so the sheet is never empty the way a single
+// "best line" cut can be.
+const ALT_M = [
+  { k: 'py',  label: 'Passing yards',          ix: 9,  pos: ['QB'], rungs: [175, 200, 225, 250, 275, 300], unit: 'pass yds' },
+  { k: 'ptd', label: 'Passing TDs',            ix: 13, pos: ['QB'], rungs: [1, 2, 3, 4], unit: 'pass TD' },
+  { k: 'pr',  label: 'Passing + rushing yards', ix: 15, pos: ['QB'], rungs: [200, 225, 250, 275, 300, 325], unit: 'pass+rush yds' },
+  { k: 'pa',  label: 'Passing attempts',       ix: 11, pos: ['QB'], rungs: [25, 28, 31, 34, 37, 40], unit: 'att' },
+  { k: 'pc',  label: 'Passing completions',    ix: 10, pos: ['QB'], rungs: [16, 18, 20, 22, 24, 26], unit: 'cmp' },
+  { k: 'ry',  label: 'Receiving yards',        ix: 4,  pos: ['WR', 'TE', 'RB'], rungs: [20, 30, 40, 50, 60, 70, 80, 100], unit: 'rec yds' },
+  { k: 'rc',  label: 'Receptions',             ix: 5,  pos: ['WR', 'TE', 'RB'], rungs: [2, 3, 4, 5, 6, 7, 8], unit: 'rec' },
+  { k: 'rr',  label: 'Rushing + receiving yards', ix: 14, pos: ['RB', 'WR', 'TE'], rungs: [30, 40, 50, 60, 70, 80, 100], unit: 'rush+rec yds' },
+  { k: 'ruy', label: 'Rushing yards',          ix: 7,  pos: ['RB', 'QB'], rungs: [20, 30, 40, 50, 60, 70, 80], unit: 'rush yds' },
+  { k: 'ra',  label: 'Rushing attempts',       ix: 8,  pos: ['RB'], rungs: [8, 10, 12, 14, 16, 18, 20], unit: 'carries' },
+  { k: 'td',  label: 'Anytime TD',             ix: 12, pos: ['RB', 'WR', 'TE', 'QB'], rungs: [1], unit: 'TD' },
+];
+
+function CheatsheetsTab({ DATA }) {
+  const [view, setView] = useState('alt');
+  return (
+    <>
+      <section className="view on" style={{ paddingBottom: 0 }}>
+        <div className="bar">
+          <div className="seg">
+            <button className={view === 'alt' ? 'on' : ''} onClick={() => setView('alt')}>Alt lines</button>
+            <button className={view === 'best' ? 'on' : ''} onClick={() => setView('best')}>Best line per player</button>
+          </div>
+        </div>
+      </section>
+      {view === 'alt' ? <NflAltSheets DATA={DATA} /> : <CheatsheetsBest DATA={DATA} />}
+    </>
+  );
+}
+
+function NflAltSheets({ DATA }) {
+  const P = DATA.props;
+  const [mode, setMode] = useState('form');
+  const [formN, setFormN] = useState(10);
+  const [pos, setPos] = useState('ALL');
+  const [q, setQ] = useState('');
+  const [mkSel, setMkSel] = useState('all');
+  const [minHit, setMinHit] = useState(0);
+  const [openKey, setOpenKey] = useState(null);
+  const [full, setFull] = useState({});
+
+  const players = useMemo(() => (P && P.players ? P.players.map(p => ({ ...p, g: (p.g || []).map(r => r.concat([(r[9] || 0) + (r[7] || 0)])) })) : []), [P]);
+  const sections = useMemo(() => {
+    const out = [];
+    ALT_M.forEach(m => {
+      if (mkSel !== 'all' && mkSel !== m.k) return;
+      const rows = [];
+      players.forEach(p => {
+        if (!m.pos.includes(p.pos)) return;
+        if (pos !== 'ALL' && p.pos !== pos) return;
+        if (q && !(p.n + ' ' + p.tm).toLowerCase().includes(q.toLowerCase())) return;
+        const sets = pmSets(p, formN);
+        const vals = sets[mode].map(r => r[m.ix]);
+        if (vals.length < PM_MIN[mode]) return;
+        const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
+        const cells = m.rungs.map(T => pmRate(vals, T));
+        if (minHit > 0 && !cells.some(c => c[1] && c[0] / c[1] >= minHit)) return;
+        rows.push({ p, avg, cells, n: vals.length });
+      });
+      rows.sort((a, b) => b.avg - a.avg);
+      out.push({ m, rows });
+    });
+    return out;
+  }, [players, mode, formN, pos, q, mkSel, minHit]);
+
+  if (!P) return <section className="view on"><div className="dk">Prop data has not been built yet. It arrives with the next daily build.</div></section>;
+  const cellStyle = c => {
+    if (!c[1]) return { color: 'var(--ink3)' };
+    const r = c[0] / c[1];
+    if (r >= 0.9) return { background: 'var(--posBg)', color: 'var(--pos)', fontWeight: 600 };
+    if (r >= 0.7) return { color: 'var(--ink)' };
+    if (r < 0.4) return { color: 'var(--neg)', opacity: 0.8 };
+    return { color: 'var(--ink2)' };
+  };
+  const modes = [['form', 'Recent form'], ['opp', 'Vs opponent'], ['venue', 'Home / away']];
+  return (
+    <section className="view on">
+      <div className="bar">
+        <div className="seg">{modes.map(([k, l]) => <button key={k} className={mode === k ? 'on' : ''} onClick={() => setMode(k)}>{l}</button>)}</div>
+        <select value={mkSel} onChange={e => setMkSel(e.target.value)}>
+          <option value="all">All props</option>
+          {ALT_M.map(m => <option key={m.k} value={m.k}>{m.label}</option>)}
+        </select>
+        <select value={formN} onChange={e => setFormN(parseInt(e.target.value))} disabled={mode !== 'form'}>
+          <option value={5}>Last 5</option><option value={10}>Last 10</option><option value={12}>Last 12</option>
+        </select>
+        <select value={pos} onChange={e => setPos(e.target.value)}>
+          <option value="ALL">All positions</option>{['QB', 'RB', 'WR', 'TE'].map(x => <option key={x} value={x}>{x}</option>)}
+        </select>
+        <select value={minHit} onChange={e => setMinHit(parseFloat(e.target.value))}>
+          <option value={0}>Any hit rate</option><option value={0.7}>Some line at 70%+</option><option value={0.9}>Some line at 90%+</option><option value={1}>Some line at 100%</option>
+        </select>
+        <span className="grow" />
+        <input className="find" placeholder="Search player or team" value={q} onChange={e => setQ(e.target.value)} />
+      </div>
+      <div className="dk" style={{ marginBottom: 10 }}>
+        {P.week}: each column is an alt line, and the number is how many games {mode === 'opp' ? 'against this week’s opponent' : mode === 'venue' ? 'at this week’s venue' : 'in the last ' + formN} cleared it, through {P.through}.
+        Green is 90%+. Tap a player to type the DraftKings number and see the bars.
+      </div>
+      {sections.map(({ m, rows }) => {
+        const k = m.k;
+        const shown = full[k] ? rows : rows.slice(0, 30);
+        return (
+          <div key={k} style={{ marginBottom: 22 }}>
+            <h3 className="tsH" style={{ margin: '14px 0 8px', fontSize: 17 }}>{m.label} <span className="sub">{rows.length} players</span></h3>
+            {openKey && openKey.k === k && (
+              <PropDetail key={openKey.p.n + k} p={openKey.p} m={m} T0={openKey.T0} onClose={() => setOpenKey(null)} />
+            )}
+            <div className="tbl">
+              <table>
+                <thead><tr>
+                  <th className="l">Player</th><th className="l">Game</th><th>Avg</th>
+                  {m.rungs.map(T => <th key={T}>{k === 'td' ? 'Scored' : T + '+'}</th>)}
+                </tr></thead>
+                <tbody>
+                  {shown.map(r => {
+                    const best = m.rungs.reduce((a, T, i) => (r.cells[i][1] && r.cells[i][0] / r.cells[i][1] >= 0.8 ? T : a), m.rungs[0]);
+                    return (
+                      <tr key={r.p.n + r.p.tm} onClick={() => setOpenKey({ k, p: r.p, T0: best })} style={{ cursor: 'pointer' }}>
+                        <td className="l"><b>{r.p.n}</b> <span className="sub">{r.p.pos}</span>{r.p.st ? <span className="sub"> &middot; {r.p.st}</span> : null}</td>
+                        <td className="l">{r.p.tm} {r.p.h ? 'vs' : '@'} {r.p.opp}</td>
+                        <td>{k === 'td' ? Math.round(r.avg * 100) + '%' : r.avg.toFixed(1)}</td>
+                        {r.cells.map((c, i) => <td key={i} style={cellStyle(c)}>{c[1] ? c[0] + '/' + c[1] : '—'}</td>)}
+                      </tr>
+                    );
+                  })}
+                  {!rows.length && <tr><td colSpan={3 + m.rungs.length} className="empty">No players match these filters.</td></tr>}
+                </tbody>
+              </table>
+            </div>
+            {rows.length > 30 && <button className="link" onClick={() => setFull({ ...full, [k]: !full[k] })}>{full[k] ? 'Show top 30' : 'Show all ' + rows.length}</button>}
+          </div>
+        );
+      })}
+    </section>
   );
 }
