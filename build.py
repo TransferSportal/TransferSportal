@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build both TransferSportal front ends from one source of truth (NBA cheatsheets and full-height home phone included).
+Build both TransferSportal front ends from one source of truth (NBA cheatsheets and full-height home phone included; bet slip cards).
 
   App.jsx  + theme.css + data.json + team.js
       -> index.html            (GitHub Pages; React/Babel from CDN, live data.json refresh)
@@ -27,7 +27,7 @@ css = (HERE / "theme.css").read_text()
 # <script type="text/babel"> block, so they behave exactly as the single
 # file they used to be: App.jsx has the helpers and shared pieces,
 # App.tabs.jsx has the tabs and the root component.
-app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.nbasheets.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.dnb.jsx", "App.faces.jsx", "App.board.jsx", "App.research.jsx", "App.bets.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.shell.jsx", "App.tabs.jsx"))
+app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.nbasheets.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.dnb.jsx", "App.faces.jsx", "App.board.jsx", "App.research.jsx", "App.bets.jsx", "App.slips.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.shell.jsx", "App.tabs.jsx"))
 
 # The NBA tab can be driven from the Shell sidebar: pass view and noBar to use its own switch no more.
 app = sub(app, "function NbaTab({ DATA }) {", "function NbaTab({ DATA, view: vProp, noBar }) {", "nba props")

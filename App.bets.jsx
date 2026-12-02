@@ -3,7 +3,7 @@
 //   type "single": one prop.     type "parlay": legs[] graded by the runs; the page works out win/loss from the legs.
 //   type "game": your own spread pick for an NFL game.
 // A leg: {key, sport, name, team, opp, gameDate, stat, line, side, verdict, proj, season?, week?}
-const STAT_NAME = { pts: 'pts', reb: 'reb', ast: 'ast', fg3: '3PM', pra: 'PRA', ry: 'rec yds', rc: 'rec', ruy: 'rush yds', py: 'pass yds', td: 'anytime TD' };
+const STAT_NAME = { pts: 'pts', reb: 'reb', ast: 'ast', fg3: '3PM', pra: 'PRA', pa: 'pts+ast', pr: 'pts+reb', ra: 'reb+ast', ry: 'rec yds', rc: 'rec', ruy: 'rush yds', py: 'pass yds', td: 'anytime TD' };
 const SLIP = { legs: [], subs: new Set() };
 function slipSet(legs) { SLIP.legs = legs; SLIP.subs.forEach(f => f()); }
 function useSlip() {
@@ -319,6 +319,7 @@ function Bankroll() {
           ) : <div className="bkS" style={{ padding: '30px 0', textAlign: 'center' }}>Set a weekly profit goal to track it here.</div>}
         </div>
       </div>
+      <BetSlips />
       <div className="bkTwo">
         <div className="bkCard">
           <div className="bkCardH"><span>Settled this week</span><span className="bkS" style={{ margin: 0 }}>{wkAll.length} bet{wkAll.length === 1 ? '' : 's'}</span></div>
