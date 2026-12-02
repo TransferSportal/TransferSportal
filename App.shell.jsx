@@ -103,7 +103,7 @@ const NAV = [
     { label: 'NBA player list', nba: 'all', blurb: 'Projections for the top 100 players.' },
     { label: 'NFL stats', nfl: 'stats:matchups', subs: [['stats:matchups', 'Matchup table'], ['stats:games', 'Games'], ['stats:team', 'Teams'], ['stats:players', 'Players']], blurb: 'Matchup, game, team and player tables.' },
     { label: 'Parlay builder', nfl: 'tools:pairs', blurb: 'Put NFL player props together.' },
-    { label: 'Cheatsheets', nfl: 'tools:sheets', blurb: 'NFL prop trends in one place.' },
+    { label: 'Cheatsheets', nfl: 'tools:sheets', nba: 'sheets', blurb: 'Prop trends and alt lines in one place.' },
     { label: 'Full board and prices', nfl: 'tools:full', blurb: 'Every player with the model next to the price.' },
     { label: 'Injuries and news', nfl: 'news', nba: 'news', subs: [['news', 'News'], ['inj', 'Injury list']], blurb: 'The latest player status flags.' },
     { label: 'Calculators', nfl: 'calc', blurb: 'Odds, expected value, no-vig, parlay and round robin.' },

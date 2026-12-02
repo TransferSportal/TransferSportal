@@ -372,6 +372,14 @@ def build():
                 mu = mean(xs)
                 rec.setdefault("sd10", {})[s] = round((sum((x - mu) ** 2 for x in xs) / max(len(xs) - 1, 1)) ** 0.5, 1)
         rec["log20"] = [{"date": r["date"], "pts": r["pts"], "reb": r["reb"], "ast": r["ast"], "fg3": r["fg3"], "pra": r["pra"]} for r in rows[-20:]]
+        # Per game history for the cheatsheets: [pts, reb, ast, 3PM, home, opponent, second night of a back to back].
+        hist, prev = [], None
+        for r in rows:
+            day = dt.date.fromisoformat(r["date"])
+            hist.append([r["pts"], r["reb"], r["ast"], r["fg3"], 1 if r["home"] else 0, r["opp"],
+                         1 if prev and (day - prev).days == 1 else 0])
+            prev = day
+        rec["hist"] = hist[-100:]
         rec["avg60"] = {s: round(mean([r[s] for r in rows[-60:]]), 2) for s in STATS}
         rec["last5"] = [{"date": r["date"][5:], "opp": r["opp"], "home": r["home"], "pts": r["pts"], "reb": r["reb"], "ast": r["ast"], "fg3": r["fg3"]} for r in rows[-5:]]
         players.append(rec)
