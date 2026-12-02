@@ -47,6 +47,16 @@ function NbaTab({ DATA }) {
   const [sort, setSort] = useState('rank');
   const [open, setOpen] = useState(null);
   const [showTest, setShowTest] = useState(false);
+  const [fMu, setFMu] = useState('');
+  const [fRank, setFRank] = useState('');
+  const [fRating, setFRating] = useState('');
+  const [fLine, setFLine] = useState('');
+  const [fL10, setFL10] = useState('');
+  const [fL20, setFL20] = useState('');
+  const [fLoc, setFLoc] = useState('all');
+  const [fH2H, setFH2H] = useState('');
+  const [fB2B, setFB2B] = useState('all');
+  const [fAvg, setFAvg] = useState('');
   const [view, setView] = useState('picks');
   const P = DATA.nba_picks;
 
@@ -57,6 +67,40 @@ function NbaTab({ DATA }) {
     return Array.from(s).sort();
   }, [N]);
 
+  const dIdx = (opp, grp) => {
+    try {
+      const d = N.defense[opp][grp];
+      const ks = stat === 'pra' ? ['pts', 'reb', 'ast'] : [stat];
+      return ks.reduce((s, k) => s + d[k], 0) / ks.length;
+    } catch (e) { return null; }
+  };
+  // rank 1 is the defense that gives up the most of this stat to that position group
+  const oppRank = useMemo(() => {
+    const out = {};
+    if (!N || !N.defense) return out;
+    ['G', 'F', 'C'].forEach(g => {
+      const ks = stat === 'pra' ? ['pts', 'reb', 'ast'] : [stat];
+      const v = Object.keys(N.defense).map(tm => {
+        const d = N.defense[tm] && N.defense[tm][g];
+        return d ? [tm, ks.reduce((s, k) => s + d[k], 0) / ks.length] : null;
+      }).filter(Boolean).sort((a, b) => b[1] - a[1]);
+      out[g] = {};
+      v.forEach((x, i) => { out[g][x[0]] = i + 1; });
+    });
+    return out;
+  }, [N, stat]);
+  const lineNum = fLine === '' || isNaN(parseFloat(fLine)) ? null : parseFloat(fLine);
+  const hitsOf = (p, n) => {
+    if (lineNum == null || !p.log20) return null;
+    const v = p.log20.slice(-n).map(g => (stat === 'pra' ? g.pts + g.reb + g.ast : g[stat]));
+    return v.length ? v.filter(x => x > lineNum).length : null;
+  };
+  const muPct = p => {
+    if (!p.next) return null;
+    const ix = dIdx(p.next.opp, p.grp);
+    return ix == null ? null : (ix - 1) * 100;
+  };
+  const oRank = p => (p.next && oppRank[p.grp] ? oppRank[p.grp][p.next.opp] || null : null);
   const rows = useMemo(() => {
     if (!N) return [];
     let list = N.players.slice();
@@ -65,14 +109,30 @@ function NbaTab({ DATA }) {
       list = list.filter(p => (p.name + ' ' + p.team).toLowerCase().includes(ql));
     }
     if (day !== 'all') list = list.filter(p => p.next && nbaDayKey(p.next.date) === day);
+    const num = s => (s === '' || isNaN(parseFloat(s)) ? null : parseFloat(s));
+    if (num(fMu) != null) list = list.filter(p => { const m = muPct(p); return m != null && m >= num(fMu); });
+    if (num(fRank) != null) list = list.filter(p => { const r = oRank(p); return r != null && r <= num(fRank); });
+    if (num(fRating) != null) list = list.filter(p => p.rank <= num(fRating));
+    if (fLoc !== 'all') list = list.filter(p => p.next && (fLoc === 'home' ? p.next.home : !p.next.home));
+    if (fB2B !== 'all') list = list.filter(p => p.next && (fB2B === 'b2b' ? p.next.b2b : !p.next.b2b));
+    if (num(fH2H) != null) list = list.filter(p => p.h2h && p.h2h.n && p.h2h[stat] != null && p.h2h[stat] >= num(fH2H));
+    if (num(fAvg) != null) list = list.filter(p => p.windows && p.windows['10'] && p.windows['10'][stat] != null && p.windows['10'][stat] >= num(fAvg));
+    if (lineNum != null && num(fL10) != null) list = list.filter(p => { const h = hitsOf(p, 10); return h != null && h >= num(fL10); });
+    if (lineNum != null && num(fL20) != null) list = list.filter(p => { const h = hitsOf(p, 20); return h != null && h >= num(fL20); });
     const val = p => (p.proj ? p.proj[stat] : -1);
+    const w = (p, k) => (p.windows && p.windows[k] && p.windows[k][stat] != null ? p.windows[k][stat] : -99);
     if (sort === 'proj') list.sort((a, b) => val(b) - val(a));
     else if (sort === 'trend') {
       const tr = p => (p.windows && p.windows['5'] && p.windows['10'] ? (p.windows['5'][stat] || 0) - (p.windows['10'][stat] || 0) : -99);
       list.sort((a, b) => tr(b) - tr(a));
-    } else list.sort((a, b) => a.rank - b.rank);
+    } else if (sort === 'mu') list.sort((a, b) => (muPct(b) == null ? -99 : muPct(b)) - (muPct(a) == null ? -99 : muPct(a)));
+    else if (sort === 'orank') list.sort((a, b) => (oRank(a) || 99) - (oRank(b) || 99));
+    else if (sort === 'l10') list.sort((a, b) => w(b, '10') - w(a, '10'));
+    else if (sort === 'l20') list.sort((a, b) => w(b, '20') - w(a, '20'));
+    else if (sort === 'h2h') list.sort((a, b) => (b.h2h && b.h2h.n && b.h2h[stat] != null ? b.h2h[stat] : -99) - (a.h2h && a.h2h.n && a.h2h[stat] != null ? a.h2h[stat] : -99));
+    else list.sort((a, b) => a.rank - b.rank);
     return list;
-  }, [N, q, day, sort, stat]);
+  }, [N, q, day, sort, stat, fMu, fRank, fRating, fLine, fL10, fL20, fLoc, fH2H, fB2B, fAvg, oppRank]);
 
   if (!N || !N.players || !N.players.length) {
     return (
@@ -118,9 +178,56 @@ function NbaTab({ DATA }) {
           <option value="rank">Sort: player rank</option>
           <option value="proj">Sort: projection</option>
           <option value="trend">Sort: L5 vs L10 trend</option>
+          <option value="mu">Sort: matchup %</option>
+          <option value="orank">Sort: opp rank vs position</option>
+          <option value="l10">Sort: L10 avg</option>
+          <option value="l20">Sort: L20 avg</option>
+          <option value="h2h">Sort: H2H avg</option>
         </select>
         <span className="grow" />
         <button className="link" onClick={() => setShowTest(v => !v)}>{showTest ? 'Hide' : 'How accurate is this'}</button>
+      </div>
+
+      <div className="bar" style={{ alignItems: 'flex-end', gap: 10 }}>
+        <label className="dk" style={{ margin: 0 }}>Matchup %
+          <select value={fMu} onChange={e => setFMu(e.target.value)} style={{ display: 'block' }}>
+            <option value="">Any</option><option value="0">Soft (0%+)</option><option value="3">+3% or more</option><option value="6">+6% or more</option><option value="10">+10% or more</option>
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>Opp rank vs position
+          <select value={fRank} onChange={e => setFRank(e.target.value)} style={{ display: 'block' }}>
+            <option value="">Any</option><option value="5">Softest 5</option><option value="10">Softest 10</option><option value="15">Softest 15</option>
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>Rating
+          <select value={fRating} onChange={e => setFRating(e.target.value)} style={{ display: 'block' }}>
+            <option value="">Any</option><option value="25">Top 25</option><option value="50">Top 50</option><option value="75">Top 75</option>
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>Home / Road
+          <select value={fLoc} onChange={e => setFLoc(e.target.value)} style={{ display: 'block' }}>
+            <option value="all">Both</option><option value="home">Home</option><option value="road">Road</option>
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>B2B
+          <select value={fB2B} onChange={e => setFB2B(e.target.value)} style={{ display: 'block' }}>
+            <option value="all">Any</option><option value="b2b">Back to back</option><option value="rest">Rested</option>
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>H2H avg at least
+          <input className="find" style={{ display: 'block', width: 84 }} inputMode="decimal" placeholder="any" value={fH2H} onChange={e => setFH2H(e.target.value)} /></label>
+        <label className="dk" style={{ margin: 0 }}>L10 avg at least
+          <input className="find" style={{ display: 'block', width: 84 }} inputMode="decimal" placeholder="any" value={fAvg} onChange={e => setFAvg(e.target.value)} /></label>
+      </div>
+      <div className="bar" style={{ alignItems: 'flex-end', gap: 10 }}>
+        <label className="dk" style={{ margin: 0 }}>Line (over)
+          <input className="find" style={{ display: 'block', width: 84 }} inputMode="decimal" placeholder="e.g. 22.5" value={fLine} onChange={e => setFLine(e.target.value)} /></label>
+        <label className="dk" style={{ margin: 0 }}>L10 over the line
+          <select value={fL10} onChange={e => setFL10(e.target.value)} style={{ display: 'block' }} disabled={lineNum == null}>
+            <option value="">Any</option>{[6, 7, 8, 9, 10].map(n => <option key={n} value={n}>{n}+ of 10</option>)}
+          </select></label>
+        <label className="dk" style={{ margin: 0 }}>L20 over the line
+          <select value={fL20} onChange={e => setFL20(e.target.value)} style={{ display: 'block' }} disabled={lineNum == null}>
+            <option value="">Any</option>{[12, 14, 16, 18, 20].map(n => <option key={n} value={n}>{n}+ of 20</option>)}
+          </select></label>
+        <button className="link" onClick={() => { setFMu(''); setFRank(''); setFRating(''); setFLine(''); setFL10(''); setFL20(''); setFLoc('all'); setFH2H(''); setFB2B('all'); setFAvg(''); }}>Reset filters</button>
+        <span className="grow" />
+        <span className="dk" style={{ margin: 0 }}>{rows.length} players</span>
       </div>
 
       {showTest && N.backtest && (
@@ -142,7 +249,10 @@ function NbaTab({ DATA }) {
         <table>
           <thead><tr>
             <th className="l">#</th><th className="l">Player</th><th className="l">Next</th>
-            <th>L5</th><th>L10</th><th>L15</th><th>L20</th><th>H2H</th><th>Proj {NBA_STATS.find(s => s.k === stat).label}</th>
+            <th onClick={() => setSort('mu')}>Matchup %</th><th onClick={() => setSort('orank')}>Opp rk</th>
+            <th>L5</th><th onClick={() => setSort('l10')}>L10</th><th>L15</th><th onClick={() => setSort('l20')}>L20</th>
+            {lineNum != null && <th>L10 over</th>}{lineNum != null && <th>L20 over</th>}
+            <th onClick={() => setSort('h2h')}>H2H</th><th onClick={() => setSort('proj')}>Proj {NBA_STATS.find(s => s.k === stat).label}</th>
           </tr></thead>
           <tbody>
             {rows.map(p => {
@@ -167,12 +277,16 @@ function NbaTab({ DATA }) {
                         <div className="dk" style={{ margin: 0 }}>{nbaDay(p.next.date)}{p.next.b2b ? ' · back to back' : ''}</div>
                       </>) : '—'}
                     </td>
+                    <td className={muPct(p) == null ? '' : muPct(p) >= 3 ? 'up' : muPct(p) <= -3 ? 'down' : ''}>{muPct(p) == null ? '—' : (muPct(p) >= 0 ? '+' : '') + muPct(p).toFixed(1) + '%'}</td>
+                    <td>{oRank(p) || '—'}</td>
                     {['5', '10', '15', '20'].map(w => <td key={w}>{p.windows[w] ? fmt(p.windows[w][stat]) : '—'}</td>)}
+                    {lineNum != null && <td>{hitsOf(p, 10) == null ? '—' : hitsOf(p, 10) + '/10'}</td>}
+                    {lineNum != null && <td>{hitsOf(p, 20) == null ? '—' : hitsOf(p, 20) + '/20'}</td>}
                     <td>{p.h2h && p.h2h.n ? <>{fmt(p.h2h[stat])} <span className="dk" style={{ margin: 0 }}>({p.h2h.n})</span></> : '—'}</td>
                     <td className="max"><b>{p.proj ? fmt(p.proj[stat]) : '—'}</b></td>
                   </tr>
                   {isOpen && (
-                    <tr className="pdet"><td colSpan={9}><NbaDetail p={p} stat={stat} /></td></tr>
+                    <tr className="pdet"><td colSpan={13}><NbaDetail p={p} stat={stat} /></td></tr>
                   )}
                 </React.Fragment>
               );
