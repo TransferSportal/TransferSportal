@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 10.0,
    "why": "6+ rebounds. Model has him at 8.0 tonight. Cleared 6 in 10 of his last 10 and 16 of his last 20. MIA gives up 11 percent more rebounds than average to his position. Teammates out: CJ McCollum, Jock Landale. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -99,8 +99,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 7.0,
    "why": "5+ rebounds. Model has him at 7.1 tonight. Cleared 5 in 9 of his last 10 and 17 of his last 20. MEM gives up 9 percent more rebounds than average to his position. Teammates out: Jaylen Brown. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -148,8 +148,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 23.0,
    "why": "28+ pts+reb+ast. Model has him at 34.6 tonight. Cleared 28 in 8 of his last 10 and 14 of his last 20. ATL gives up 7 percent more pts+reb+ast than average to his position. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -200,8 +200,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 24.0,
    "why": "14+ points. Model has him at 18.2 tonight. Cleared 14 in 10 of his last 10 and 15 of his last 20. PHI gives up 2 percent more points than average to his position. Teammates out: Cameron Boozer, Zach Edey, Jerami Grant. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -250,8 +250,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 31.0,
    "why": "31+ pts+reb+ast. Model has him at 38.6 tonight. Cleared 31 in 8 of his last 10 and 16 of his last 20. IND gives up 4 percent more pts+reb+ast than average to his position. Teammates out: Evan Mobley. Close game, 3.5 points either way, so he should play to the end."
   }
  ]
