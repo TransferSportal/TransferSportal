@@ -134,6 +134,16 @@ def allow_edge(gm, opp, grp, stat):
 
 
 def flagged_names(today):
+    """Injury flags for today plus everyone on the DNB list (dnb_manual.json), who are never picked."""
+    out = set(_flagged_today(today))
+    try:
+        out |= {m["name"] for m in json.loads((HERE / "dnb_manual.json").read_text()) if m.get("name")}
+    except Exception:
+        pass
+    return out
+
+
+def _flagged_today(today):
     """Players the research pass flagged Out, Doubtful or Questionable today (daily.json). Probable is fine."""
     try:
         d = json.loads((HERE / "daily.json").read_text())
