@@ -99,6 +99,7 @@ const NAV = [
     { label: 'Player Research Center', nfl: 'research', nba: 'research', blurb: "Check a player's line against recent games and the matchup." },
     { label: 'Matchups', nfl: 'slides', nba: 'matchups', blurb: 'Projected scores and key player matchups.' },
     { label: 'Defense vs Position', nfl: 'dvp', nba: 'dvp', blurb: 'What each defense gives up by position.' },
+    { label: 'DNB List', nba: 'dnb', blurb: 'Props we are leaving alone, and why.' },
     { label: 'NBA player list', nba: 'all', blurb: 'Projections for the top 100 players.' },
     { label: 'NFL stats', nfl: 'stats:matchups', subs: [['stats:matchups', 'Matchup table'], ['stats:games', 'Games'], ['stats:team', 'Teams'], ['stats:players', 'Players']], blurb: 'Matchup, game, team and player tables.' },
     { label: 'Parlay builder', nfl: 'tools:pairs', blurb: 'Put NFL player props together.' },

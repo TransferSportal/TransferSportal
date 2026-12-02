@@ -27,13 +27,13 @@ css = (HERE / "theme.css").read_text()
 # <script type="text/babel"> block, so they behave exactly as the single
 # file they used to be: App.jsx has the helpers and shared pieces,
 # App.tabs.jsx has the tabs and the root component.
-app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.faces.jsx", "App.board.jsx", "App.research.jsx", "App.bets.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.shell.jsx", "App.tabs.jsx"))
+app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.dnb.jsx", "App.faces.jsx", "App.board.jsx", "App.research.jsx", "App.bets.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.shell.jsx", "App.tabs.jsx"))
 
 # The NBA tab can be driven from the Shell sidebar: pass view and noBar to use its own switch no more.
 app = sub(app, "function NbaTab({ DATA }) {", "function NbaTab({ DATA, view: vProp, noBar }) {", "nba props")
 app = sub(app, "  const [view, setView] = useState('picks');", "  const [iv, setView] = useState('picks');\n  const view = vProp || iv;", "nba view state")
 app = sub(app, "  const viewBar = (\n", "  const viewBar = noBar ? null : (\n", "nba view bar")
-app = sub(app, "{top === 'nba' && <NbaTab DATA={DATA} view={nsec} noBar />}", "{top === 'nba' && nsec === 'matchups' && <NbaMatchups DATA={DATA} />}\n            {top === 'nba' && nsec === 'dvp' && <NbaDvp DATA={DATA} />}\n            {top === 'nba' && nsec === 'research' && <ResearchCenter DATA={DATA} />}\n            {top === 'nba' && nsec === 'news' && <NewsFlags DATA={DATA} sport=\"nba\" />}\n            {top === 'nba' && nsec === 'bank' && <Bankroll />}\n            {top === 'nba' && nsec === 'gpred' && <GamePreds sport=\"nba\" DATA={DATA} />}\n            {top === 'nba' && nsec !== 'matchups' && nsec !== 'dvp' && nsec !== 'research' && nsec !== 'news' && nsec !== 'bank' && nsec !== 'gpred' && nsec !== 'calc' && nsec !== 'learn' && <NbaTab DATA={DATA} view={nsec} noBar />}", "nba research view")
+app = sub(app, "{top === 'nba' && <NbaTab DATA={DATA} view={nsec} noBar />}", "{top === 'nba' && nsec === 'matchups' && <NbaMatchups DATA={DATA} />}\n            {top === 'nba' && nsec === 'dvp' && <NbaDvp DATA={DATA} />}\n            {top === 'nba' && nsec === 'dnb' && <DnbList DATA={DATA} />}\n            {top === 'nba' && nsec === 'research' && <ResearchCenter DATA={DATA} />}\n            {top === 'nba' && nsec === 'news' && <NewsFlags DATA={DATA} sport=\"nba\" />}\n            {top === 'nba' && nsec === 'bank' && <Bankroll />}\n            {top === 'nba' && nsec === 'gpred' && <GamePreds sport=\"nba\" DATA={DATA} />}\n            {top === 'nba' && nsec !== 'matchups' && nsec !== 'dvp' && nsec !== 'dnb' && nsec !== 'research' && nsec !== 'news' && nsec !== 'bank' && nsec !== 'gpred' && nsec !== 'calc' && nsec !== 'learn' && <NbaTab DATA={DATA} view={nsec} noBar />}", "nba research view")
 app = sub(app, "{top === 'nfl' && sec === 'inj' && <InjuriesTab DATA={DATA} />}", "{top === 'nfl' && sec === 'inj' && <InjuriesTab DATA={DATA} />}\n            {top === 'nfl' && sec === 'slides' && <NflMatchups DATA={DATA} />}\n            {top === 'nfl' && sec === 'dvp' && <DvpTab DATA={DATA} />}\n            {top === 'nfl' && sec === 'research' && <NflResearch DATA={DATA} />}\n            {top === 'nfl' && sec === 'mine' && <MyGames DATA={DATA} />}\n            {top === 'nfl' && sec === 'news' && <NewsFlags DATA={DATA} sport=\"nfl\" />}\n            {top === 'nfl' && sec === 'bank' && <Bankroll />}", "nfl new views")
 app = sub(app, "{players.length ? 'top ' + players.length + ' players' : ''}</span></h2>\n", "{players.length ? 'top ' + players.length + ' players' : ''}</span></h2>\n      <SlipBar />\n", "nba slip bar")
 app = sub(app, "              {v.notes.map((n, i) => <div className=\"rcWhy\" key={i}>{n}</div>)}\n            </div>\n", "              {v.notes.map((n, i) => <div className=\"rcWhy\" key={i}>{n}</div>)}\n            </div>\n            <PlayedBtn p={p} stat={stat} L={L} v={v} nx={nx} proj={proj} />\n", "played button")
@@ -158,6 +158,12 @@ except Exception as _e:
     print("nfl_dvp.py skipped,", _e)
 dvj = HERE / "nfl_dvp.json"
 data["dvp"] = json.loads(dvj.read_text()) if dvj.exists() else None
+try:
+    import dnb
+    data["dnb"] = dnb.build(data.get("nba") or {}, data.get("daily") or {})
+except Exception as _e:
+    print("dnb skipped,", _e)
+    data["dnb"] = None
 embed = json.dumps(data, separators=(",", ":"))
 
 app = sub(app, "__LOGO_DATA_URI__", logo, "logo data URI")
