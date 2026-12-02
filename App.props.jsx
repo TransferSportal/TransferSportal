@@ -670,20 +670,7 @@ const ALT_M = [
 ];
 
 function CheatsheetsTab({ DATA }) {
-  const [view, setView] = useState('alt');
-  return (
-    <>
-      <section className="view on" style={{ paddingBottom: 0 }}>
-        <div className="bar">
-          <div className="seg">
-            <button className={view === 'alt' ? 'on' : ''} onClick={() => setView('alt')}>Alt lines</button>
-            <button className={view === 'best' ? 'on' : ''} onClick={() => setView('best')}>Best line per player</button>
-          </div>
-        </div>
-      </section>
-      {view === 'alt' ? <NflAltSheets DATA={DATA} /> : <CheatsheetsBest DATA={DATA} />}
-    </>
-  );
+  return <NflSheets DATA={DATA} />;
 }
 
 function NflAltSheets({ DATA }) {

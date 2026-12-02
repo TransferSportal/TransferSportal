@@ -56,7 +56,56 @@ def injuries(season):
         return pd.DataFrame()
 
 
-def build(data, frames, inj):
+def schedule():
+    try:
+        return pd.read_csv(io.BytesIO(get(f"{BASE}/schedules/games.csv")), low_memory=False)
+    except SystemExit:
+        return pd.DataFrame()
+
+
+def indoor_maps(sch):
+    """game_id -> 1 indoors, 0 outdoors, plus the same for each home team's usual building."""
+    by_game, by_home = {}, {}
+    if not len(sch):
+        return by_game, by_home
+    for r in sch.sort_values(["season", "week"]).itertuples():
+        roof = str(r.roof).lower()
+        if roof not in ("dome", "closed", "outdoors", "open"):
+            continue
+        v = 1 if roof in ("dome", "closed") else 0
+        by_game[r.game_id] = v
+        by_home[TEAM_FIX.get(r.home_team, r.home_team)] = v
+    return by_game, by_home
+
+
+ALLOW = {"ry": ["receiving_yards"], "rc": ["receptions"], "ruy": ["rushing_yards"], "ra": ["carries"],
+         "py": ["passing_yards"], "pc": ["completions"], "pa": ["attempts"], "ptd": ["passing_tds"], "td": ["td"],
+         "pr": ["passing_yards", "rushing_yards"], "rr": ["rushing_yards", "receiving_yards"]}
+
+
+def allowed(a):
+    """What each defence gives up per game to each position this season."""
+    cur = a[(a.season == SEASON) & a.position.isin(["QB", "RB", "WR", "TE"])]
+    if not len(cur):
+        return {}
+    games = a[a.season == SEASON].groupby("opponent_team").week.nunique()
+    cols = sorted({c for v in ALLOW.values() for c in v})
+    tot = cur.groupby(["opponent_team", "position"])[cols].sum()
+    out = {}
+    for (team, pos), r in tot.iterrows():
+        n = int(games.get(team, 0))
+        if n:
+            out.setdefault(team, {})[pos] = {k: round(float(sum(r[c] for c in v)) / n, 2) for k, v in ALLOW.items()}
+    return out
+
+
+def build(data, frames, inj, sch=None):
+    by_game, by_home = indoor_maps(sch if sch is not None else pd.DataFrame())
+    ctx = {}
+    try:
+        ctx = json.load(open("context.json")).get("weather", {})
+    except Exception:
+        pass
     a = pd.concat([f for f in frames if len(f)], ignore_index=True)
     a = a[a.season_type == "REG"].copy()
     a["team"] = a.team.replace(TEAM_FIX)
@@ -127,8 +176,19 @@ def build(data, frames, inj):
                      int(r.passing_yards), int(r.completions), int(r.attempts), int(r.td),
                      int(r.passing_tds), int(r.rushing_yards) + int(r.receiving_yards)]
                     for r in pg.itertuples()]
+            # a longer history for the cheatsheet splits: the same columns plus indoors (1, 0 or null)
+            hist = [[int(r.season), int(r.week), r.opponent_team, int(r.home), int(r.receiving_yards),
+                     int(r.receptions), int(r.targets), int(r.rushing_yards), int(r.carries),
+                     int(r.passing_yards), int(r.completions), int(r.attempts), int(r.td),
+                     int(r.passing_tds), int(r.rushing_yards) + int(r.receiving_yards), by_game.get(r.game_id)]
+                    for r in tg[tg.player_display_name == n].tail(30).itertuples()]
+            host = team if home else opp
+            roof = ctx.get(host, {}).get("roof")
+            indoor = by_home.get(host) if roof is None else int(bool(roof))
+            wind = 0 if indoor else int("wind" in (ctx.get(host, {}).get("flags") or []))
             players.append({"n": n, "pos": pos, "tm": team, "opp": opp, "h": home,
-                            "st": status.get((n, team), ""), "g": rows})
+                            "st": status.get((n, team), ""), "g": rows,
+                            "hist": hist, "in": indoor, "wind": wind})
 
         # with / without splits for a starter who is out, over this team's last
         # two seasons of games
@@ -180,7 +240,7 @@ def build(data, frames, inj):
             seen.add((i["n"], i["tm"]))
             uniq.append(i)
     return {"week": data["meta"]["predict_week"], "through": f"{int(a.season.max())} week {int(a[a.season == a.season.max()].week.max())}",
-            "players": players, "injuries": uniq}
+            "players": players, "injuries": uniq, "allow": allowed(a)}
 
 
 def selftest():
@@ -234,7 +294,7 @@ def main():
     frames = [stats(SEASON - 1), stats(SEASON)]
     if not any(len(f) for f in frames):
         raise SystemExit("props.py: no stats downloaded")
-    props = build(data, frames, injuries(SEASON))
+    props = build(data, frames, injuries(SEASON), schedule())
     if len(props["players"]) < 100:
         raise SystemExit(f"props.py: only {len(props['players'])} players, refusing to write a thin file")
     data["props"] = props
