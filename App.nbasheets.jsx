@@ -16,8 +16,9 @@ function nsRate(a, T) { return [a.filter(v => v >= T).length, a.length]; }
 
 // Opponent's change against the player's position, in percent. PRA has no own
 // number, so it is the three parts weighted by the player's last 10 averages.
-function nsMatchup(N, p, stat) {
-  const d = p.next && N.defense && N.defense[p.next.opp] && N.defense[p.next.opp][p.grp];
+function nsMatchup(N, p, stat, team) {
+  const opp = team || (p.next && p.next.opp);
+  const d = N.defense && N.defense[opp] && N.defense[opp][p.grp];
   if (!d) return null;
   if (stat !== 'pra') return d[stat] == null ? null : (d[stat] - 1) * 100;
   const w = p.windows && p.windows['10'];
@@ -25,6 +26,15 @@ function nsMatchup(N, p, stat) {
   let top = 0, all = 0;
   for (const s of ['pts', 'reb', 'ast']) { top += (d[s] - 1) * w[s]; all += w[s]; }
   return all ? top / all * 100 : null;
+}
+
+// Where the opponent ranks against his position on this stat. 1 gives up the most,
+// the same order as the Defense vs Position page. Returns [rank, teams].
+function nsRank(N, p, stat) {
+  const mine = nsMatchup(N, p, stat);
+  if (mine == null) return null;
+  const all = Object.keys(N.defense).map(t => nsMatchup(N, p, stat, t)).filter(v => v != null);
+  return [1 + all.filter(v => v > mine).length, all.length];
 }
 
 // Splits from the per game history: tonight's venue (last 20 there), head to head
@@ -83,7 +93,7 @@ function NbaSheets({ DATA }) {
       const T = NS_LADDER[stat].filter(t => t >= avg * 0.6 && nsRate(l10, t)[0] / 10 >= min).pop();
       if (T == null) continue;
       const a = nsRate(l10, T), b = nsRate(l20, T), s = nsSplits(p, stat, T);
-      out.push({ p, T, status, avg, a, b, s, score: nsScore(a, b, s, p.next.b2b), mu: nsMatchup(N, p, stat) });
+      out.push({ p, T, status, avg, a, b, s, score: nsScore(a, b, s, p.next.b2b), mu: nsMatchup(N, p, stat), rk: nsRank(N, p, stat) });
     }
     const r10 = x => x.a[0] / x.a[1], r20 = x => x.b[0] / x.b[1], mu = x => (x.mu == null ? -99 : x.mu);
     out.sort((x, y) => (sort === 'mu' ? mu(y) - mu(x) : sort === 'hit' ? r10(y) - r10(x) : 0) || y.score - x.score || r20(y) - r20(x) || mu(y) - mu(x));
@@ -106,13 +116,14 @@ function NbaSheets({ DATA }) {
         <input className="find" placeholder="Search player or team" value={q} onChange={e => setQ(e.target.value)} />
       </div>
       <div className="tblWrap" style={{ overflowX: 'auto' }}><table>
-        <thead><tr><th className="l">Player</th><th>Alt over</th><th>Matchup %</th><th>Rating</th><th>L10</th><th>L20</th><th>Home / road</th><th>H2H</th><th>B2B</th><th>L10 avg</th><th className="l">Next</th></tr></thead>
+        <thead><tr><th className="l">Player</th><th>Alt over</th><th>Matchup %</th><th>Opp rank vs pos</th><th>Rating</th><th>L10</th><th>L20</th><th>Home / road</th><th>H2H</th><th>B2B</th><th>L10 avg</th><th className="l">Next</th></tr></thead>
         <tbody>
-          {rows.map(({ p, T, status, avg, a, b, s, score, mu }) => (
+          {rows.map(({ p, T, status, avg, a, b, s, score, mu, rk }) => (
             <tr key={p.id}>
               <td className="l" style={{ whiteSpace: 'nowrap' }}><span style={{ marginRight: 8 }}><Face nba id={p.id} name={p.name} size={26} /></span><b>{p.name}</b> {p.team}{status ? <span className="badge" style={{ marginLeft: 6 }}>{status}</span> : null}</td>
               <td><b>{T}+</b></td>
               <td>{mu == null ? '—' : <b className={mu >= 3 ? 'up' : mu <= -3 ? 'down' : ''}>{(mu > 0 ? '+' : '') + mu.toFixed(1) + '%'}</b>}</td>
+              <td style={{ whiteSpace: 'nowrap' }}>{rk ? <b className={rk[0] <= 10 ? 'up' : rk[0] > rk[1] - 10 ? 'down' : ''}>#{rk[0]} vs {p.grp}</b> : '—'}</td>
               <td><b>{score}</b></td>
               <td>{hit(a)}</td>
               <td>{hit(b)}</td>
@@ -128,7 +139,7 @@ function NbaSheets({ DATA }) {
       {!rows.length && <div className="calNote">Nobody clears that bar for these filters.</div>}
       <div className="calNote">
         <b>How to read it.</b> Alt over is the highest alt number he hit at the rate you picked over his last 10. Matchup % is how much
-        more or less the opponent gives up to his position than normal. Home / road is his record at tonight's kind of site, H2H is against this opponent, B2B is on the second night of a back to back. Rating blends L10, L20, site and H2H. On a back to back night his B2B record counts too and 3 points come off. Early in the season the last 20 reaches into last year.
+        more or less the opponent gives up to his position than normal. Opp rank is where that puts the opponent among all teams for the stat you picked: #1 gives up the most to his position (G, F or C), #30 the fewest. Home / road is his record at tonight's kind of site, H2H is against this opponent, B2B is on the second night of a back to back. Rating blends L10, L20, site and H2H. On a back to back night his B2B record counts too and 3 points come off. Early in the season the last 20 reaches into last year.
         No sportsbook prices are used, so check the DraftKings price before you bet. Players listed Out and DNB players are left off.
       </div>
     </section>
