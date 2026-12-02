@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build both TransferSportal front ends from one source of truth (NBA cheatsheets included).
+Build both TransferSportal front ends from one source of truth (NBA cheatsheets and full-height home phone included).
 
   App.jsx  + theme.css + data.json + team.js
       -> index.html            (GitHub Pages; React/Babel from CDN, live data.json refresh)

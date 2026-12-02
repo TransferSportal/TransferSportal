@@ -158,6 +158,15 @@ body .tsFrame .bd > .mn{padding:22px 0 0}
 .hmCta button:hover{background:#55efbb}
 .hmPhone{justify-self:center;width:100%;max-width:390px;min-width:0;padding:9px;border-radius:52px;background:#050506;border:2px solid #4a4e57;box-shadow:0 30px 80px rgba(0,0,0,.65)}
 .hmScreen{border-radius:42px;overflow:hidden;background:#141517}
+/* Real phone proportions (9 by 19.5): the screen fills the frame and the spare height is shared out. */
+.hmPhone{display:flex;flex-direction:column;aspect-ratio:9/19.5}
+.hmPhone .hmScreen{flex:1;display:flex;flex-direction:column}
+.hmPhone .hmTag{padding-top:18px}
+.hmPhone .hmWho{padding-top:16px;padding-bottom:20px}
+.hmPhone .hmSec{margin-top:auto;padding-top:14px}
+.hmPhone .hmCells div{padding-top:15px;padding-bottom:15px}
+.hmPhone .hmCells b{font-size:18px}
+.hmPhone .hmFoot{margin-top:auto;padding-bottom:28px}
 .hmIsland{width:110px;height:28px;border-radius:20px;background:#000;margin:10px auto 6px}
 .hmTag{padding:8px 18px 0;font-size:11.5px;font-weight:600;color:var(--gold)}
 .hmWho{display:flex;align-items:center;gap:12px;padding:10px 18px 14px;border-bottom:1px solid #2a2c30}
