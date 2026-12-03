@@ -50,8 +50,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 1.0,
    "why": "2+ threes. Model has him at 3.4 tonight. Cleared 2 in 10 of his last 10 and 19 of his last 20. MEM gives up 6 percent more threes than average to his position. Teammates out: Cade Cunningham, Jalen Duren, Tobias Harris. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 10.0,
    "why": "8+ rebounds. Model has him at 11.9 tonight. Cleared 8 in 9 of his last 10 and 18 of his last 20. NO gives up 13 percent more rebounds than average to his position. Spread is 8.5, so some blowout risk."
   },
   {
@@ -142,8 +142,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 7.0,
    "why": "2+ threes. Model has him at 3.9 tonight. Cleared 2 in 9 of his last 10 and 18 of his last 20. NO gives up 10 percent more threes than average to his position. Spread is 8.5, so some blowout risk."
   },
   {
@@ -194,8 +194,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 4.0,
    "why": "5+ rebounds. Model has him at 7.0 tonight. Cleared 5 in 9 of his last 10 and 18 of his last 20. MEM gives up 5 percent more rebounds than average to his position. Teammates out: Cade Cunningham, Jalen Duren, Tobias Harris. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -245,8 +245,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 13.0,
    "why": "20+ points. Model has him at 26.3 tonight. Cleared 20 in 9 of his last 10 and 17 of his last 20. MIL gives up 6 percent more points than average to his position. Teammates out: Andre Drummond. Back to back, so watch the minutes. Spread is 7.5, so some blowout risk."
   }
  ]
