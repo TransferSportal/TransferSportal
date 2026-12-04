@@ -1,1 +1,487 @@
-{"date":"2026-12-04","nfl":{"flags":[{"player":"Bhayshul Tuten","team":"JAX","status":"Doubtful","note":"Ankle. No practice Wednesday or Thursday."},{"player":"Parker Washington","team":"JAX","status":"Questionable","note":"Shoulder. No practice Wednesday or Thursday."},{"player":"Brock Purdy","team":"SF","status":"Questionable","note":"Ankle. Limited Thursday."},{"player":"Justin Herbert","team":"LAC","status":"Questionable","note":"Full practice Thursday, still needs to clear concussion protocol."},{"player":"Keaton Mitchell","team":"LAC","status":"Questionable","note":"Did not practice Wednesday."},{"player":"David Njoku","team":"LAC","status":"Out","note":"Knee. Injured reserve."},{"player":"Drake Maye","team":"NE","status":"Out","note":"Fibula."},{"player":"A.J. Brown","team":"NE","status":"Out","note":"Hamstring. Injured reserve."},{"player":"Romeo Doubs","team":"NE","status":"Out","note":"Shoulder. Injured reserve."},{"player":"TreVeyon Henderson","team":"NE","status":"Out","note":"Injured reserve."},{"player":"Tee Higgins","team":"CIN","status":"Questionable","note":"Hamstring. Limited Thursday."},{"player":"Deshaun Watson","team":"CLE","status":"Out","note":"Knee. Out for the season."},{"player":"Denzel Boston","team":"CLE","status":"Questionable","note":"Quad. Did not practice Wednesday."},{"player":"Colston Loveland","team":"CHI","status":"Out","note":"Knee (MCL). Week to week."},{"player":"Juwan Johnson","team":"NO","status":"Questionable","note":"Hamstring. Limited Wednesday."},{"player":"Jordan Addison","team":"MIN","status":"Questionable","note":"Thumb. Limited Wednesday."},{"player":"Jahan Dotson","team":"ATL","status":"Questionable","note":"Hamstring. Did not practice Wednesday."},{"player":"Kayshon Boutte","team":"HOU","status":"Out","note":"Hip."},{"player":"Jake Ferguson","team":"DAL","status":"Out","note":"Knee and ankle. In rehab."},{"player":"Jonathan Mingo","team":"DAL","status":"Out","note":"Listed out on ESPN."},{"player":"Malik Washington","team":"MIA","status":"Out","note":"Torn ACL. Out for the season."},{"player":"De'Von Achane","team":"MIA","status":"Out","note":"Knee. Injured reserve."},{"player":"Malik Willis","team":"MIA","status":"Out","note":"Injured reserve."},{"player":"Puka Nacua","team":"LA","status":"Out","note":"Knee. Injured reserve."},{"player":"Davante Adams","team":"LA","status":"Out","note":"Hamstring. Injured reserve."},{"player":"Davis Allen","team":"LA","status":"Out","note":"Ankle. Injured reserve."},{"player":"Gardner Minshew","team":"ARI","status":"Out","note":"Elbow surgery. Injured reserve."},{"player":"Michael Wilson","team":"ARI","status":"Out","note":"Neck. Injured reserve."},{"player":"Roman Wilson","team":"PIT","status":"Out","note":"Finger. Injured reserve."},{"player":"Terry McLaurin","team":"WAS","status":"Out","note":"Knee. Injured reserve."},{"player":"Jalen Hurts","team":"PHI","status":"Out","note":"Blood clots. Expected to miss the rest of the season."},{"player":"Jaxson Dart","team":"NYG","status":"Out","note":"Knee surgery. Injured reserve."},{"player":"Kimani Vidal","team":"LAC","status":"Doubtful","note":"Knee (MCL). Could miss multiple weeks."},{"player":"Bam Knight","team":"ARI","status":"Doubtful","note":"Back."},{"player":"Antonio Williams","team":"WAS","status":"Doubtful","note":"Knee. Surgery expected."},{"player":"Christian Watson","team":"GB","status":"Questionable","note":"Concussion protocol and rib. Limited."},{"player":"Josh Jacobs","team":"GB","status":"Questionable","note":"Finger. Limited Thursday."},{"player":"Tyler Shough","team":"NO","status":"Doubtful","note":"Shoulder. Out indefinitely, Spencer Rattler set to start."},{"player":"Deebo Samuel Sr.","team":"SF","status":"Questionable","note":"Shoulder. No practice Thursday."},{"player":"Saquon Barkley","team":"PHI","status":"Questionable","note":"Neck. Limited Thursday."},{"player":"DeVonta Smith","team":"PHI","status":"Questionable","note":"Glute and elbow. Limited Thursday."},{"player":"Dallas Goedert","team":"PHI","status":"Out","note":"Shoulder. Reported to miss Week 13."},{"player":"Cam Skattebo","team":"NYG","status":"Questionable","note":"Calf. No practice Thursday."},{"player":"Kenny Gainwell","team":"TB","status":"Out","note":"Shoulder. Injured reserve."},{"player":"Brenton Strange","team":"JAX","status":"Questionable","note":"Concussion protocol."},{"player":"Mack Hollins","team":"NE","status":"Questionable","note":"Ankle."},{"player":"Carson Beck","team":"ARI","status":"Questionable","note":"Back. Did not practice Wednesday."},{"player":"Alec Pierce","team":"IND","status":"Out","note":"Heel. Injured reserve."},{"player":"Xavier Legette","team":"CAR","status":"Out","note":"Knee. Injured reserve."},{"player":"Harold Fannin Jr.","team":"CLE","status":"Questionable","note":"Concussion. Limited Thursday."},{"player":"Malik Nabers","team":"NYG","status":"Questionable","note":"Heel. No practice Wednesday or Thursday."},{"player":"James Cook","team":"BUF","status":"Questionable","note":"Illness. Missed or limited Thursday, reports differ."},{"player":"Matthew Golden","team":"GB","status":"Questionable","note":"Ankle. Limited Thursday."},{"player":"DK Metcalf","team":"PIT","status":"Questionable","note":"Groin. Added Thursday, limited."},{"player":"Michael Pittman Jr.","team":"PIT","status":"Questionable","note":"Foot. Added Thursday, limited."},{"player":"Jaylen Warren","team":"PIT","status":"Questionable","note":"Missed Thursday, personal reason."},{"player":"Mike Evans","team":"SF","status":"Questionable","note":"Achilles. No practice Thursday."},{"player":"Marvin Harrison Jr.","team":"HOU","status":"Questionable","note":"Hamstring. Practice status downgraded or limited Thursday."},{"player":"David Montgomery","team":"HOU","status":"Questionable","note":"Foot. Limited Thursday."},{"player":"Austin Ekeler","team":"WAS","status":"Questionable","note":"Downgraded to no practice Thursday."},{"player":"Jakobi Meyers","team":"JAX","status":"Questionable","note":"Ankle. Limited Thursday."}],"notes":"Based on Thursday practice reports. Friday game designations are not out yet. Joe Burrow and Caleb Williams practiced in full."},"nba":{"flags":[{"player":"Jaylen Brown","team":"PHI","status":"Out","note":"Hamstring."},{"player":"Dean Wade","team":"PHI","status":"Out","note":"Hamstring."},{"player":"Ariel Hukporti","team":"PHI","status":"Out","note":"Achilles, season."},{"player":"CJ McCollum","team":"ATL","status":"Out","note":"Calf."},{"player":"Asa Newell","team":"ATL","status":"Out","note":"Toe surgery."},{"player":"Mouhamed Gueye","team":"ATL","status":"Out","note":"Foot."},{"player":"Henri Veesaar","team":"ATL","status":"Out","note":"ACL, season."},{"player":"Marcus Sasser","team":"DAL","status":"Doubtful","note":"Leg."},{"player":"Caleb Martin","team":"DAL","status":"Doubtful","note":"Ankle."},{"player":"Dereck Lively II","team":"DAL","status":"Out","note":"Foot."},{"player":"Tarik Biberovic","team":"DAL","status":"Out","note":"Heel."},{"player":"Jayden Quaintance","team":"SAS","status":"Out","note":"Knee."},{"player":"Tobias Harris","team":"SAS","status":"Out","note":"Calf."}],"notes":"Morning report for tonight, ATL vs PHI and DAL vs SAS. The 4 PM run refreshes it."}}
+{
+ "date": "2026-12-04",
+ "nfl": {
+  "flags": [
+   {
+    "player": "Bhayshul Tuten",
+    "team": "JAX",
+    "status": "Doubtful",
+    "note": "Ankle. No practice Wednesday or Thursday."
+   },
+   {
+    "player": "Parker Washington",
+    "team": "JAX",
+    "status": "Questionable",
+    "note": "Shoulder. No practice Wednesday or Thursday."
+   },
+   {
+    "player": "Justin Herbert",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Concussion. Full practice Friday."
+   },
+   {
+    "player": "David Njoku",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Shoulder. Limited Friday."
+   },
+   {
+    "player": "Drake Maye",
+    "team": "NE",
+    "status": "Out",
+    "note": "Fibula."
+   },
+   {
+    "player": "A.J. Brown",
+    "team": "NE",
+    "status": "Out",
+    "note": "Hamstring. Injured reserve."
+   },
+   {
+    "player": "Romeo Doubs",
+    "team": "NE",
+    "status": "Questionable",
+    "note": "Returning from IR, not yet activated."
+   },
+   {
+    "player": "TreVeyon Henderson",
+    "team": "NE",
+    "status": "Out",
+    "note": "Injured reserve."
+   },
+   {
+    "player": "Tee Higgins",
+    "team": "CIN",
+    "status": "Questionable",
+    "note": "Listed questionable Friday."
+   },
+   {
+    "player": "Deshaun Watson",
+    "team": "CLE",
+    "status": "Out",
+    "note": "Knee. Out for the season."
+   },
+   {
+    "player": "Denzel Boston",
+    "team": "CLE",
+    "status": "Questionable",
+    "note": "Quad. Did not practice Wednesday."
+   },
+   {
+    "player": "Colston Loveland",
+    "team": "CHI",
+    "status": "Out",
+    "note": "Knee (MCL). Week to week."
+   },
+   {
+    "player": "Juwan Johnson",
+    "team": "NO",
+    "status": "Questionable",
+    "note": "Hamstring. Limited Wednesday."
+   },
+   {
+    "player": "Jordan Addison",
+    "team": "MIN",
+    "status": "Questionable",
+    "note": "Thumb. Limited Wednesday."
+   },
+   {
+    "player": "Jahan Dotson",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Hamstring. Ruled out Friday."
+   },
+   {
+    "player": "Kayshon Boutte",
+    "team": "HOU",
+    "status": "Out",
+    "note": "Hip."
+   },
+   {
+    "player": "Jake Ferguson",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Knee and ankle. In rehab."
+   },
+   {
+    "player": "Jonathan Mingo",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Listed out on ESPN."
+   },
+   {
+    "player": "Malik Washington",
+    "team": "MIA",
+    "status": "Out",
+    "note": "Torn ACL. Out for the season."
+   },
+   {
+    "player": "De'Von Achane",
+    "team": "MIA",
+    "status": "Out",
+    "note": "Knee. Injured reserve."
+   },
+   {
+    "player": "Malik Willis",
+    "team": "MIA",
+    "status": "Out",
+    "note": "Injured reserve."
+   },
+   {
+    "player": "Puka Nacua",
+    "team": "LA",
+    "status": "Out",
+    "note": "Knee. Injured reserve."
+   },
+   {
+    "player": "Davante Adams",
+    "team": "LA",
+    "status": "Out",
+    "note": "Hamstring. Injured reserve."
+   },
+   {
+    "player": "Davis Allen",
+    "team": "LA",
+    "status": "Out",
+    "note": "Ankle. Injured reserve."
+   },
+   {
+    "player": "Gardner Minshew",
+    "team": "ARI",
+    "status": "Out",
+    "note": "Elbow surgery. Injured reserve."
+   },
+   {
+    "player": "Michael Wilson",
+    "team": "ARI",
+    "status": "Out",
+    "note": "Neck. Injured reserve."
+   },
+   {
+    "player": "Roman Wilson",
+    "team": "PIT",
+    "status": "Out",
+    "note": "Finger. Injured reserve."
+   },
+   {
+    "player": "Terry McLaurin",
+    "team": "WAS",
+    "status": "Out",
+    "note": "Knee. Injured reserve."
+   },
+   {
+    "player": "Jalen Hurts",
+    "team": "PHI",
+    "status": "Out",
+    "note": "Blood clots. Expected to miss the rest of the season."
+   },
+   {
+    "player": "Jaxson Dart",
+    "team": "NYG",
+    "status": "Out",
+    "note": "Knee surgery. Injured reserve."
+   },
+   {
+    "player": "Kimani Vidal",
+    "team": "LAC",
+    "status": "Out",
+    "note": "Knee. Ruled out Friday."
+   },
+   {
+    "player": "Bam Knight",
+    "team": "ARI",
+    "status": "Doubtful",
+    "note": "Back."
+   },
+   {
+    "player": "Antonio Williams",
+    "team": "WAS",
+    "status": "Doubtful",
+    "note": "Knee. Surgery expected."
+   },
+   {
+    "player": "Christian Watson",
+    "team": "GB",
+    "status": "Questionable",
+    "note": "Concussion protocol and rib. Limited."
+   },
+   {
+    "player": "Josh Jacobs",
+    "team": "GB",
+    "status": "Questionable",
+    "note": "Finger. Limited Thursday."
+   },
+   {
+    "player": "Tyler Shough",
+    "team": "NO",
+    "status": "Out",
+    "note": "Shoulder. Ruled out Friday."
+   },
+   {
+    "player": "Deebo Samuel Sr.",
+    "team": "SF",
+    "status": "Out",
+    "note": "Shoulder. Ruled out Friday."
+   },
+   {
+    "player": "Saquon Barkley",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Neck. Limited Thursday."
+   },
+   {
+    "player": "DeVonta Smith",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Glute and elbow. Limited Thursday."
+   },
+   {
+    "player": "Dallas Goedert",
+    "team": "PHI",
+    "status": "Out",
+    "note": "Shoulder. Reported to miss Week 13."
+   },
+   {
+    "player": "Cam Skattebo",
+    "team": "NYG",
+    "status": "Questionable",
+    "note": "Calf. No practice Thursday."
+   },
+   {
+    "player": "Kenny Gainwell",
+    "team": "TB",
+    "status": "Out",
+    "note": "Shoulder. Injured reserve."
+   },
+   {
+    "player": "Brenton Strange",
+    "team": "JAX",
+    "status": "Questionable",
+    "note": "Concussion protocol."
+   },
+   {
+    "player": "Mack Hollins",
+    "team": "NE",
+    "status": "Questionable",
+    "note": "Ankle."
+   },
+   {
+    "player": "Carson Beck",
+    "team": "ARI",
+    "status": "Questionable",
+    "note": "Back. Did not practice Wednesday."
+   },
+   {
+    "player": "Alec Pierce",
+    "team": "IND",
+    "status": "Out",
+    "note": "Heel. Injured reserve."
+   },
+   {
+    "player": "Xavier Legette",
+    "team": "CAR",
+    "status": "Out",
+    "note": "Knee. Injured reserve."
+   },
+   {
+    "player": "Harold Fannin Jr.",
+    "team": "CLE",
+    "status": "Questionable",
+    "note": "Concussion. Limited Thursday."
+   },
+   {
+    "player": "Malik Nabers",
+    "team": "NYG",
+    "status": "Questionable",
+    "note": "Heel. No practice Wednesday or Thursday."
+   },
+   {
+    "player": "Matthew Golden",
+    "team": "GB",
+    "status": "Questionable",
+    "note": "Ankle. Limited Thursday."
+   },
+   {
+    "player": "Michael Pittman Jr.",
+    "team": "PIT",
+    "status": "Questionable",
+    "note": "Foot. Added Thursday, limited."
+   },
+   {
+    "player": "Mike Evans",
+    "team": "SF",
+    "status": "Questionable",
+    "note": "Achilles. No practice Thursday."
+   },
+   {
+    "player": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "status": "Questionable",
+    "note": "Hamstring. Practice status downgraded or limited Thursday."
+   },
+   {
+    "player": "David Montgomery",
+    "team": "HOU",
+    "status": "Questionable",
+    "note": "Foot. Limited Thursday."
+   },
+   {
+    "player": "Austin Ekeler",
+    "team": "WAS",
+    "status": "Questionable",
+    "note": "Downgraded to no practice Thursday."
+   },
+   {
+    "player": "Jakobi Meyers",
+    "team": "JAX",
+    "status": "Questionable",
+    "note": "Ankle. Limited Thursday."
+   },
+   {
+    "player": "Tre' Harris",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Back. Limited Friday."
+   },
+   {
+    "player": "Joe Burrow",
+    "team": "CIN",
+    "status": "Questionable",
+    "note": "Listed questionable Friday."
+   },
+   {
+    "player": "Michael Penix Jr.",
+    "team": "ATL",
+    "status": "Questionable",
+    "note": "Back. Did not practice Friday."
+   },
+   {
+    "player": "Isiah Pacheco",
+    "team": "DET",
+    "status": "Questionable",
+    "note": "Back."
+   },
+   {
+    "player": "Pat Freiermuth",
+    "team": "PIT",
+    "status": "Questionable",
+    "note": "Illness."
+   },
+   {
+    "player": "Jalen McMillan",
+    "team": "TB",
+    "status": "Questionable",
+    "note": "Knee and calf."
+   }
+  ],
+  "notes": "Based on Thursday practice reports. Friday game designations are not out yet. Joe Burrow and Caleb Williams practiced in full."
+ },
+ "nba": {
+  "flags": [
+   {
+    "player": "Jaylen Brown",
+    "team": "PHI",
+    "status": "Out",
+    "note": "Hamstring. Official report for tonight."
+   },
+   {
+    "player": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "note": "Hamstring."
+   },
+   {
+    "player": "Ariel Hukporti",
+    "team": "PHI",
+    "status": "Out",
+    "note": "Achilles, season."
+   },
+   {
+    "player": "CJ McCollum",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Calf."
+   },
+   {
+    "player": "Asa Newell",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Toe surgery."
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Foot."
+   },
+   {
+    "player": "Henri Veesaar",
+    "team": "ATL",
+    "status": "Out",
+    "note": "ACL."
+   },
+   {
+    "player": "Rafael Castro",
+    "team": "ATL",
+    "status": "Questionable",
+    "note": "Two-way."
+   },
+   {
+    "player": "Jalen Wilson",
+    "team": "ATL",
+    "status": "Questionable",
+    "note": "Two-way."
+   },
+   {
+    "player": "Tobias Harris",
+    "team": "SAS",
+    "status": "Out",
+    "note": "Calf."
+   },
+   {
+    "player": "Jayden Quaintance",
+    "team": "SAS",
+    "status": "Out",
+    "note": "Knee."
+   },
+   {
+    "player": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Foot surgery."
+   },
+   {
+    "player": "Tarik Biberovic",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Heel."
+   },
+   {
+    "player": "Sergio de Larrea",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Knee."
+   },
+   {
+    "player": "Caleb Martin",
+    "team": "DAL",
+    "status": "Doubtful",
+    "note": "Ankle."
+   },
+   {
+    "player": "Marcus Sasser",
+    "team": "DAL",
+    "status": "Doubtful",
+    "note": "Leg."
+   },
+   {
+    "player": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Questionable",
+    "note": "Groin."
+   }
+  ],
+  "notes": "Checked 4 PM ET for ATL vs PHI and DAL vs SAS. Embiid, James, Maxey, Wembanyama and Castle are not on the injury report."
+ }
+}
