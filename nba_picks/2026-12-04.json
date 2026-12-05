@@ -48,8 +48,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 4.0,
    "why": "5+ rebounds. Model has him at 7.1 tonight. Cleared 5 in 9 of his last 10 and 17 of his last 20. ATL gives up 6 percent more rebounds than average to his position. Teammates out: Jaylen Brown. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -98,8 +98,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 10.0,
    "why": "6+ rebounds. Model has him at 8.7 tonight. Cleared 6 in 10 of his last 10 and 17 of his last 20. PHI gives up 4 percent more rebounds than average to his position. Teammates out: CJ McCollum. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -144,8 +144,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 38.0,
    "why": "22+ pts+reb+ast. Model has him at 26.8 tonight. Cleared 22 in 8 of his last 10 and 17 of his last 20. DAL gives up 4 percent more pts+reb+ast than average to his position. Spread is 8.5, so some blowout risk."
   }
  ]
