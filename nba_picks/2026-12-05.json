@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 9.0,
    "why": "6+ rebounds. Model has him at 7.8 tonight. Cleared 6 in 8 of his last 10 and 14 of his last 20. MEM gives up 8 percent more rebounds than average to his position. Teammates out: Damian Lillard, Jrue Holiday. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 6.0,
    "why": "9+ rebounds. Model has him at 12.8 tonight. Cleared 9 in 9 of his last 10 and 17 of his last 20. MEM gives up 4 percent more rebounds than average to his position. Teammates out: Damian Lillard, Jrue Holiday. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -146,8 +146,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 27.0,
    "why": "18+ points. Model has him at 23.7 tonight. Cleared 18 in 9 of his last 10 and 18 of his last 20. DET gives up 0 percent more points than average to his position. Close game, 5.5 points either way, so he should play to the end."
   }
  ]
