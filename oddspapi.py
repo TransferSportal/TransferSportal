@@ -16,13 +16,16 @@ The key is read from the ODDSPAPI_KEY environment variable and is never printed.
 
     python oddspapi.py        # check run: fetches both sports, writes oddspapi_check.json
 """
-import json, os, sys, time, urllib.parse, urllib.request, urllib.error, datetime as dt
+import json, os, re, sys, time, urllib.parse, urllib.request, urllib.error, datetime as dt
 
 KEY = os.environ.get("ODDSPAPI_KEY", "").strip()
 BASE = "https://api.oddspapi.io/v4/"
 BOOK = "draftkings"
 NBA_T, NFL_T = 132, 31
 NFL_ANYTIME_YES, NFL_ANYTIME_NO = "14388", "14389"      # market 14388 "Player To Score TD", result
+# DraftKings' "X or more" ladders are separate markets; N+ is the same bet as Over N-0.5
+NBA_LADDERS = {"players-points": "pts", "players-rebounds": "reb",
+               "players-3pointers": "fg3", "players-ptsassreb": "pra"}
 NBA_STATS = {"playertotals-points": "pts", "playertotals-rebounds": "reb",
              "playertotals-3pointers": "fg3", "playertotals-ptsassreb": "pra"}
 _cat = None
@@ -139,7 +142,7 @@ def nba_lines(keep, norm, diag=None):
         games += 1
         a, b = names.get(str(f.get("participant1Id")), "?"), names.get(str(f.get("participant2Id")), "?")
         mks = (((f.get("bookmakerOdds") or {}).get(BOOK) or {}).get("markets") or {})
-        cand = {}
+        cand, ladder = {}, {}
         for mid, m in mks.items():
             c = cat.get(mid)
             if diag is not None and c:                    # check run only: which prop ladders exist
@@ -153,6 +156,16 @@ def nba_lines(keep, norm, diag=None):
                                 [c.get("marketType"), c.get("period"), c.get("handicap"), p.get("priceAmerican"),
                                  p.get("active"), p.get("mainLine")])
             if not c or c.get("period") != "result":
+                continue
+            lstat = NBA_LADDERS.get(c.get("marketType"))
+            if lstat:
+                rung_of = {str(o["outcomeId"]): str(o["outcomeName"]) for o in c.get("outcomes", [])}
+                if diag is not None:
+                    diag.setdefault("ladder_names", {}).setdefault(lstat, list(rung_of.values())[:15])
+                for oid, p in rows(m):
+                    n_ = re.fullmatch(r"\s*(\d+)\s*\+?\s*", rung_of.get(oid, ""))
+                    if n_:
+                        ladder.setdefault((pname(p["playerName"]), lstat), {})[int(n_.group(1)) - 0.5] = amer(p["priceAmerican"])
                 continue
             stat = NBA_STATS.get(c.get("marketType"))
             if not stat:
@@ -175,7 +188,8 @@ def nba_lines(keep, norm, diag=None):
             lines.setdefault(norm(nm), {})[stat] = {"line": h, "over": both[h]["over"], "under": both[h]["under"],
                                                     "name": nm, "game": f"{a} vs {b}",
                                                     # every Over rung DraftKings posts, so any floor pick can be priced
-                                                    "alts": {f"{x:g}": v["over"] for x, v in sorted(byl.items()) if "over" in v}}
+                                                    "alts": {f"{x:g}": pr for x, pr in sorted({**{x: v["over"] for x, v in byl.items() if "over" in v},
+                                                                             **ladder.get((nm, stat), {})}.items())}}
     return lines, games
 
 
