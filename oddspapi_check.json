@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08 17:44 UTC",
+ "fetched": "2026-12-08 17:45 UTC",
  "nfl_games": 14,
  "nfl_players_yes": 171,
  "nfl_players_with_no": 0,
@@ -41,175 +41,190 @@
  },
  "nba_diag": {
   "types": {
-   "playertotals-rebounds|result": 23,
-   "playertotals-ptsreb|result": 35,
-   "playertotals-assreb|result": 23,
    "playertotals-points|p1": 30,
-   "playertotals-assists|result": 13,
    "playertotals-ptsass|result": 40,
+   "playertotals-ptsreb|result": 35,
+   "playertotals-rebounds|result": 23,
    "playertotals-ptsassreb|result": 45,
-   "playertotals-assists|p1": 8,
-   "players-blocks|result": 2,
+   "playertotals-assreb|result": 23,
    "playertotals-points|result": 35,
-   "playertotals-3pointers|result": 7,
-   "players-assreb|result": 2,
-   "players-tripletriple|result": 2,
-   "playertotals-blocks|result": 3,
-   "players-rebounds|result": 2,
    "playertotals-rebounds|p1": 11,
-   "players-assists|result": 2,
-   "players-steals|result": 2,
+   "playertotals-assists|result": 13,
+   "playertotals-blocks|result": 3,
+   "playertotals-assists|p1": 8,
+   "players-assreb|result": 2,
    "players-firstpoint|result": 2,
-   "players-ptsass|result": 2,
-   "players-ptsreb|result": 2,
-   "playertotals-steals|result": 5,
-   "players-3pointers|result": 2,
    "playertotals-stlblo|result": 3,
+   "playertotals-3pointers|result": 7,
+   "players-rebounds|result": 2,
    "players-points|result": 2,
    "players-ptsassreb|result": 2,
-   "players-doubledouble|result": 2
+   "players-tripletriple|result": 2,
+   "players-ptsass|result": 2,
+   "playertotals-steals|result": 5,
+   "players-ptsreb|result": 2,
+   "players-3pointers|result": 2,
+   "players-assists|result": 2,
+   "players-doubledouble|result": 2,
+   "players-steals|result": 2,
+   "players-blocks|result": 2
   },
-  "who": "George, Paul",
+  "who": "Alexander-Walker, Nickeil",
   "one_player_reb": [
    [
     "playertotals-rebounds",
     "result",
-    4.5,
-    "-152",
-    false,
-    false
-   ],
-   [
-    "playertotals-rebounds",
-    "result",
-    4.5,
-    "115",
-    false,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "-185",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "107",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "-395",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "-1064",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "195",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "1100",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "358",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "640",
-    true,
-    false
-   ],
-   [
-    "players-rebounds",
-    "result",
-    0.0,
-    "1840",
-    true,
-    false
-   ],
-   [
-    "playertotals-rebounds",
-    "p1",
-    3.5,
-    "1140",
-    true,
-    false
-   ],
-   [
-    "playertotals-rebounds",
-    "p1",
     2.5,
-    "375",
+    "125",
     true,
     false
    ],
    [
     "playertotals-rebounds",
     "result",
-    5.5,
-    "106",
+    2.5,
+    "-165",
     true,
     false
    ],
    [
     "playertotals-rebounds",
     "result",
-    5.5,
-    "-139",
-    true,
+    3.5,
+    "132",
+    false,
     false
    ],
    [
     "playertotals-rebounds",
     "result",
-    11.5,
-    "2700",
+    3.5,
+    "-175",
+    false,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "134",
     true,
     false
    ],
    [
-    "playertotals-rebounds",
-    "p1",
-    1.5,
-    "120",
+    "players-rebounds",
+    "result",
+    0.0,
+    "1620",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "2600",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "270",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "521",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "-166",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "970",
     true,
     false
    ]
-  ]
+  ],
+  "ladder_names": {
+   "reb": [
+    "0",
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+",
+    "9+",
+    "10+",
+    "11+"
+   ],
+   "pts": [
+    "0",
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+",
+    "9+",
+    "10+",
+    "11+",
+    "12+",
+    "13+",
+    "14+"
+   ],
+   "pra": [
+    "0",
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+",
+    "9+",
+    "10+",
+    "11+",
+    "12+",
+    "13+",
+    "14+"
+   ],
+   "fg3": [
+    "0",
+    "1+",
+    "2+",
+    "3+",
+    "4+",
+    "5+",
+    "6+",
+    "7+",
+    "8+",
+    "9+",
+    "10+"
+   ]
+  }
  },
- "nba_with_rung_below_main": "1/120",
+ "nba_with_rung_below_main": "99/120",
  "nba_games": 2,
  "nba_players": 32,
  "nba_stats_count": {
@@ -219,59 +234,7 @@
   "pra": 28
  },
  "nba_sample": {
-  "aaron wiggins": {
-   "pra": {
-    "line": 20.5,
-    "over": -109,
-    "under": -121,
-    "name": "Aaron Wiggins",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "20.5": -109
-    }
-   },
-   "fg3": {
-    "line": 2.5,
-    "over": -133,
-    "under": 101,
-    "name": "Aaron Wiggins",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "2.5": -133
-    }
-   },
-   "reb": {
-    "line": 3.5,
-    "over": -123,
-    "under": -107,
-    "name": "Aaron Wiggins",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "3.5": -123
-    }
-   },
-   "pts": {
-    "line": 14.5,
-    "over": -104,
-    "under": -123,
-    "name": "Aaron Wiggins",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "14.5": -104
-    }
-   }
-  },
   "neemias queta": {
-   "fg3": {
-    "line": 0.5,
-    "over": 548,
-    "under": -833,
-    "name": "Neemias Queta",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "0.5": 548
-    }
-   },
    "reb": {
     "line": 6.5,
     "over": -141,
@@ -279,11 +242,46 @@
     "name": "Neemias Queta",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "6.5": -141,
+     "2.5": -3846,
+     "3.5": -1099,
+     "4.5": -467,
+     "5.5": -246,
+     "6.5": -142,
+     "7.5": 116,
+     "8.5": 183,
+     "9.5": 283,
+     "10.5": 444,
      "11.5": 680,
      "12.5": 1020,
      "13.5": 1480,
      "14.5": 2100
+    }
+   },
+   "pts": {
+    "line": 9.5,
+    "over": -134,
+    "under": 105,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "5.5": -629,
+     "7.5": -268,
+     "9.5": -134,
+     "11.5": 135,
+     "14.5": 317,
+     "17.5": 690,
+     "19.5": 1120,
+     "24.5": 2900
+    }
+   },
+   "fg3": {
+    "line": 0.5,
+    "over": 548,
+    "under": -833,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": 532
     }
    },
    "pra": {
@@ -293,127 +291,125 @@
     "name": "Neemias Queta",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "19.5": -106
-    }
-   },
-   "pts": {
-    "line": 10.5,
-    "over": 103,
-    "under": -131,
-    "name": "Neemias Queta",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "10.5": 103
+     "9.5": -2326,
+     "14.5": -350,
+     "19.5": -106,
+     "24.5": 259,
+     "29.5": 690,
+     "34.5": 1660
     }
    }
   },
-  "jordan walsh": {
-   "fg3": {
-    "line": 0.5,
-    "over": -133,
-    "under": 101,
-    "name": "Jordan Walsh",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "0.5": -133
-    }
-   },
+  "jalen johnson": {
    "reb": {
-    "line": 3.5,
-    "over": 118,
-    "under": -156,
-    "name": "Jordan Walsh",
+    "line": 9.5,
+    "over": -122,
+    "under": -107,
+    "name": "Jalen Johnson",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "3.5": 118
+     "4.5": -3571,
+     "5.5": -1299,
+     "6.5": -621,
+     "7.5": -336,
+     "8.5": -201,
+     "9.5": -124,
+     "10.5": 129,
+     "11.5": 204,
+     "12.5": 313,
+     "13.5": 484,
+     "14.5": 750
     }
    },
-   "pts": {
-    "line": 4.5,
-    "over": -130,
-    "under": 102,
-    "name": "Jordan Walsh",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "4.5": -130
-    }
-   }
-  },
-  "kingston flemings": {
    "fg3": {
-    "line": 0.5,
-    "over": -133,
-    "under": 101,
-    "name": "Kingston Flemings",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "0.5": -133
-    }
-   },
-   "pts": {
-    "line": 7.5,
-    "over": -124,
-    "under": -103,
-    "name": "Kingston Flemings",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "7.5": -124
-    }
-   },
-   "reb": {
-    "line": 3.5,
+    "line": 1.5,
     "over": 106,
-    "under": -139,
-    "name": "Kingston Flemings",
+    "under": -140,
+    "name": "Jalen Johnson",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "3.5": 106
+     "0.5": -422,
+     "1.5": 106,
+     "2.5": 318,
+     "3.5": 870,
+     "4.5": 1980
     }
    },
    "pra": {
-    "line": 15.5,
-    "over": -120,
-    "under": -109,
-    "name": "Kingston Flemings",
+    "line": 37.5,
+    "over": -114,
+    "under": -116,
+    "name": "Jalen Johnson",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "15.5": -120
-    }
-   }
-  },
-  "baylor scheierman": {
-   "fg3": {
-    "line": 0.5,
-    "over": -226,
-    "under": 169,
-    "name": "Baylor Scheierman",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "0.5": -226
-    }
-   },
-   "reb": {
-    "line": 2.5,
-    "over": -131,
-    "under": 100,
-    "name": "Baylor Scheierman",
-    "game": "Atlanta Hawks vs Boston Celtics",
-    "alts": {
-     "2.5": -131
+     "24.5": -1562,
+     "29.5": -481,
+     "34.5": -190,
+     "37.5": -114,
+     "39.5": 122,
+     "44.5": 281,
+     "49.5": 640,
+     "54.5": 1380,
+     "59.5": 2400
     }
    },
    "pts": {
-    "line": 4.5,
-    "over": -133,
-    "under": 104,
-    "name": "Baylor Scheierman",
+    "line": 21.5,
+    "over": -110,
+    "under": -116,
+    "name": "Jalen Johnson",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "4.5": -133
+     "11.5": -1695,
+     "14.5": -599,
+     "17.5": -271,
+     "19.5": -171,
+     "21.5": -110,
+     "24.5": 168,
+     "29.5": 456,
+     "34.5": 1200,
+     "39.5": 2600
     }
    }
   },
   "dyson daniels": {
+   "reb": {
+    "line": 7.5,
+    "over": -148,
+    "under": 112,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "3.5": -2941,
+     "4.5": -1020,
+     "5.5": -465,
+     "6.5": -252,
+     "7.5": -145,
+     "8.5": 114,
+     "9.5": 182,
+     "10.5": 293,
+     "11.5": 471,
+     "12.5": 740,
+     "13.5": 1120,
+     "14.5": 1680
+    }
+   },
+   "pts": {
+    "line": 9.5,
+    "over": -116,
+    "under": -110,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "5.5": -568,
+     "7.5": -233,
+     "9.5": -115,
+     "11.5": 164,
+     "14.5": 407,
+     "17.5": 900,
+     "19.5": 1540
+    }
+   },
    "fg3": {
     "line": 0.5,
     "over": 114,
@@ -421,7 +417,9 @@
     "name": "Dyson Daniels",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "0.5": 114
+     "0.5": 113,
+     "1.5": 587,
+     "2.5": 2100
     }
    },
    "pra": {
@@ -431,34 +429,216 @@
     "name": "Dyson Daniels",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "23.5": -113
+     "14.5": -1639,
+     "19.5": -314,
+     "23.5": -117,
+     "24.5": 108,
+     "29.5": 323,
+     "34.5": 960,
+     "39.5": 2100
     }
-   },
+   }
+  },
+  "onyeka okongwu": {
    "reb": {
     "line": 7.5,
-    "over": -148,
-    "under": 112,
-    "name": "Dyson Daniels",
+    "over": 106,
+    "under": -140,
+    "name": "Onyeka Okongwu",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "7.5": -148,
-     "11.5": 471,
-     "12.5": 740,
-     "13.5": 1120,
-     "14.5": 1680
+     "3.5": -1389,
+     "4.5": -585,
+     "5.5": -295,
+     "6.5": -163,
+     "7.5": 104,
+     "8.5": 175,
+     "9.5": 285,
+     "10.5": 461,
+     "11.5": 740,
+     "12.5": 1160,
+     "13.5": 1740,
+     "14.5": 2500
+    }
+   },
+   "pra": {
+    "line": 22.5,
+    "over": -112,
+    "under": -118,
+    "name": "Onyeka Okongwu",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "14.5": -758,
+     "19.5": -213,
+     "22.5": -113,
+     "24.5": 132,
+     "29.5": 342,
+     "34.5": 850,
+     "39.5": 1920
+    }
+   },
+   "fg3": {
+    "line": 1.5,
+    "over": -160,
+    "under": 121,
+    "name": "Onyeka Okongwu",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": -629,
+     "1.5": -162,
+     "2.5": 160,
+     "3.5": 373,
+     "4.5": 800,
+     "5.5": 1620,
+     "6.5": 2900
     }
    },
    "pts": {
-    "line": 9.5,
-    "over": -112,
-    "under": -114,
-    "name": "Dyson Daniels",
+    "line": 12.5,
+    "over": -118,
+    "under": -108,
+    "name": "Onyeka Okongwu",
     "game": "Atlanta Hawks vs Boston Celtics",
     "alts": {
-     "9.5": -112
+     "5.5": -1099,
+     "7.5": -503,
+     "9.5": -262,
+     "11.5": -150,
+     "12.5": -119,
+     "14.5": 136,
+     "17.5": 270,
+     "19.5": 417,
+     "24.5": 1240,
+     "29.5": 2700
+    }
+   }
+  },
+  "jayson tatum": {
+   "reb": {
+    "line": 7.5,
+    "over": -142,
+    "under": 108,
+    "name": "Jayson Tatum",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "3.5": -4167,
+     "4.5": -1176,
+     "5.5": -493,
+     "6.5": -255,
+     "7.5": -143,
+     "8.5": 120,
+     "9.5": 202,
+     "10.5": 332,
+     "11.5": 539,
+     "12.5": 860,
+     "13.5": 1320,
+     "14.5": 1960
+    }
+   },
+   "fg3": {
+    "line": 2.5,
+    "over": -115,
+    "under": -115,
+    "name": "Jayson Tatum",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": -1961,
+     "1.5": -345,
+     "2.5": -116,
+     "3.5": 215,
+     "4.5": 479,
+     "5.5": 1040,
+     "6.5": 2100
+    }
+   },
+   "pts": {
+    "line": 25.5,
+    "over": -123,
+    "under": -103,
+    "name": "Jayson Tatum",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "17.5": -813,
+     "19.5": -469,
+     "24.5": -151,
+     "25.5": -123,
+     "29.5": 177,
+     "34.5": 465,
+     "39.5": 1100,
+     "44.5": 2500
+    }
+   },
+   "pra": {
+    "line": 41.5,
+    "over": -110,
+    "under": -119,
+    "name": "Jayson Tatum",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "29.5": -1316,
+     "34.5": -407,
+     "39.5": -156,
+     "41.5": -110,
+     "44.5": 152,
+     "49.5": 352,
+     "54.5": 770,
+     "59.5": 1620
+    }
+   }
+  },
+  "mitchell robinson": {
+   "reb": {
+    "line": 5.5,
+    "over": -145,
+    "under": 110,
+    "name": "Mitchell Robinson",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "2.5": -1163,
+     "3.5": -488,
+     "4.5": -250,
+     "5.5": -146,
+     "6.5": 113,
+     "7.5": 183,
+     "8.5": 284,
+     "9.5": 441,
+     "10.5": 680,
+     "11.5": 1020,
+     "12.5": 1500,
+     "13.5": 2100,
+     "14.5": 2700
+    }
+   },
+   "pra": {
+    "line": 12.5,
+    "over": -105,
+    "under": -126,
+    "name": "Mitchell Robinson",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "4.5": -2778,
+     "9.5": -257,
+     "12.5": -104,
+     "14.5": 161,
+     "19.5": 549,
+     "24.5": 1600
+    }
+   },
+   "pts": {
+    "line": 5.5,
+    "over": -104,
+    "under": -123,
+    "name": "Mitchell Robinson",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "5.5": -103,
+     "7.5": 227,
+     "9.5": 477,
+     "11.5": 960,
+     "14.5": 2200
     }
    }
   }
  },
- "nba_alt_rungs_avg": 1.3
+ "nba_alt_rungs_avg": 7.5
 }
