@@ -21,5 +21,5 @@ jobs:
           git config user.email "326551834+TransferSportal@users.noreply.github.com"
           git add oddspapi_check.json ev_test.json
           git commit -m "OddsPapi check result" || echo "nothing to commit"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push
