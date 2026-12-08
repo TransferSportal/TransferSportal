@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-08",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4065648",
+   "name": "Jayson Tatum",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -495,
+   "priced_at": "2026-12-08 21:12 UTC",
+   "break_even": 0.832,
+   "floor_record": "42-18",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "5104157",
+   "name": "Victor Wembanyama",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -1220,
+   "priced_at": "2026-12-08 21:12 UTC",
+   "break_even": 0.924,
+   "floor_record": "42-18",
+   "pays": false,
+   "main_line": 12.5
+  },
+  {
+   "pid": "4845367",
+   "name": "Stephon Castle",
+   "stat": "pra",
+   "line": 25.5,
+   "price": null,
+   "priced_at": "2026-12-08 21:12 UTC",
+   "break_even": null,
+   "floor_record": "42-18",
+   "pays": false,
+   "main_line": 28.5,
+   "next_rung": {
+    "line": 28.5,
+    "price": -105
+   }
+  }
+ ]
+}

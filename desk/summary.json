@@ -1,0 +1,32 @@
+{
+ "all": {
+  "w": 0,
+  "l": 0,
+  "priced": 0,
+  "units": 0
+ },
+ "pays": {
+  "w": 0,
+  "l": 0,
+  "priced": 0,
+  "units": 0
+ },
+ "overpriced": {
+  "w": 0,
+  "l": 0,
+  "priced": 0,
+  "units": 0
+ },
+ "vetoed": {
+  "w": 0,
+  "l": 0,
+  "priced": 0,
+  "units": 0
+ },
+ "kept": {
+  "w": 0,
+  "l": 0,
+  "priced": 0,
+  "units": 0
+ }
+}
