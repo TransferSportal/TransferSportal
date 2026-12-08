@@ -46,8 +46,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 3.0,
    "why": "2+ threes. Model has him at 2.9 tonight. Cleared 2 in 8 of his last 10 and 17 of his last 20. NO gives up 9 percent more threes than average to his position. Teammates out: Moses Moody. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 24.0,
    "why": "17+ points. Model has him at 23.4 tonight. Cleared 17 in 10 of his last 10 and 17 of his last 20. CHI gives up 6 percent more points than average to his position. Teammates out: Moritz Wagner. Close game, 2.5 points either way, so he should play to the end."
   },
   {
@@ -146,8 +146,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 5.0,
    "why": "2+ threes. Model has him at 3.8 tonight. Cleared 2 in 8 of his last 10 and 17 of his last 20. CHI gives up 4 percent more threes than average to his position. Teammates out: Moritz Wagner. Close game, 2.5 points either way, so he should play to the end."
   },
   {
@@ -194,8 +194,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 9.0,
    "why": "6+ rebounds. Model has him at 7.8 tonight. Cleared 6 in 9 of his last 10 and 16 of his last 20. NO gives up 6 percent more rebounds than average to his position. Teammates out: Moses Moody. Close game, 3.5 points either way, so he should play to the end."
   },
   {
@@ -242,8 +242,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 22.0,
    "why": "27+ pts+reb+ast. Model has him at 34.2 tonight. Cleared 27 in 8 of his last 10 and 15 of his last 20. IND gives up 6 percent more pts+reb+ast than average to his position. Close game, 2.5 points either way, so he should play to the end."
   }
  ]
