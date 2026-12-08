@@ -128,7 +128,7 @@ def nfl_td_games(team_full, now=None):
     return out
 
 
-def nba_lines(keep, norm):
+def nba_lines(keep, norm, diag=None):
     """({norm name: {stat: {line, over, under, name, game}}}, games). keep(startTime) picks the games."""
     cat = catalog()
     names = teams(11)
@@ -142,6 +142,16 @@ def nba_lines(keep, norm):
         cand = {}
         for mid, m in mks.items():
             c = cat.get(mid)
+            if diag is not None and c:                    # check run only: which prop ladders exist
+                k = f"{c.get('marketType')}|{c.get('period')}"
+                diag.setdefault("types", {})[k] = diag.get("types", {}).get(k, 0) + 1
+                for oc in (m.get("outcomes") or {}).values():
+                    for p in (oc.get("players") or {}).values():
+                        who = diag.setdefault("who", p.get("playerName"))
+                        if p.get("playerName") == who and "rebounds" in str(c.get("marketType")):
+                            diag.setdefault("one_player_reb", []).append(
+                                [c.get("marketType"), c.get("period"), c.get("handicap"), p.get("priceAmerican"),
+                                 p.get("active"), p.get("mainLine")])
             if not c or c.get("period") != "result":
                 continue
             stat = NBA_STATS.get(c.get("marketType"))
@@ -187,7 +197,11 @@ if __name__ == "__main__":
         res["nfl_error"] = str(e)[:200]
     try:
         horizon = now + dt.timedelta(hours=36)
-        ln, n = nba_lines(lambda t: now < t < horizon, norm)
+        diag = {}
+        ln, n = nba_lines(lambda t: now < t < horizon, norm, diag)
+        res["nba_diag"] = diag
+        ent = [e for v in ln.values() for e in v.values()]
+        res["nba_with_rung_below_main"] = f"{sum(1 for e in ent if any(float(x) < e['line'] for x in e['alts']))}/{len(ent)}"
         res["nba_games"] = n
         res["nba_players"] = len(ln)
         res["nba_stats_count"] = {s: sum(1 for v in ln.values() if s in v) for s in ("pts", "reb", "fg3", "pra")}
@@ -201,3 +215,4 @@ if __name__ == "__main__":
     txt = json.dumps(res, indent=1, default=str).replace(KEY, "***")
     open("oddspapi_check.json", "w").write(txt)
     print(txt[:1500])
+    print("DIAG", json.dumps({k: res.get(k) for k in ("nba_with_rung_below_main", "nba_alt_rungs_avg", "nba_diag")}, default=str))
