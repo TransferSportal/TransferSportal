@@ -163,7 +163,9 @@ def nba_lines(keep, norm):
             mains = [h for h, v in both.items() if v["main"]]
             h = min(mains or both, key=gap)
             lines.setdefault(norm(nm), {})[stat] = {"line": h, "over": both[h]["over"], "under": both[h]["under"],
-                                                    "name": nm, "game": f"{a} vs {b}"}
+                                                    "name": nm, "game": f"{a} vs {b}",
+                                                    # every Over rung DraftKings posts, so any floor pick can be priced
+                                                    "alts": {f"{x:g}": v["over"] for x, v in sorted(byl.items()) if "over" in v}}
     return lines, games
 
 
@@ -190,6 +192,8 @@ if __name__ == "__main__":
         res["nba_players"] = len(ln)
         res["nba_stats_count"] = {s: sum(1 for v in ln.values() if s in v) for s in ("pts", "reb", "fg3", "pra")}
         res["nba_sample"] = {k: ln[k] for k in list(ln)[:6]}
+        rungs = [len(s["alts"]) for v in ln.values() for s in v.values()]
+        res["nba_alt_rungs_avg"] = round(sum(rungs) / len(rungs), 1) if rungs else 0
         for want in ("ivica zubac", "aaron nesmith", "jalen brunson"):
             if want in ln: res.setdefault("nba_named", {})[want] = ln[want]
     except Exception as e:
