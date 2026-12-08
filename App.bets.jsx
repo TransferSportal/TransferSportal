@@ -145,7 +145,8 @@ function bkDay(s) { return new Date(s + 'T12:00:00'); }
 function bkIso(d) { const p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
 function bkMon(d) { const x = new Date(d); x.setHours(12, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; }
 function bkWhen(b) {
-  if (b.type === 'parlay') { const ds = (b.legs || []).map(l => l.gameDate).filter(Boolean).sort(); if (ds.length) return ds[ds.length - 1]; }
+  // a lost parlay counts on the day its first leg lost; otherwise on its last game
+  if (b.type === 'parlay') { const all = b.legs || [], lost = all.filter(l => l.status === 'loss' && l.gameDate), ds = (lost.length ? lost : all).map(l => l.gameDate).filter(Boolean).sort(); if (ds.length) return ds[lost.length ? 0 : ds.length - 1]; }
   return b.gameDate || (b.placedAt || '').slice(0, 10);
 }
 function bkShort(n) { const a = Math.abs(n); return (n < 0 ? '-$' : '+$') + (a >= 100 ? Math.round(a) : a.toFixed(a % 1 ? 1 : 0)); }
