@@ -1,288 +1,464 @@
 {
- "fetched": "2026-11-13 18:12 UTC",
- "nfl_games": 13,
- "nfl_players_yes": 346,
+ "fetched": "2026-12-08 17:44 UTC",
+ "nfl_games": 14,
+ "nfl_players_yes": 171,
  "nfl_players_with_no": 0,
  "nfl_events": [
-  "Detroit Lions vs New England Patriots DET/NE",
-  "Atlanta Falcons vs Kansas City Chiefs ATL/KC",
-  "Cleveland Browns vs Houston Texans CLE/HOU",
-  "Green Bay Packers vs Minnesota Vikings GB/MIN",
-  "Indianapolis Colts vs Miami Dolphins IND/MIA",
-  "New Orleans Saints vs Carolina Panthers CAR/NO",
-  "New York Jets vs Buffalo Bills BUF/NYJ",
-  "Tennessee Titans vs Jacksonville Jaguars JAX/TEN",
-  "Arizona Cardinals vs Los Angeles Rams ARI/LA",
-  "Las Vegas Raiders vs Seattle Seahawks LV/SEA",
-  "Dallas Cowboys vs San Francisco 49ers DAL/SF",
-  "Cincinnati Bengals vs Pittsburgh Steelers CIN/PIT",
-  "Baltimore Ravens vs Los Angeles Chargers BAL/LAC"
+  "New England Patriots vs Minnesota Vikings MIN/NE",
+  "Baltimore Ravens vs Tampa Bay Buccaneers BAL/TB",
+  "Carolina Panthers vs New Orleans Saints CAR/NO",
+  "Cleveland Browns vs Atlanta Falcons ATL/CLE",
+  "Detroit Lions vs Tennessee Titans DET/TEN",
+  "Miami Dolphins vs Chicago Bears CHI/MIA",
+  "New York Jets vs Denver Broncos DEN/NYJ",
+  "Philadelphia Eagles vs Indianapolis Colts IND/PHI",
+  "Washington Commanders vs Houston Texans HOU/WAS",
+  "Cincinnati Bengals vs Kansas City Chiefs CIN/KC",
+  "Las Vegas Raiders vs Los Angeles Chargers LAC/LV",
+  "Seattle Seahawks vs New York Giants NYG/SEA",
+  "San Francisco 49ers vs Los Angeles Rams LA/SF",
+  "Green Bay Packers vs Buffalo Bills BUF/GB"
  ],
  "nfl_sample": {
-  "Brock Wright": {
-   "yes": 1000.0
+  "Demario Douglas": {
+   "yes": 550.0
   },
-  "Cameron Latu": {
+  "DeeJay Dallas": {
+   "yes": 2800.0
+  },
+  "Rhamondre Stevenson": {
+   "yes": 100.0
+  },
+  "Eli Raridon": {
+   "yes": 500.0
+  },
+  "Efton Chism": {
    "yes": 2500.0
   },
-  "Sione Vaki": {
-   "yes": 600.0
-  },
-  "Jameson Williams": {
-   "yes": 195.0
-  },
-  "Drake Maye": {
-   "yes": 300.0
-  },
-  "Jackson Meeks": {
-   "yes": 1800.0
+  "Myles Price": {
+   "yes": 850.0
   }
  },
- "nba_games": 9,
- "nba_players": 120,
+ "nba_diag": {
+  "types": {
+   "playertotals-rebounds|result": 23,
+   "playertotals-ptsreb|result": 35,
+   "playertotals-assreb|result": 23,
+   "playertotals-points|p1": 30,
+   "playertotals-assists|result": 13,
+   "playertotals-ptsass|result": 40,
+   "playertotals-ptsassreb|result": 45,
+   "playertotals-assists|p1": 8,
+   "players-blocks|result": 2,
+   "playertotals-points|result": 35,
+   "playertotals-3pointers|result": 7,
+   "players-assreb|result": 2,
+   "players-tripletriple|result": 2,
+   "playertotals-blocks|result": 3,
+   "players-rebounds|result": 2,
+   "playertotals-rebounds|p1": 11,
+   "players-assists|result": 2,
+   "players-steals|result": 2,
+   "players-firstpoint|result": 2,
+   "players-ptsass|result": 2,
+   "players-ptsreb|result": 2,
+   "playertotals-steals|result": 5,
+   "players-3pointers|result": 2,
+   "playertotals-stlblo|result": 3,
+   "players-points|result": 2,
+   "players-ptsassreb|result": 2,
+   "players-doubledouble|result": 2
+  },
+  "who": "George, Paul",
+  "one_player_reb": [
+   [
+    "playertotals-rebounds",
+    "result",
+    4.5,
+    "-152",
+    false,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "result",
+    4.5,
+    "115",
+    false,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "-185",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "107",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "-395",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "-1064",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "195",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "1100",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "358",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "640",
+    true,
+    false
+   ],
+   [
+    "players-rebounds",
+    "result",
+    0.0,
+    "1840",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "p1",
+    3.5,
+    "1140",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "p1",
+    2.5,
+    "375",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "result",
+    5.5,
+    "106",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "result",
+    5.5,
+    "-139",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "result",
+    11.5,
+    "2700",
+    true,
+    false
+   ],
+   [
+    "playertotals-rebounds",
+    "p1",
+    1.5,
+    "120",
+    true,
+    false
+   ]
+  ]
+ },
+ "nba_with_rung_below_main": "1/120",
+ "nba_games": 2,
+ "nba_players": 32,
  "nba_stats_count": {
-  "pts": 119,
-  "reb": 112,
-  "fg3": 102,
-  "pra": 95
+  "pts": 32,
+  "reb": 31,
+  "fg3": 29,
+  "pra": 28
  },
  "nba_sample": {
-  "karl anthony towns": {
-   "reb": {
-    "line": 12.5,
-    "over": -124,
-    "under": -106,
-    "name": "Karl-Anthony Towns",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
+  "aaron wiggins": {
    "pra": {
-    "line": 37.5,
-    "over": -116,
-    "under": -113,
-    "name": "Karl-Anthony Towns",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "fg3": {
-    "line": 1.5,
-    "over": 123,
-    "under": -163,
-    "name": "Karl-Anthony Towns",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pts": {
     "line": 20.5,
-    "over": -123,
-    "under": -103,
-    "name": "Karl-Anthony Towns",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "pascal siakam": {
-   "reb": {
-    "line": 6.5,
-    "over": 108,
-    "under": -142,
-    "name": "Pascal Siakam",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "fg3": {
-    "line": 1.5,
-    "over": -106,
-    "under": -125,
-    "name": "Pascal Siakam",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 31.5,
-    "over": -107,
-    "under": -123,
-    "name": "Pascal Siakam",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pts": {
-    "line": 20.5,
-    "over": -121,
-    "under": -105,
-    "name": "Pascal Siakam",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "ivica zubac": {
-   "reb": {
-    "line": 10.5,
-    "over": 108,
-    "under": -142,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pts": {
-    "line": 12.5,
-    "over": -113,
-    "under": -113,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 25.5,
-    "over": -108,
-    "under": -122,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "andre drummond": {
-   "reb": {
-    "line": 6.5,
-    "over": -110,
-    "under": -120,
-    "name": "Andre Drummond",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "og anunoby": {
-   "reb": {
-    "line": 5.5,
-    "over": 114,
-    "under": -150,
-    "name": "OG Anunoby",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 25.5,
-    "over": -106,
-    "under": -125,
-    "name": "OG Anunoby",
-    "game": "Indiana Pacers vs New York Knicks"
+    "over": -109,
+    "under": -121,
+    "name": "Aaron Wiggins",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "20.5": -109
+    }
    },
    "fg3": {
     "line": 2.5,
-    "over": 135,
-    "under": -179,
-    "name": "OG Anunoby",
-    "game": "Indiana Pacers vs New York Knicks"
+    "over": -133,
+    "under": 101,
+    "name": "Aaron Wiggins",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "2.5": -133
+    }
+   },
+   "reb": {
+    "line": 3.5,
+    "over": -123,
+    "under": -107,
+    "name": "Aaron Wiggins",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "3.5": -123
+    }
    },
    "pts": {
-    "line": 17.5,
-    "over": -117,
-    "under": -109,
-    "name": "OG Anunoby",
-    "game": "Indiana Pacers vs New York Knicks"
+    "line": 14.5,
+    "over": -104,
+    "under": -123,
+    "name": "Aaron Wiggins",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "14.5": -104
+    }
    }
   },
-  "josh hart": {
+  "neemias queta": {
+   "fg3": {
+    "line": 0.5,
+    "over": 548,
+    "under": -833,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": 548
+    }
+   },
+   "reb": {
+    "line": 6.5,
+    "over": -141,
+    "under": 107,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "6.5": -141,
+     "11.5": 680,
+     "12.5": 1020,
+     "13.5": 1480,
+     "14.5": 2100
+    }
+   },
+   "pra": {
+    "line": 19.5,
+    "over": -106,
+    "under": -124,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "19.5": -106
+    }
+   },
+   "pts": {
+    "line": 10.5,
+    "over": 103,
+    "under": -131,
+    "name": "Neemias Queta",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "10.5": 103
+    }
+   }
+  },
+  "jordan walsh": {
+   "fg3": {
+    "line": 0.5,
+    "over": -133,
+    "under": 101,
+    "name": "Jordan Walsh",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": -133
+    }
+   },
+   "reb": {
+    "line": 3.5,
+    "over": 118,
+    "under": -156,
+    "name": "Jordan Walsh",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "3.5": 118
+    }
+   },
+   "pts": {
+    "line": 4.5,
+    "over": -130,
+    "under": 102,
+    "name": "Jordan Walsh",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "4.5": -130
+    }
+   }
+  },
+  "kingston flemings": {
+   "fg3": {
+    "line": 0.5,
+    "over": -133,
+    "under": 101,
+    "name": "Kingston Flemings",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": -133
+    }
+   },
+   "pts": {
+    "line": 7.5,
+    "over": -124,
+    "under": -103,
+    "name": "Kingston Flemings",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "7.5": -124
+    }
+   },
+   "reb": {
+    "line": 3.5,
+    "over": 106,
+    "under": -139,
+    "name": "Kingston Flemings",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "3.5": 106
+    }
+   },
+   "pra": {
+    "line": 15.5,
+    "over": -120,
+    "under": -109,
+    "name": "Kingston Flemings",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "15.5": -120
+    }
+   }
+  },
+  "baylor scheierman": {
+   "fg3": {
+    "line": 0.5,
+    "over": -226,
+    "under": 169,
+    "name": "Baylor Scheierman",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": -226
+    }
+   },
+   "reb": {
+    "line": 2.5,
+    "over": -131,
+    "under": 100,
+    "name": "Baylor Scheierman",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "2.5": -131
+    }
+   },
+   "pts": {
+    "line": 4.5,
+    "over": -133,
+    "under": 104,
+    "name": "Baylor Scheierman",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "4.5": -133
+    }
+   }
+  },
+  "dyson daniels": {
+   "fg3": {
+    "line": 0.5,
+    "over": 114,
+    "under": -150,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "0.5": 114
+    }
+   },
+   "pra": {
+    "line": 23.5,
+    "over": -113,
+    "under": -116,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "23.5": -113
+    }
+   },
    "reb": {
     "line": 7.5,
-    "over": 102,
-    "under": -135,
-    "name": "Josh Hart",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "fg3": {
-    "line": 1.5,
-    "over": 153,
-    "under": -204,
-    "name": "Josh Hart",
-    "game": "Indiana Pacers vs New York Knicks"
+    "over": -148,
+    "under": 112,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "7.5": -148,
+     "11.5": 471,
+     "12.5": 740,
+     "13.5": 1120,
+     "14.5": 1680
+    }
    },
    "pts": {
     "line": 9.5,
-    "over": -105,
-    "under": -121,
-    "name": "Josh Hart",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 20.5,
-    "over": -122,
-    "under": -108,
-    "name": "Josh Hart",
-    "game": "Indiana Pacers vs New York Knicks"
+    "over": -112,
+    "under": -114,
+    "name": "Dyson Daniels",
+    "game": "Atlanta Hawks vs Boston Celtics",
+    "alts": {
+     "9.5": -112
+    }
    }
   }
  },
- "nba_named": {
-  "ivica zubac": {
-   "reb": {
-    "line": 10.5,
-    "over": 108,
-    "under": -142,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pts": {
-    "line": 12.5,
-    "over": -113,
-    "under": -113,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 25.5,
-    "over": -108,
-    "under": -122,
-    "name": "Ivica Zubac",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "aaron nesmith": {
-   "reb": {
-    "line": 3.5,
-    "over": 107,
-    "under": -142,
-    "name": "Aaron Nesmith",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "fg3": {
-    "line": 1.5,
-    "over": -190,
-    "under": 143,
-    "name": "Aaron Nesmith",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pts": {
-    "line": 11.5,
-    "over": -119,
-    "under": -107,
-    "name": "Aaron Nesmith",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 16.5,
-    "over": -116,
-    "under": -113,
-    "name": "Aaron Nesmith",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  },
-  "jalen brunson": {
-   "pts": {
-    "line": 25.5,
-    "over": -107,
-    "under": -119,
-    "name": "Jalen Brunson",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "pra": {
-    "line": 35.5,
-    "over": -107,
-    "under": -123,
-    "name": "Jalen Brunson",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "reb": {
-    "line": 3.5,
-    "over": 115,
-    "under": -152,
-    "name": "Jalen Brunson",
-    "game": "Indiana Pacers vs New York Knicks"
-   },
-   "fg3": {
-    "line": 2.5,
-    "over": 107,
-    "under": -140,
-    "name": "Jalen Brunson",
-    "game": "Indiana Pacers vs New York Knicks"
-   }
-  }
- }
+ "nba_alt_rungs_avg": 1.3
 }
