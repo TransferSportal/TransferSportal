@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 10.0,
    "why": "6+ rebounds. Model has him at 8.7 tonight. Cleared 6 in 10 of his last 10 and 17 of his last 20. ATL gives up 6 percent more rebounds than average to his position. Close game, 5.5 points either way, so he should play to the end."
   },
   {
@@ -97,8 +97,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 14.0,
    "why": "8+ rebounds. Model has him at 12.2 tonight. Cleared 8 in 9 of his last 10 and 16 of his last 20. MEM gives up 8 percent more rebounds than average to his position. Teammates out: Luke Kornet. Spread is 9.5, so some blowout risk."
   },
   {
@@ -147,8 +147,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 28.0,
    "why": "26+ pts+reb+ast. Model has him at 32.7 tonight. Cleared 26 in 9 of his last 10 and 14 of his last 20. MEM gives up 4 percent more pts+reb+ast than average to his position. Teammates out: Luke Kornet. Spread is 9.5, so some blowout risk."
   }
  ]

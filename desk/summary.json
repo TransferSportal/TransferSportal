@@ -1,9 +1,9 @@
 {
  "all": {
-  "w": 0,
+  "w": 2,
   "l": 0,
-  "priced": 0,
-  "units": 0
+  "priced": 2,
+  "units": 0.28
  },
  "pays": {
   "w": 0,
@@ -12,10 +12,10 @@
   "units": 0
  },
  "overpriced": {
-  "w": 0,
+  "w": 2,
   "l": 0,
-  "priced": 0,
-  "units": 0
+  "priced": 2,
+  "units": 0.28
  },
  "vetoed": {
   "w": 0,
