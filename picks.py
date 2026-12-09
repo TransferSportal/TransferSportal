@@ -491,6 +491,13 @@ def complete_weeks(sched):
 
 
 def build(season=None, amend=None, td_only=False):
+    # Apply today's injury check first: Out, Doubtful and IR players leave the pool and Questionable players
+    # are discounted. apply_flags never blocks the build, and skips itself when daily.json is not from today.
+    try:
+        import apply_flags
+        apply_flags.main("data.json")
+    except Exception as e:
+        print("apply_flags skipped:", e)
     data = json.load(open("data.json"))
     gm = data.get("games_model") or json.load(open("games.json"))
     season = season or int(gm["meta"]["season"])
