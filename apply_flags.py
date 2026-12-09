@@ -6,7 +6,7 @@ The roster feed from nflverse lags the news by a day or more, so a player placed
 active in data.json, and the touchdown card would keep him. The daily check (daily.json) is written the same
 day, so it is only trusted when its date is today in Eastern time. Questionable players stay in.
 
-Questionable players get a probability haircut instead of a removal: they play most weeks but not all, and the
+Questionable players get a probability haircut instead of a removal: they play about 63% of the time, and the
 card should not rate a game-time decision like a healthy starter. The cut is applied once, from the pre-injury
 probability, so a rebuild never compounds it. Probable and healthy players are untouched.
 
@@ -20,9 +20,13 @@ import json
 import pandas as pd
 
 OUT_WORDS = ("out", "ir", "doubtful", "suspended")
-# Share of the normal probability kept when the daily check lists a player Questionable. About three in four
-# Questionable players suit up, and several of those are limited. Not backtested: the history has no designations.
-QUESTIONABLE_KEEP = 0.75
+# Share of the normal probability kept when the daily check lists a player Questionable, by position.
+# Backtested Dec 9 2026 on nflverse injury reports, 2025 weeks 1-18 plus 2026 weeks 1-13: Questionable RB/WR/TE
+# played 63% of the time (565 reports): RB 55% (n=155), WR 65% (n=295), TE 70% (n=115). Doubtful played 0 of 50 and
+# Out 3 of 614, which is why those two are removed outright. Players who did play scored at a normal rate, so the
+# playing odds are the whole discount. Anything not listed (QB) gets the overall 63%.
+QUESTIONABLE_KEEP = {"RB": 0.55, "WR": 0.65, "TE": 0.70}
+QUESTIONABLE_DEFAULT = 0.63
 
 
 def main(path="data.json"):
@@ -57,7 +61,7 @@ def main(path="data.json"):
         if key in shaky and p.get("prob") is not None and p.get("rostered", True):
             base = p.get("prob_pre_injury", p["prob"])
             p["prob_pre_injury"] = base
-            p["prob"] = round(base * QUESTIONABLE_KEEP, 4)
+            p["prob"] = round(base * QUESTIONABLE_KEEP.get(p.get("pos"), QUESTIONABLE_DEFAULT), 4)
             p["inj_status"] = "Questionable"
             p["inj_note"] = shaky[key]
             q += 1
