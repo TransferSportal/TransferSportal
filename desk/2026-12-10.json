@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-10",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "3992",
+   "name": "James Harden",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -329,
+   "priced_at": "2026-12-10 21:13 UTC",
+   "break_even": 0.767,
+   "floor_record": "45-18",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "4278585",
+   "name": "Collin Gillespie",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -291,
+   "priced_at": "2026-12-10 21:13 UTC",
+   "break_even": 0.744,
+   "floor_record": "45-18",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "4432194",
+   "name": "Day'Ron Sharpe",
+   "stat": "reb",
+   "line": 4.5,
+   "price": null,
+   "priced_at": "2026-12-10 21:13 UTC",
+   "break_even": null,
+   "floor_record": "45-18",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4066383",
+   "name": "Miles Bridges",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -431,
+   "priced_at": "2026-12-10 21:13 UTC",
+   "break_even": 0.812,
+   "floor_record": "45-18",
+   "pays": false,
+   "main_line": 6.5
+  },
+  {
+   "pid": "3149673",
+   "name": "Pascal Siakam",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -313,
+   "priced_at": "2026-12-10 21:13 UTC",
+   "break_even": 0.758,
+   "floor_record": "45-18",
+   "pays": false,
+   "main_line": 21.5
+  }
+ ]
+}
