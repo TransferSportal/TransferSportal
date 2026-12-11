@@ -66,6 +66,7 @@ N_PICKS = 5
 MIN_CARD = 3               # a card shorter than this is filled from looser spots, marked lean
 THIN_MU = 0.85             # thin-slate fill: opponent may allow a little less than average to his position
 THIN_PER_GAME = 4          # thin-slate fill: a one or two game slate needs more than 2 picks per game
+MIN_PRICE = -300           # Best 5 can use alt lines, but never a book price shorter than this (-350 is too short)
 FLOOR_MODE = True
 FLOOR_FRAC = {"pts": 0.75, "reb": 0.70, "pra": 0.80, "fg3": 0.60}   # floor is this share of tonight's projection (rounded to a whole number first)
 FLOOR_MIN = {"pts": 12, "reb": 5, "pra": 20, "fg3": 2}               # smallest floor worth showing
@@ -441,6 +442,8 @@ def thin_fill(n, now, picks, today):
         games[g] = games.get(g, 0) + 1; stats[c["stat"]] = stats.get(c["stat"], 0) + 1
     for lg in sorted(legs, key=lambda l: (-l["hit10"], -l["hit20"], -(l.get("p") or 0))):
         g = tuple(sorted((lg["team"], lg["opp"])))
+        if lg.get("price") is None or lg["price"] < MIN_PRICE:
+            continue
         if lg["pid"] in players or lg["hit10"] < 0.8 or games.get(g, 0) >= THIN_PER_GAME or stats.get(lg["stat"], 0) >= MAX_PER_STAT:
             continue
         if lg["name"] == "Donovan Mitchell":
@@ -470,7 +473,10 @@ def short_card(path, now):
     except Exception:
         return False
     ps = f.get("picks") or []
-    if not FLOOR_MODE or len(ps) >= MIN_CARD or any(c.get("result") for c in ps):
+    if not FLOOR_MODE or any(c.get("result") for c in ps):
+        return False
+    too_short = any(c.get("price") is not None and c["price"] < MIN_PRICE for c in ps)
+    if len(ps) >= MIN_CARD and not too_short:
         return False
     tips = [dt.datetime.fromisoformat(c["tip"].replace("Z", "+00:00")) for c in ps if c.get("tip")]
     return bool(tips) and now < min(tips)
@@ -695,7 +701,7 @@ def main(now=None):
         print(f"nba_picks: before {LOCK_HOUR}:00 Eastern, so today's card is not locked yet")
     elif not path.exists() or short_card(path, now):
         if FLOOR_MODE:
-            picks = choose(floor_candidates(n, now))
+            picks = [c for c in choose(floor_candidates(n, now)) if c.get("price") is None or c["price"] >= MIN_PRICE]
             if len(picks) < MIN_CARD:
                 picks = thin_fill(n, now, picks, today)
             for c in picks:
