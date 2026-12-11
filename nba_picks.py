@@ -590,6 +590,32 @@ def ladder_pool(n, now, files, cur):
     return out
 
 
+LADDER_DIR = HERE / "ladder_picks"
+
+
+def ladder_today(n, now, files, cur):
+    """The Ladder comes out with the Best 5: nothing before 4 PM Eastern, then built once and frozen for the day.
+    A frozen file is never rewritten. If the first run after 4 PM has no priced legs, nothing is frozen, so a later
+    run the same day can still fill it."""
+    et = now.astimezone(ET)
+    today = et.date().isoformat()
+    path = LADDER_DIR / f"{today}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    if et.hour < LOCK_HOUR:
+        return {"date": today, "made_at": None, "locked": False, "legs": [], "rec": None, "rec_n": 0, "book": None,
+                "note": f"The Ladder comes out at {LOCK_HOUR - 12} PM Eastern with the Best 5."}
+    pool = ladder_pool(n, now, files, cur)
+    if pool["legs"]:
+        pool["locked"] = True
+        LADDER_DIR.mkdir(exist_ok=True)
+        path.write_text(json.dumps(pool, indent=1))
+        print(f"nba_picks: froze {len(pool['legs'])} ladder legs for {today}")
+    else:
+        pool["locked"] = False
+    return pool
+
+
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(ET).date().isoformat()
@@ -630,7 +656,7 @@ def main(now=None):
     rec = record(files)
     cur = next((f for f in files if f["date"] == today), None)
     try:
-        pool = ladder_pool(n, now, files, cur)
+        pool = ladder_today(n, now, files, cur)
     except Exception as e:                         # the Ladder is optional; never break the card
         print("nba_picks: ladder pool skipped,", e)
         pool = None

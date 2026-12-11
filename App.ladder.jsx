@@ -215,7 +215,9 @@ function Ladder({ DATA }) {
         <div className="rcMain" style={{ marginTop: 12 }}>
           <div className="rcName">Today's rung {rung}</div>
           {!pool || !fresh ? (
-            <p className="ladNote">The legs for today are not built yet. They load with the morning run, once DraftKings prices are in.{pool && pool.date ? ' Last built for ' + pool.date + '.' : ''}</p>
+            <p className="ladNote">The Ladder comes out at 4 PM Eastern with the Best 5, once DraftKings prices are in.{pool && pool.date ? ' Last built for ' + pool.date + '.' : ''}</p>
+          ) : !(pool.legs && pool.legs.length) ? (
+            <p className="ladNote">{pool.note || 'No legs today.'}</p>
           ) : !combo ? (
             <p className="ladNote">{pool.note ? pool.note + ' ' : ''}{build.usable ? 'Nothing in today\'s ' + build.usable + ' priced legs reaches a double inside ' + LAD_MAX_LEGS + ' legs without going past the safety bar. Skip today and wait for a bigger slate.' : 'No usable legs left today. Games may have already started.'}</p>
           ) : (
