@@ -7,8 +7,8 @@ builds the Best 5 from these lines. There is no fallback to model lines: if a pl
 no book line for a stat, he is not a candidate for that stat.
 
 Cost: the events list is free. Each game costs 1 credit per market, and this asks for 4
-markets, so a 10 game night is about 40 credits. It fetches once a day, at or after the
-4 PM Eastern lock hour, only for games that have not tipped, and reuses today's file if it
+markets, so a 10 game night is about 40 credits. It fetches once a day, at or after
+1 PM Eastern (the Ladder needs prices then), only for games that have not tipped, and reuses today's file if it
 already has lines.
 
 The key is read from the ODDS_API_KEY environment variable and is never printed.
@@ -30,7 +30,7 @@ BOOK = os.environ.get("ODDS_BOOK", "draftkings").strip()
 BOOK_NAME = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM"}.get(BOOK, BOOK)
 MARKETS = {"player_points": "pts", "player_rebounds": "reb", "player_threes": "fg3",
            "player_points_rebounds_assists": "pra"}
-LOCK_HOUR = 16
+LOCK_HOUR = 13   # Eastern. Lines are fetched at or after this hour so the 1 PM Ladder has prices.
 
 
 def get(url):
