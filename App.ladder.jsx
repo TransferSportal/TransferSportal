@@ -215,7 +215,7 @@ function Ladder({ DATA }) {
         <div className="rcMain" style={{ marginTop: 12 }}>
           <div className="rcName">Today's rung {rung}</div>
           {!pool || !fresh ? (
-            <p className="ladNote">The Ladder comes out at 4 PM Eastern with the Best 5, once DraftKings prices are in.{pool && pool.date ? ' Last built for ' + pool.date + '.' : ''}</p>
+            <p className="ladNote">The Ladder comes out at 1 PM Eastern, once DraftKings prices are in.{pool && pool.date ? ' Last built for ' + pool.date + '.' : ''}</p>
           ) : !(pool.legs && pool.legs.length) ? (
             <p className="ladNote">{pool.note || 'No legs today.'}</p>
           ) : !combo ? (

@@ -41,18 +41,18 @@ out = run([player("1", "Star One", good, tip="2026-12-11T13:00:00Z")], lines)
 assert out["legs"] == [], "a game that already tipped has no legs"
 print("ladder pool self-test ok")
 
-# ---- the 4 PM gate and the daily freeze ----
+# ---- the 1 PM gate and the daily freeze ----
 import json, tempfile, pathlib
 P.LADDER_DIR = pathlib.Path(tempfile.mkdtemp()) / "ladder_picks"
 n = {"players": [player("1", "Star One", good)], "defense": {}}
 early = dt.datetime(2026, 12, 11, 17, 0, tzinfo=dt.timezone.utc)    # 12:00 PM Eastern
-late = dt.datetime(2026, 12, 11, 21, 30, tzinfo=dt.timezone.utc)    # 4:30 PM Eastern
+late = dt.datetime(2026, 12, 11, 18, 30, tzinfo=dt.timezone.utc)    # 1:30 PM Eastern
 P.book_lines = lambda today: (lines, "DraftKings")
 P.flagged_names = lambda today: set()
 P.load_extras = lambda: ({}, None)
 o = P.ladder_today(n, early, [], None)
-assert o["legs"] == [] and o["locked"] is False and "4 PM" in o["note"], o
-assert not P.LADDER_DIR.exists(), "nothing is frozen before 4 PM"
+assert o["legs"] == [] and o["locked"] is False and "1 PM" in o["note"], o
+assert not P.LADDER_DIR.exists(), "nothing is frozen before 1 PM"
 o = P.ladder_today(n, late, [], None)
 assert o["locked"] is True and o["legs"], o
 frozen = (P.LADDER_DIR / "2026-12-11.json").read_text()

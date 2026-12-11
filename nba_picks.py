@@ -72,6 +72,7 @@ FLOOR_MAX_SPREAD = 10     # games with a bigger spread than this are dropped
 FLOOR_CLOSE_SPREAD = 6     # at or under this the game is close and the pick gets a bonus
 FLOOR_MU = 1.0             # opponent must give up at least a league-average amount to his position
 LOCK_HOUR = 16             # Eastern. The card locks at the first run at or after this hour.
+LADDER_HOUR = 13           # Eastern. The Ladder comes out at the first run at or after this hour.
 
 
 MU_SOFT = 1.05            # matchup index at which a soft spot can clear the gap test
@@ -594,17 +595,17 @@ LADDER_DIR = HERE / "ladder_picks"
 
 
 def ladder_today(n, now, files, cur):
-    """The Ladder comes out with the Best 5: nothing before 4 PM Eastern, then built once and frozen for the day.
-    A frozen file is never rewritten. If the first run after 4 PM has no priced legs, nothing is frozen, so a later
+    """The Ladder comes out at 1 PM Eastern, earlier than the Best 5: nothing before then, then built once and frozen for the day.
+    A frozen file is never rewritten. If the first run after 1 PM has no priced legs, nothing is frozen, so a later
     run the same day can still fill it."""
     et = now.astimezone(ET)
     today = et.date().isoformat()
     path = LADDER_DIR / f"{today}.json"
     if path.exists():
         return json.loads(path.read_text())
-    if et.hour < LOCK_HOUR:
+    if et.hour < LADDER_HOUR:
         return {"date": today, "made_at": None, "locked": False, "legs": [], "rec": None, "rec_n": 0, "book": None,
-                "note": f"The Ladder comes out at {LOCK_HOUR - 12} PM Eastern with the Best 5."}
+                "note": f"The Ladder comes out at {LADDER_HOUR - 12} PM Eastern."}
     pool = ladder_pool(n, now, files, cur)
     if pool["legs"]:
         pool["locked"] = True
