@@ -65,6 +65,7 @@ def rows_slide(sl, pg, heads):
     # sizes so rows never reach the footer
     if n <= 3:   ph, fn, fs, pad = 150, 44, 28, 26
     elif n <= 4: ph, fn, fs, pad = 130, 40, 27, 22
+    elif n <= 6 and (sl.get('bigline') or sl.get('closer')) and n == 6: ph, fn, fs, pad = 80, 30, 20, 8
     elif n <= 6: ph, fn, fs, pad = 104, 34, 24, 14
     elif n <= 8: ph, fn, fs, pad = 74, 30, 21, 10
     else:        ph, fn, fs, pad = 70, 28, 21, 8
@@ -80,9 +81,9 @@ def rows_slide(sl, pg, heads):
         rk = f'<div style="width:56px;font-weight:900;font-size:{fn}px;color:#22d36b">{esc(r["rank"])}</div>' if r.get('rank') else ''
         out += (f'<div class="rw" style="padding:{pad}px 0">{rk}<div class="hs" style="width:{ph}px;height:{ph}px">{face}</div>'
                 f'<div class="nm" style="font-size:{fn}px">{esc(r["name"])}<span style="font-size:{fs}px">{esc(r.get("sub",""))}</span></div>{right}</div>')
-    if sl.get('bigline'): out += f'<div style="font-size:64px;font-weight:900;color:#22d36b;margin-top:44px">{esc(sl["bigline"])}</div>'
+    if sl.get('bigline'): out += f'<div style="font-size:64px;font-weight:900;color:#22d36b;margin-top:{44 if n<=4 else 20}px">{esc(sl["bigline"])}</div>'
     if sl.get('note'): out += f'<div style="font-size:25px;color:#6b7280;margin-top:16px">{esc(sl["note"])}</div>'
-    if sl.get('closer'): out += f'<div style="margin-top:34px;font-size:34px;color:#d1d5db;font-weight:700;line-height:1.3">{sl["closer"]}</div>'
+    if sl.get('closer'): out += f'<div style="margin-top:{34 if n<=4 else 16}px;font-size:{34 if n<=4 else 28}px;color:#d1d5db;font-weight:700;line-height:1.3">{sl["closer"]}</div>'
     return shell(pg, out)
 
 def build(spec, heads):

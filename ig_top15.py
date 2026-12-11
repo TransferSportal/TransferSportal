@@ -97,4 +97,5 @@ def main():
     for i, nm, tm, p, price in ps:
         print(i, nm, tm, price or "-", "|", reason(p, dvp))
 
-main()
+if __name__ == "__main__":
+    main()
