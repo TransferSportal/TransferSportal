@@ -495,6 +495,101 @@ def record(files):
                      "lines. Picks from November 12 on use the sportsbook line shown on the pick; earlier picks used the model's own line. AUDIT: the model-line record is NOT evidence of an edge (the model grades itself); the real test is by_line_src.book, break-even 52.4% at -110. From Nov 17 picks need a book line, keep half the model-vs-book gap and skip prices worse than -150.")}
 
 
+# ---- The Ladder: today's legs for the doubling ladder ----
+LADDER_PRICE_MIN = -450    # no legs juiced past this; they barely move the price
+LADDER_PRICE_MAX = 250
+LADDER_H10 = 0.7
+LADDER_H20 = 0.6
+LADDER_PER_PLAYER = 6      # rungs kept per player
+LADDER_MAX = 90
+LADDER_REC_DEFAULT = 0.65
+
+
+def floor_rate(files):
+    """Share of graded floor-mode picks that won: the model's real track record on these legs."""
+    w = l = 0
+    for f in files:
+        for c in f["picks"]:
+            if c.get("floor_mode") and c.get("result") in ("win", "loss"):
+                w += c["result"] == "win"; l += c["result"] == "loss"
+    return (w / (w + l), w + l) if (w + l) >= 20 else (LADDER_REC_DEFAULT, w + l)
+
+
+def ladder_pool(n, now, files, cur):
+    """Every over the Ladder may use today: a real DraftKings alt price (nba_lines.py), cleared in at least 7 of the
+    last 10 and 60 percent of the last 20, tipping later today, player not out or on the DNB list, game not a likely
+    blowout. Prices are never made up: a player with no price today has no legs. Win chance is half his own clear
+    rate and half the book's own no-vig chance, nudged 3 points at most by the position matchup. That is modest on
+    purpose: raw 80-100 percent clear rates ran about 61-70 percent on the card."""
+    today = now.astimezone(ET).date().isoformat()
+    rec, rec_n = floor_rate(files)
+    lines, book = book_lines(today)
+    out = {"date": today, "made_at": now.strftime("%Y-%m-%d %H:%M UTC"), "rec": round(rec, 3), "rec_n": rec_n,
+           "book": book, "legs": [], "note": None}
+    if not lines:
+        out["note"] = "No sportsbook prices for today yet. They load with the morning run."
+        return out
+    flagged = flagged_names(today)
+    adopt, gm = load_extras()
+    card = {(c["pid"], c["stat"]) for c in ((cur or {}).get("picks") or [])}
+    legs = []
+    for p in n["players"]:
+        if p["name"] in flagged:
+            continue
+        nx = p.get("next")
+        if not nx or not p.get("log20") or len(p["log20"]) < 15:
+            continue
+        if nba.et_date(nx["date"]) != today:
+            continue
+        if dt.datetime.fromisoformat(nx["date"].replace("Z", "+00:00")) <= now:
+            continue
+        if p["avail"] < 0.9 or (p.get("min_l10") or 0) < 24:
+            continue
+        spread = nx.get("spread")
+        if spread is None:
+            spread = model_margin(gm, today, p["team"], nx["opp"])
+        if spread is not None and spread > FLOOR_MAX_SPREAD:
+            continue
+        log = p["log20"]
+        mine = []
+        for s in STATS:
+            ent = (lines.get(norm(p["name"])) or {}).get(s) or {}
+            alts = dict(ent.get("alts") or {})
+            if ent.get("line") is not None and isinstance(ent.get("over"), (int, float)):
+                alts.setdefault(f"{ent['line']:g}", ent["over"])
+            mu = matchup_idx(n, nx["opp"], p.get("grp"), s)
+            for k, pr in alts.items():
+                try:
+                    line = float(k)
+                except ValueError:
+                    continue
+                if not isinstance(pr, (int, float)) or line % 1 != 0.5 or line < FLOOR_MIN[s] - 0.5:
+                    continue
+                if not (LADDER_PRICE_MIN <= pr <= LADDER_PRICE_MAX):
+                    continue
+                v10 = [g[s] for g in log[-10:]]; v20 = [g[s] for g in log]
+                h10, h20 = hit_rate(v10, line), hit_rate(v20, line)
+                if h10 < LADDER_H10 or h20 < LADDER_H20:
+                    continue
+                be = breakeven(pr)
+                pw = 0.5 * (0.5 * h10 + 0.5 * h20) + 0.5 * (be * 0.95)
+                if mu:
+                    pw += max(-0.03, min(0.03, 0.15 * (mu - 1.0)))
+                pw = round(min(0.85, max(0.35, pw)), 3)
+                mine.append({"pid": p["id"], "name": p["name"], "team": p["team"], "opp": nx["opp"], "home": nx["home"],
+                             "tip": nx["date"], "stat": s, "line": line, "price": int(pr), "book": book,
+                             "hit10": round(h10, 2), "hit20": round(h20, 2), "p": pw, "edge": round(pw - be, 3),
+                             "matchup": round(mu, 3) if mu else None, "spread": spread, "b2b": nx.get("b2b", False),
+                             "proj": p["proj"].get(s) if p.get("proj") else None, "in_card": (p["id"], s) in card})
+        mine.sort(key=lambda x: -x["p"])
+        legs += mine[:LADDER_PER_PLAYER]
+    legs.sort(key=lambda x: -x["p"])
+    out["legs"] = legs[:LADDER_MAX]
+    if not out["legs"]:
+        out["note"] = "No legs cleared the bar today."
+    return out
+
+
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(ET).date().isoformat()
@@ -534,9 +629,15 @@ def main(now=None):
     # 3. What the site embeds.
     rec = record(files)
     cur = next((f for f in files if f["date"] == today), None)
+    try:
+        pool = ladder_pool(n, now, files, cur)
+    except Exception as e:                         # the Ladder is optional; never break the card
+        print("nba_picks: ladder pool skipped,", e)
+        pool = None
     OUT.write_text(json.dumps({
         "generated": now.strftime("%Y-%m-%d %H:%M UTC"), "today": today,
         "card": cur, "history": [f for f in files if f["date"] != today][-14:][::-1], "record": rec,
+        "pool": pool,
     }, separators=(",", ":")))
     print(f"nba_picks.json: record {rec['w']}-{rec['l']}-{rec['v']}")
 

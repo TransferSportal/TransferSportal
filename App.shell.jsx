@@ -106,6 +106,7 @@ const NAV = [
     { label: 'Cheatsheets', nfl: 'tools:sheets', nba: 'sheets', blurb: 'Prop trends and alt lines in one place.' },
     { label: 'Full board and prices', nfl: 'tools:full', blurb: 'Every player with the model next to the price.' },
     { label: 'Injuries and news', nfl: 'news', nba: 'news', subs: [['news', 'News'], ['inj', 'Injury list']], blurb: 'The latest player status flags.' },
+    { label: 'The Ladder', nfl: 'ladder', blurb: 'The model builds a parlay that doubles the stake, up to 5 legs, rung by rung.' },
     { label: 'Calculators', nfl: 'calc', blurb: 'Odds, expected value, no-vig, parlay and round robin.' },
   ]],
   ['Bankroll', [
@@ -119,7 +120,7 @@ const NAV = [
   ]],
 ];
 // Pages that are the same in every sport carry no sport switch or sport label.
-const ANY_SPORT = ['calc', 'bank', 'learn'];
+const ANY_SPORT = ['calc', 'bank', 'learn', 'ladder'];
 const navSports = it => ['nfl', 'nba', 'ncaa'].filter(s => it[s]);
 const SHELL_CSS = `
 .tsBar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#161719;border-bottom:1px solid var(--line)}
@@ -433,6 +434,7 @@ function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
             {top === 'nba' && <NbaTab DATA={DATA} view={nsec} noBar />}
             {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'calc' && <Calculators />}
             {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'learn' && <HowItWorks />}
+            {(top === 'nfl' ? sec : top === 'nba' ? nsec : null) === 'ladder' && <Ladder DATA={DATA} />}
             {top === 'ncaa' && <NcaaTab DATA={DATA} />}
             </>)}
             <div className="tsLegal">{String(meta.generated || '').replace(/^u/, 'U')}. Model estimates, not guarantees. If gambling stops being fun, call 1-800-GAMBLER.</div>
