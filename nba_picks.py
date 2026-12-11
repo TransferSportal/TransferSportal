@@ -63,6 +63,9 @@ MIN_Z = 0.5                # projection must sit half a typical swing off the li
 MAX_PER_GAME = 2
 MAX_PER_STAT = 2
 N_PICKS = 5
+MIN_CARD = 3               # a card shorter than this is filled from looser spots, marked lean
+THIN_MU = 0.85             # thin-slate fill: opponent may allow a little less than average to his position
+THIN_PER_GAME = 4          # thin-slate fill: a one or two game slate needs more than 2 picks per game
 FLOOR_MODE = True
 FLOOR_FRAC = {"pts": 0.75, "reb": 0.70, "pra": 0.80, "fg3": 0.60}   # floor is this share of tonight's projection (rounded to a whole number first)
 FLOOR_MIN = {"pts": 12, "reb": 5, "pra": 20, "fg3": 2}               # smallest floor worth showing
@@ -391,7 +394,8 @@ def floor_why(c):
     return " ".join(bits)
 
 
-def choose(cands, picks=None):
+def choose(cands, picks=None, per_game=None):
+    per_game = MAX_PER_GAME if per_game is None else per_game
     cands = sorted(cands, key=lambda c: -c["score"])
     picks = list(picks or [])
     players, games, stats = {c["pid"] for c in picks}, {}, {}
@@ -402,13 +406,74 @@ def choose(cands, picks=None):
         return picks
     for c in cands:
         g = tuple(sorted((c["team"], c["opp"])))
-        if c["pid"] in players or games.get(g, 0) >= MAX_PER_GAME or stats.get(c["stat"], 0) >= MAX_PER_STAT:
+        if c["pid"] in players or games.get(g, 0) >= per_game or stats.get(c["stat"], 0) >= MAX_PER_STAT:
             continue
         picks.append(c); players.add(c["pid"])
         games[g] = games.get(g, 0) + 1; stats[c["stat"]] = stats.get(c["stat"], 0) + 1
         if len(picks) == N_PICKS:
             break
     return picks
+
+
+def thin_fill(n, now, picks, today):
+    """A short slate (one or two games, or two strong defenses) can leave the card under MIN_CARD. Fill it, marked lean:
+    first floors against a slightly tougher matchup, then overs from the Ladder's own pool (real sportsbook lines,
+    cleared in 8 of the last 10 or better). One pick per player, overs only, same injury and blowout filters."""
+    have = {c["pid"] for c in picks}
+    picks = choose(floor_candidates(n, now, THIN_MU), picks, THIN_PER_GAME)
+    for c in picks:
+        if c["pid"] not in have:
+            c["lean"] = True
+            c["thin_fill"] = "matchup"
+    if len(picks) >= N_PICKS:
+        return picks
+    legs = []
+    fp = LADDER_DIR / f"{today}.json"
+    try:
+        pool = json.loads(fp.read_text()) if fp.exists() else ladder_pool(n, now, [], None)
+        legs = pool.get("legs") or []
+    except Exception:
+        legs = []
+    players = {c["pid"] for c in picks}
+    games, stats = {}, {}
+    for c in picks:
+        g = tuple(sorted((c["team"], c["opp"])))
+        games[g] = games.get(g, 0) + 1; stats[c["stat"]] = stats.get(c["stat"], 0) + 1
+    for lg in sorted(legs, key=lambda l: (-l["hit10"], -l["hit20"], -(l.get("p") or 0))):
+        g = tuple(sorted((lg["team"], lg["opp"])))
+        if lg["pid"] in players or lg["hit10"] < 0.8 or games.get(g, 0) >= THIN_PER_GAME or stats.get(lg["stat"], 0) >= MAX_PER_STAT:
+            continue
+        if lg["name"] == "Donovan Mitchell":
+            continue
+        picks.append({
+            "mkt_p25": None, "mkt_med": None, "pid": lg["pid"], "name": lg["name"], "team": lg["team"], "pos": lg.get("pos"),
+            "opp": lg["opp"], "home": lg.get("home"), "tip": lg["tip"], "b2b": False,
+            "stat": lg["stat"], "line": lg["line"], "floor": int(math.ceil(lg["line"])), "side": "over", "line_src": "book",
+            "floor_mode": True, "book": lg.get("book"), "price": lg.get("price"),
+            "hit10": lg["hit10"], "hit20": lg["hit20"], "n20": 20, "proj": lg.get("proj"), "avg": None, "l5": None, "l10": None,
+            "sd10": None, "z": None, "score": round(lg.get("p") or 0, 3), "spread": None, "model_margin": None, "matchup": None,
+            "allow_edge": None, "fav": None, "blowout": False, "def": None, "teammates_out": [], "opp_out": [],
+            "lean": True, "thin_fill": "book", "p_hat": None, "breakeven": None, "edge": None, "result": None, "actual": None,
+            "why": f"Cleared {lg['line']:g} in {round(lg['hit10'] * 10)} of his last 10 at a real {lg.get('book') or 'sportsbook'} line ({lg['price']:+d}).",
+        })
+        players.add(lg["pid"]); games[g] = games.get(g, 0) + 1; stats[lg["stat"]] = stats.get(lg["stat"], 0) + 1
+        if len(picks) >= N_PICKS:
+            break
+    return picks
+
+
+def short_card(path, now):
+    """A card locked with fewer than MIN_CARD picks, before any of its games has tipped, is rebuilt. Once a game has
+    tipped, or the card has enough picks, it is frozen like any other."""
+    try:
+        f = json.loads(path.read_text())
+    except Exception:
+        return False
+    ps = f.get("picks") or []
+    if not FLOOR_MODE or len(ps) >= MIN_CARD or any(c.get("result") for c in ps):
+        return False
+    tips = [dt.datetime.fromisoformat(c["tip"].replace("Z", "+00:00")) for c in ps if c.get("tip")]
+    return bool(tips) and now < min(tips)
 
 
 def why(c):
@@ -628,11 +693,14 @@ def main(now=None):
     path = DIR / f"{today}.json"
     if not path.exists() and now.astimezone(ET).hour < LOCK_HOUR:
         print(f"nba_picks: before {LOCK_HOUR}:00 Eastern, so today's card is not locked yet")
-    elif not path.exists():
+    elif not path.exists() or short_card(path, now):
         if FLOOR_MODE:
             picks = choose(floor_candidates(n, now))
+            if len(picks) < MIN_CARD:
+                picks = thin_fill(n, now, picks, today)
             for c in picks:
-                c["why"] = floor_why(c)
+                if not c.get("why"):
+                    c["why"] = floor_why(c)
         else:
             picks = choose(candidates(n, now))
             if len(picks) < N_PICKS:
