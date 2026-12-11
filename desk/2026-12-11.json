@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-11",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4065648",
+   "name": "Jayson Tatum",
+   "stat": "pra",
+   "line": 29.5,
+   "price": null,
+   "priced_at": "2026-12-11 21:11 UTC",
+   "break_even": null,
+   "floor_record": "48-20",
+   "pays": false,
+   "main_line": 39.5,
+   "next_rung": {
+    "line": 34.5,
+    "price": -290
+   }
+  }
+ ]
+}
