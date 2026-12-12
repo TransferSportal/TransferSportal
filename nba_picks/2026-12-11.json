@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 39.0,
    "why": "30+ pts+reb+ast. Model has him at 38.3 tonight. Cleared 30 in 10 of his last 10 and 20 of his last 20. SA gives up 0 percent more pts+reb+ast than average to his position. Close game, 2.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 3.0,
    "thin_fill": "matchup",
    "why": "2+ threes. Model has him at 2.7 tonight. Cleared 2 in 10 of his last 10 and 14 of his last 20. BOS gives up 2 percent less threes than average to his position. Teammates out: Keldon Johnson, Luke Kornet. Close game, 2.5 points either way, so he should play to the end."
   },
@@ -144,8 +144,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 19.0,
    "why": "Cleared 11.5 in 8 of his last 10 at a real DraftKings line (-150)."
   }
  ]

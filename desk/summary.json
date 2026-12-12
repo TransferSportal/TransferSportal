@@ -1,15 +1,15 @@
 {
  "all": {
-  "w": 4,
+  "w": 6,
   "l": 2,
-  "priced": 6,
-  "units": -1.09
+  "priced": 8,
+  "units": 0.01
  },
  "pays": {
-  "w": 0,
+  "w": 2,
   "l": 0,
-  "priced": 0,
-  "units": 0
+  "priced": 2,
+  "units": 1.1
  },
  "overpriced": {
   "w": 4,
@@ -24,9 +24,9 @@
   "units": 0
  },
  "kept": {
-  "w": 3,
+  "w": 6,
   "l": 2,
-  "priced": 4,
-  "units": -1.38
+  "priced": 6,
+  "units": -0.27
  }
 }
