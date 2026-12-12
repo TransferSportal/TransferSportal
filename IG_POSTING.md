@@ -35,3 +35,9 @@ Every scheduled Instagram post reads this file first (Composio GITHUB_GET_REPOSI
 
 ## Always finish with a push notification
 The permalink and what was posted, or the exact skip reason. A run that ends in seconds with no post and no notification is a failure. If a tool is missing or errors, say so in the notification. Never place bets.
+
+
+## LARGE FILES (over 1 MB): the contents API returns an EMPTY body for these
+data.json, nfl_images.json, nba_images.json and nba_all.json are over 1 MB. GITHUB_GET_REPOSITORY_CONTENT returns an empty content field for them, so a download that way is 0 bytes and every builder fails. This is the one exception to "contents API only". Read each of them in the workbench like this:
+  r, e = proxy_execute('GET', '/repos/TransferSportal/TransferSportal/contents/data.json', 'github', query_params={'ref': 'main'}, headers={'Accept': 'application/vnd.github.raw+json'})
+The result is already parsed JSON (a dict). Save it with json.dump(r, open('data.json', 'w')). Check the file is over 1000 bytes and has the keys you need (data.json: meta, players, matchup; nfl_images.json: heads; nba_all.json: players). If it is empty or errors, retry once, then SKIP and notify with the exact error. Small files (picks/2026-week-N.json, nfl_dvp.json, daily.json, ig_*.py, IG_POSTING.md) still use the normal contents API.
