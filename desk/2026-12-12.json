@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-12",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4396971",
+   "name": "Naz Reid",
+   "stat": "pts",
+   "line": 13.5,
+   "price": null,
+   "priced_at": "2026-12-12 21:13 UTC",
+   "break_even": null,
+   "floor_record": "51-20",
+   "pays": false,
+   "main_line": 17.5,
+   "next_rung": {
+    "line": 14.5,
+    "price": -249
+   }
+  },
+  {
+   "pid": "3914044",
+   "name": "Landry Shamet",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -195,
+   "priced_at": "2026-12-12 21:13 UTC",
+   "break_even": 0.661,
+   "floor_record": "51-20",
+   "pays": true,
+   "main_line": 2.5
+  },
+  {
+   "pid": "4433249",
+   "name": "Moussa Diabate",
+   "stat": "reb",
+   "line": 7.5,
+   "price": null,
+   "priced_at": "2026-12-12 21:13 UTC",
+   "break_even": null,
+   "floor_record": "51-20",
+   "pays": false,
+   "main_line": 10.5,
+   "next_rung": {
+    "line": 8.5,
+    "price": -349
+   }
+  },
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -269,
+   "priced_at": "2026-12-12 21:13 UTC",
+   "break_even": 0.729,
+   "floor_record": "51-20",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3062679",
+   "name": "Josh Hart",
+   "stat": "reb",
+   "line": 4.5,
+   "price": null,
+   "priced_at": "2026-12-12 21:13 UTC",
+   "break_even": null,
+   "floor_record": "51-20",
+   "pays": false,
+   "main_line": 7.5,
+   "next_rung": {
+    "line": 5.5,
+    "price": -340
+   }
+  }
+ ]
+}
