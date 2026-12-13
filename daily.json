@@ -304,13 +304,19 @@
    {
     "player": "Paul George",
     "team": "BOS",
-    "status": "Questionable",
+    "status": "Out",
     "note": "Rest."
+   },
+   {
+    "player": "Payton Pritchard",
+    "team": "BOS",
+    "status": "Out",
+    "note": "Personal reasons."
    },
    {
     "player": "Neemias Queta",
     "team": "BOS",
-    "status": "Questionable",
+    "status": "Out",
     "note": "Rest."
    },
    {
@@ -318,6 +324,12 @@
     "team": "BKN",
     "status": "Out",
     "note": "G League."
+   },
+   {
+    "player": "Grant Nelson",
+    "team": "BKN",
+    "status": "Out",
+    "note": "Ankle sprain."
    },
    {
     "player": "Drake Powell",
@@ -330,12 +342,6 @@
     "team": "BKN",
     "status": "Out",
     "note": "G League."
-   },
-   {
-    "player": "Grant Nelson",
-    "team": "BKN",
-    "status": "Out",
-    "note": "Ankle sprain."
    },
    {
     "player": "Nolan Traore",
@@ -356,18 +362,6 @@
     "note": "G League."
    },
    {
-    "player": "Kevin McCullar Jr.",
-    "team": "TOR",
-    "status": "Out",
-    "note": "G League."
-   },
-   {
-    "player": "Malachi Smith",
-    "team": "TOR",
-    "status": "Out",
-    "note": "G League."
-   },
-   {
     "player": "Trayce Jackson-Davis",
     "team": "TOR",
     "status": "Out",
@@ -380,10 +374,22 @@
     "note": "Knee management."
    },
    {
+    "player": "Kevin McCullar Jr.",
+    "team": "TOR",
+    "status": "Out",
+    "note": "G League."
+   },
+   {
     "player": "Collin Murray-Boyles",
     "team": "TOR",
-    "status": "Questionable",
+    "status": "Out",
     "note": "Shin contusion."
+   },
+   {
+    "player": "Malachi Smith",
+    "team": "TOR",
+    "status": "Out",
+    "note": "G League."
    },
    {
     "player": "Josh Dix",
@@ -392,16 +398,22 @@
     "note": "G League."
    },
    {
-    "player": "Micah Peavy",
+    "player": "Isaiah Hartenstein",
     "team": "OKC",
     "status": "Out",
-    "note": "G League."
+    "note": "Back spasms."
    },
    {
     "player": "Chet Holmgren",
     "team": "OKC",
     "status": "Out",
     "note": "Knee recovery."
+   },
+   {
+    "player": "Micah Peavy",
+    "team": "OKC",
+    "status": "Out",
+    "note": "G League."
    },
    {
     "player": "Thomas Sorber",
@@ -461,12 +473,12 @@
     "player": "Johnny Furphy",
     "team": "IND",
     "status": "Out",
-    "note": "Return to competition reconditioning."
+    "note": "Reconditioning."
    },
    {
     "player": "Tyrese Haliburton",
     "team": "IND",
-    "status": "Questionable",
+    "status": "Out",
     "note": "Calf tightness."
    },
    {
@@ -488,12 +500,6 @@
     "note": "G League."
    },
    {
-    "player": "Jaylin Sellers",
-    "team": "CHI",
-    "status": "Out",
-    "note": "G League."
-   },
-   {
     "player": "Leonard Miller",
     "team": "CHI",
     "status": "Out",
@@ -504,6 +510,12 @@
     "team": "CHI",
     "status": "Out",
     "note": "Hamstring management."
+   },
+   {
+    "player": "Jaylin Sellers",
+    "team": "CHI",
+    "status": "Out",
+    "note": "G League."
    },
    {
     "player": "Caleb Wilson",
@@ -530,16 +542,16 @@
     "note": "G League."
    },
    {
-    "player": "Yanic Konan Niederhauser",
-    "team": "LAC",
-    "status": "Out",
-    "note": "G League."
-   },
-   {
     "player": "Jordan Miller",
     "team": "LAC",
     "status": "Out",
     "note": "Rotator cuff surgery."
+   },
+   {
+    "player": "Yanic Konan Niederhauser",
+    "team": "LAC",
+    "status": "Out",
+    "note": "G League."
    },
    {
     "player": "De'Aaron Fox",
@@ -554,6 +566,12 @@
     "note": "Hamstring."
    },
    {
+    "player": "Jayden Quaintance",
+    "team": "SA",
+    "status": "Out",
+    "note": "Knee surgery."
+   },
+   {
     "player": "Dylan Harper",
     "team": "SA",
     "status": "Questionable",
@@ -564,12 +582,6 @@
     "team": "SA",
     "status": "Questionable",
     "note": "Calf strain."
-   },
-   {
-    "player": "Jayden Quaintance",
-    "team": "SA",
-    "status": "Out",
-    "note": "Knee surgery."
    },
    {
     "player": "Victor Wembanyama",
@@ -610,7 +622,7 @@
    {
     "player": "Karlo Matkovic",
     "team": "NO",
-    "status": "Questionable",
+    "status": "Probable",
     "note": "Achilles tendinitis."
    },
    {
@@ -626,24 +638,18 @@
     "note": "G League."
    },
    {
-    "player": "Keegan Murray",
-    "team": "SAC",
-    "status": "Questionable",
-    "note": "Ankle management."
-   },
-   {
     "player": "Ben Simmons",
     "team": "SAC",
     "status": "Out",
     "note": "Achilles surgery."
    },
    {
-    "player": "Payton Pritchard",
-    "team": "BOS",
-    "status": "Out",
-    "note": "Personal reasons."
+    "player": "Keegan Murray",
+    "team": "SAC",
+    "status": "Questionable",
+    "note": "Ankle management."
    }
   ],
-  "notes": "Official NBA injury report, 1:00 PM ET Dec 13."
+  "notes": "Official NBA injury report, 4:00 PM ET Dec 13."
  }
 }
