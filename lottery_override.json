@@ -1,0 +1,30 @@
+{
+ "week": "2026 Week 14",
+ "note": "Hand-picked lottery legs. The Sunday task uses this file only when week equals data.json meta.predict_week. Each leg needs name and team exactly as in data.json.",
+ "legs": [
+  {
+   "name": "Josh Allen",
+   "team": "BUF"
+  },
+  {
+   "name": "Jaxon Smith-Njigba",
+   "team": "SEA"
+  },
+  {
+   "name": "Kenneth Walker III",
+   "team": "KC"
+  },
+  {
+   "name": "Amon-Ra St. Brown",
+   "team": "DET"
+  },
+  {
+   "name": "Anthony Richardson",
+   "team": "IND"
+  },
+  {
+   "name": "Chuba Hubbard",
+   "team": "CAR"
+  }
+ ]
+}
