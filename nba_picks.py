@@ -77,6 +77,7 @@ FLOOR_CLOSE_SPREAD = 6     # at or under this the game is close and the pick get
 FLOOR_MU = 1.0             # opponent must give up at least a league-average amount to his position
 LOCK_HOUR = 16             # Eastern. The card locks at the first run at or after this hour.
 LADDER_HOUR = 13           # Eastern. The Ladder comes out at the first run at or after this hour.
+EARLY_LOCK = {"2026-12-13": 12}   # date -> Eastern lock hour, for days with afternoon tips. Other days use LOCK_HOUR.
 
 
 MU_SOFT = 1.05            # matchup index at which a soft spot can clear the gap test
@@ -697,8 +698,9 @@ def main(now=None):
 
     # 1. Lock today's card once.
     path = DIR / f"{today}.json"
-    if not path.exists() and now.astimezone(ET).hour < LOCK_HOUR:
-        print(f"nba_picks: before {LOCK_HOUR}:00 Eastern, so today's card is not locked yet")
+    lock_hour = EARLY_LOCK.get(today, LOCK_HOUR)
+    if not path.exists() and now.astimezone(ET).hour < lock_hour:
+        print(f"nba_picks: before {lock_hour}:00 Eastern, so today's card is not locked yet")
     elif not path.exists() or short_card(path, now):
         if FLOOR_MODE:
             picks = [c for c in choose(floor_candidates(n, now)) if c.get("price") is None or c["price"] >= MIN_PRICE]
