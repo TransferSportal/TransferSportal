@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-13",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4395724",
+   "name": "Immanuel Quickley",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": null,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": null,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 2.5,
+   "next_rung": {
+    "line": 2.5,
+    "price": -158
+   }
+  },
+  {
+   "pid": "5142620",
+   "name": "Darius Acuff Jr.",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -410,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": 0.804,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3155942",
+   "name": "Domantas Sabonis",
+   "stat": "reb",
+   "line": 8.5,
+   "price": null,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": null,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 11.5,
+   "next_rung": {
+    "line": 9.5,
+    "price": -294
+   }
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "stat": "reb",
+   "line": 4.5,
+   "price": null,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": null,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 8.5,
+   "next_rung": {
+    "line": 5.5,
+    "price": -450
+   }
+  },
+  {
+   "pid": "4433134",
+   "name": "Scottie Barnes",
+   "stat": "pra",
+   "line": 30.5,
+   "price": null,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": null,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 37.5,
+   "next_rung": {
+    "line": 34.5,
+    "price": -200
+   }
+  }
+ ]
+}
