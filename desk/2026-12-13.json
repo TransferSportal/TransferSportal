@@ -31,12 +31,28 @@
    "main_line": 2.5
   },
   {
+   "pid": "4433134",
+   "name": "Scottie Barnes",
+   "stat": "pra",
+   "line": 30.5,
+   "price": null,
+   "priced_at": "2026-12-13 18:18 UTC",
+   "break_even": null,
+   "floor_record": "54-22",
+   "pays": false,
+   "main_line": 37.5,
+   "next_rung": {
+    "line": 34.5,
+    "price": -200
+   }
+  },
+  {
    "pid": "3155942",
    "name": "Domantas Sabonis",
    "stat": "reb",
    "line": 8.5,
    "price": null,
-   "priced_at": "2026-12-13 18:18 UTC",
+   "priced_at": "2026-12-13 21:12 UTC",
    "break_even": null,
    "floor_record": "54-22",
    "pays": false,
@@ -52,7 +68,7 @@
    "stat": "reb",
    "line": 4.5,
    "price": null,
-   "priced_at": "2026-12-13 18:18 UTC",
+   "priced_at": "2026-12-13 21:12 UTC",
    "break_even": null,
    "floor_record": "54-22",
    "pays": false,
@@ -60,22 +76,6 @@
    "next_rung": {
     "line": 5.5,
     "price": -450
-   }
-  },
-  {
-   "pid": "4433134",
-   "name": "Scottie Barnes",
-   "stat": "pra",
-   "line": 30.5,
-   "price": null,
-   "priced_at": "2026-12-13 18:18 UTC",
-   "break_even": null,
-   "floor_record": "54-22",
-   "pays": false,
-   "main_line": 37.5,
-   "next_rung": {
-    "line": 34.5,
-    "price": -200
    }
   }
  ]
