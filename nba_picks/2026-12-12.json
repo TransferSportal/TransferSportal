@@ -48,8 +48,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 8.0,
    "why": "14+ points. Model has him at 19.4 tonight. Cleared 14 in 8 of his last 10 and 15 of his last 20. WSH gives up 17 percent more points than average to his position. Teammates out: Kon Knueppel. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -96,8 +96,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 1.0,
    "why": "2+ threes. Model has him at 2.5 tonight. Cleared 2 in 9 of his last 10 and 16 of his last 20. MIA gives up 15 percent more threes than average to his position. Close game, 2.5 points either way, so he should play to the end."
   },
   {
@@ -146,8 +146,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 10.0,
    "why": "8+ rebounds. Model has him at 10.9 tonight. Cleared 8 in 9 of his last 10 and 17 of his last 20. WSH gives up 10 percent more rebounds than average to his position. Teammates out: Kon Knueppel. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -195,8 +195,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 4.0,
    "why": "2+ threes. Model has him at 2.9 tonight. Cleared 2 in 8 of his last 10 and 17 of his last 20. CLE gives up 9 percent more threes than average to his position. Teammates out: Draymond Green, Moses Moody. Close game, 2.5 points either way, so he should play to the end."
   },
   {
@@ -243,8 +243,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 5.0,
    "why": "5+ rebounds. Model has him at 7.1 tonight. Cleared 5 in 8 of his last 10 and 15 of his last 20. MIA gives up 9 percent more rebounds than average to his position. Close game, 2.5 points either way, so he should play to the end."
   }
  ]
