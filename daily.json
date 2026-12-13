@@ -496,7 +496,7 @@
    {
     "player": "Leonard Miller",
     "team": "CHI",
-    "status": "Questionable",
+    "status": "Out",
     "note": "Illness."
    },
    {
@@ -644,6 +644,6 @@
     "note": "Personal reasons."
    }
   ],
-  "notes": "Official NBA injury report, 12:15 PM ET Dec 13."
+  "notes": "Official NBA injury report, 1:00 PM ET Dec 13."
  }
 }
