@@ -1,20 +1,26 @@
 [
- {
-  "name": "Donovan Mitchell",
-  "team": "CLE",
-  "note": "Burned us more than once. Not betting him on any prop.",
-  "added": "2026-12-02"
- },
- {
-  "name": "Duncan Robinson",
-  "team": "",
-  "note": "Not betting him on any prop.",
-  "added": "2026-12-03"
- },
- {
-  "name": "Gary Harris",
-  "team": "",
-  "note": "Not betting him on any prop.",
-  "added": "2026-12-03"
- }
+  {
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "note": "Burned us more than once. Not betting him on any prop.",
+    "added": "2026-12-02"
+  },
+  {
+    "name": "Duncan Robinson",
+    "team": "",
+    "note": "Not betting him on any prop.",
+    "added": "2026-12-03"
+  },
+  {
+    "name": "Gary Harris",
+    "team": "",
+    "note": "Not betting him on any prop.",
+    "added": "2026-12-03"
+  },
+  {
+    "name": "Devin Booker",
+    "team": "PHX",
+    "note": "Too inconsistent.",
+    "added": "2026-12-14"
+  }
 ]
