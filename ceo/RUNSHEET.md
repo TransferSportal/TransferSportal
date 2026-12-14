@@ -40,6 +40,8 @@ TICK 9:40 PM (8 PM or later)
 4. community (daily, ALWAYS runs). Replies to new comments on our own posts.
 5. growth (Sunday only, posts nothing). The growth analyst. Dedupe: ceo/GROWTH_LOG.md already has a line starting with today's date.
 
+FIXER (every tick): after each job, if it failed or was skipped for a technical reason (tool error, failed render, voice or upload failure, missing file), open ceo/jobs/fixer.md and run it for that job before moving to the next job. A normal skip (dedupe, no data, a closed window, a rule check) is not a failure and does not call the fixer. At the 9:40 PM tick, run the fixer once more for any job still broken today. The fixer logs to ceo/FIX_LOG.md and the improve job reads it.
+
 CONTEXT RULE: a tick runs several jobs in one session. Keep tool output small: print only what you need, save big files to disk, never paste a whole file into the conversation. If you are running low on room, finish the current job, notify, and for each job left send a push notification saying it did not run and why.
 
 NOT IN THE CEO: the 5:47 PM engagement reminder stays its own tiny task. The owner's Morning brief, Heartbeat and the Indiana CRE briefing are not part of this model and are never touched.
