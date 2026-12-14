@@ -91,7 +91,7 @@ def main():
     for i, nm, tm, p, price in ps[:5]:
         ha = dvp[tm]["ha"]
         lines.append(f"{nm}, {tm} {'at' if ha == '@' else 'vs'} {p['next_opp']}")
-    lines += ["", f"Full {n} in the carousel. One per team. Final card Sunday morning.", "",
+    lines += ["", f"Full {n} in the carousel. One per team. Final card Sunday morning.", "", "Who's your anytime TD this week?", "",
               "Model's read, not a lock. 21+. 1-800-GAMBLER.", "", "#NFL #anytimeTD #TDscorer"]
     open(cap_f, "w").write("\n".join(lines))
     for i, nm, tm, p, price in ps:
