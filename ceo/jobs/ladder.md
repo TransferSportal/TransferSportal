@@ -1,3 +1,11 @@
+# ladder: RESEARCH DESK (added Dec 14, read before the rest)
+
+RUN THE RESEARCH DESK FIRST. In the workbench download prop_finder.py, nba_all.json (over 1 MB: use the LARGE FILES method in IG_POSTING.md), nba_lines.json and dnb_manual.json from the repo. Check nba_lines.json is dated today (if not, SKIP and notify 'no DraftKings prices'). Then run
+  python3 prop_finder.py nba_all.json nba_lines.json dnb_manual.json board.json --exclude-teams <teams from today's orders, comma separated> --exclude-players "<names from today's orders>"
+It finds props the way the owner picks them: a strong record over the last 5, 10, 20 and 40 games at the line DraftKings actually sells, plus a matchup to exploit, on rested healthy players. board.json holds: board (every qualifying prop, best first, each with a 'why' line), best5, ladder, watchlist (props that pass but have no price in the file) and dropped (why the rest failed).
+Never pick a prop that is not on the board. Never move a line yourself. Never invent a price. Recheck every player you use on the latest injury report and drop anyone Out, Doubtful or Questionable; replace only from the board, in order.
+If the owner gave today's legs, post those exactly and ignore the board. Otherwise use the 'ladder' entry in board.json: 2 to 5 legs from different games that combine to +100 or longer with the best chance by record and matchup. If 'ladder' is null, SKIP and notify with the board and the watchlist so the owner can set the rung by hand. All the rules below (one Ladder a day, never restart a live climb, hard filters) still apply.
+
 # ladder (daily; post the NBA Ladder rung)
 
 You post the day's NBA Ladder rung. Common rules in ceo/COMMON.md apply. Read ceo/LESSONS.md first.

@@ -1,12 +1,13 @@
-# best5: READ THIS FIRST (added Dec 14 after the model's card came out unpostable)
+# best5: READ THIS FIRST (research desk, Dec 14)
 
-The model's own card in nba_picks.json picks the safest line and ignores the price, so its picks land at prices like -900 with no DraftKings price attached. Do NOT post from that card.
-BUILD THE CARD WITH best5_priced.py: in the workbench download best5_priced.py, nba_all.json (over 1 MB: use the LARGE FILES method in IG_POSTING.md), nba_lines.json and dnb_manual.json from the repo, then run
-  python3 best5_priced.py nba_all.json nba_lines.json dnb_manual.json card.json --exclude-teams <teams from today's orders, comma separated> --exclude-players "<names from today's orders>"
-It prints the card and writes card.json. Every pick in it has a real DraftKings price between -300 and +100 and a record at THAT line of at least 8 of the last 10 and 16 of the last 20. Check that nba_lines.json is dated today first; if it is not, SKIP and notify 'no DraftKings prices'.
-Post the picks in card.json exactly: the pick, the price, nothing changed. If it returns 3 or 4 picks, post that many and title it 'Best 3' or 'Best 4'. If it returns fewer than 3, SKIP and notify with the 'dropped' counts. Never pad the card. Never move a line yourself.
-Then recheck each player on the latest injury report and drop anyone Out, Doubtful or Questionable (do not replace from memory; use the 'bench' list in card.json, in order, one per game).
-The rest of this file covers slides, caption and posting.
+If ceo/ORDERS.md or today's ceo/LOG.md says the Best 5 is done today, or the owner gave his own picks, post nothing new.
+RUN THE RESEARCH DESK FIRST. In the workbench download prop_finder.py, nba_all.json (over 1 MB: use the LARGE FILES method in IG_POSTING.md), nba_lines.json and dnb_manual.json from the repo. Check nba_lines.json is dated today (if not, SKIP and notify 'no DraftKings prices'). Then run
+  python3 prop_finder.py nba_all.json nba_lines.json dnb_manual.json board.json --exclude-teams <teams from today's orders, comma separated> --exclude-players "<names from today's orders>"
+It finds props the way the owner picks them: a strong record over the last 5, 10, 20 and 40 games at the line DraftKings actually sells, plus a matchup to exploit, on rested healthy players. board.json holds: board (every qualifying prop, best first, each with a 'why' line), best5, ladder, watchlist (props that pass but have no price in the file) and dropped (why the rest failed).
+Never pick a prop that is not on the board. Never move a line yourself. Never invent a price. Recheck every player you use on the latest injury report and drop anyone Out, Doubtful or Questionable; replace only from the board, in order.
+POST the 'best5' list from board.json exactly: the pick, the real price, and the 'why' numbers for the data line. Each is priced -300 or longer and from a different game. If it holds 3 or 4 picks, post that many and title it 'Best 3' or 'Best 4'. If it holds fewer than 3, SKIP, and notify with the board, the watchlist and the dropped counts so the owner can pick by hand. Never pad the card.
+FORMAT: a reel built with ticket_reel/make_ticket_reel.py in Best 5 mode (spec keys: title 'BEST 5 PROPS', tag and hook as the date like 'DEC 14', hook_sub 'Best 5 Props', hook_line 'Pick by pick. The data behind each.', bar 'DEC 14  ·  BEST 5 PROPS', final_big 'Best 5 Props', final_sub 'Which of the five are you on?', question 'WHO YOU GOT?', per 1.6, and each leg with name, pick, price, game, img, and data as one short line such as '9 of his last 10. 10 of 10 at home.'). No percent sign anywhere. Caption starts 'Best 5 Props, <Mon D>.' then one line per pick with its price, then the question, the disclaimer and 3 hashtags. After posting, append to ceo/LOG.md that the Best 5 is done for today.
+The older carousel instructions below apply only if the reel cannot be built.
 
 # best5 (daily; post the NBA Best picks)
 
