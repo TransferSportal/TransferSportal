@@ -28,40 +28,93 @@ def font(size):
             return ImageFont.truetype(p, size)
     return ImageFont.load_default()
 
-MX, MY = spec.get('mouth', [564, 892])
+# ---- mouth: driven by the speech sounds, not only loudness ----
+CX, HW = 575.0, 86.0            # mouth centre x, half width
+LX, LY, RX, RY = 492.0, 876.0, 658.0, 860.0   # mouth corners
+SAG = 11.0                      # how far the lip line dips at the centre
 CHIN = spec.get('chin', 1068)
-X0, X1, Y0, Y1 = MX - 215, MX + 215, MY - 70, CHIN + 70
-yy, xx = np.mgrid[Y0:Y1, X0:X1]
-wx = np.exp(-((xx - MX) / 150.0) ** 2)
-ramp = np.clip((yy - (MY - 8)) / 34.0, 0, 1)
-taper = 1 - np.clip((yy - (CHIN - 30)) / 70.0, 0, 1)
-WARP = ramp * taper * wx
+X0, X1, Y0, Y1 = 380, 770, 820, CHIN + 80
+yy, xx = np.mgrid[Y0:Y1, X0:X1].astype(np.float32)
+U = (xx - CX) / HW
+SPLIT = LY + (xx - LX) * (RY - LY) / (RX - LX) + SAG * np.clip(1 - U ** 2, 0, 1)
+G = np.clip(1 - U ** 2, 0, 1) ** 0.8          # jaw travel across the mouth
+G = np.where(np.abs(U) < 1, G, 0)
+SIDE = np.exp(-((xx - CX) / 150.0) ** 2)      # chin and beard follow the jaw
+TAPER = np.clip((CHIN + 70 - yy) / (CHIN + 70 - SPLIT), 0, 1)
+WGT = np.exp(-((xx - CX) / 115.0) ** 2 - ((yy - 884) / 46.0) ** 2)
+Bf = B.astype(np.float32)
 
-def mouth_frame(o):
-    if o < 0.8:
+def sample(sx, sy):
+    sx = np.clip(sx, 0, W - 2); sy = np.clip(sy, 0, H - 2)
+    x0 = np.floor(sx).astype(int); y0 = np.floor(sy).astype(int)
+    fx = (sx - x0)[..., None]; fy = (sy - y0)[..., None]
+    return (Bf[y0, x0] * (1 - fx) * (1 - fy) + Bf[y0, x0 + 1] * fx * (1 - fy)
+            + Bf[y0 + 1, x0] * (1 - fx) * fy + Bf[y0 + 1, x0 + 1] * fx * fy)
+
+def mouth_frame(d, wd):
+    """d = jaw travel in px (negative closes the lips), wd = -1 rounded .. +1 wide."""
+    if abs(d) < 0.4 and abs(wd) < 0.05:
         return B
-    src = yy - o * WARP
-    y0 = np.clip(np.floor(src).astype(int), 0, H - 2)
-    f = (src - y0)[..., None]
-    reg = (B[y0, xx].astype(np.float32) * (1 - f) + B[y0 + 1, xx].astype(np.float32) * f)
+    sx = CX + (xx - CX) / (1 + 0.10 * wd * WGT)
+    below = yy >= SPLIT
+    dj = d * np.where(d >= 0, np.maximum(G, 0.55 * SIDE * (yy > SPLIT + 26)), G)
+    sy = np.where(below, yy - dj * TAPER, yy)
+    reg = sample(sx, sy)
+    if d > 0.8:
+        gap = d * G
+        t = (yy - SPLIT) / np.maximum(gap, 1e-3)          # 0 at upper teeth, 1 at lower lip
+        inside = np.clip((yy - SPLIT) / 1.6, 0, 1) * np.clip((SPLIT + gap - yy) / 1.6, 0, 1) * (gap > 0.6)
+        cav = np.empty_like(reg)
+        cav[..., 0] = 34 + 26 * t; cav[..., 1] = 10 + 8 * t; cav[..., 2] = 14 + 10 * t
+        if d > 12:                                        # tongue shows on open vowels
+            tg = np.clip((t - 0.55) / 0.3, 0, 1) * np.clip(1 - (U / 0.62) ** 2, 0, 1) * min(1.0, (d - 12) / 8)
+            cav = cav * (1 - tg[..., None]) + np.array([150, 66, 72], np.float32) * tg[..., None]
+        reg = reg * (1 - inside[..., None]) + cav * inside[..., None]
     out = B.copy()
-    out[Y0:Y1, X0:X1] = reg.astype(np.uint8)
-    if o > 3:
-        im = Image.fromarray(out[Y0:Y1, X0:X1])
-        lay = Image.new('RGBA', im.size, (0, 0, 0, 0))
-        d = ImageDraw.Draw(lay)
-        cx, cy = MX - X0, (MY - Y0) + 4 + o * 0.42
-        rx = 58 + 14 * min(1, o / 22)
-        ry = max(3, o * 0.50)
-        d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(46, 14, 20, 255))
-        if o > 9:
-            d.rectangle([cx - rx * 0.62, cy - ry + 1, cx + rx * 0.62, cy - ry + ry * 0.38], fill=(226, 220, 208, 235))
-        if o > 14:
-            d.ellipse([cx - rx * 0.4, cy + ry * 0.15, cx + rx * 0.4, cy + ry * 0.85], fill=(150, 62, 66, 200))
-        lay = lay.filter(ImageFilter.GaussianBlur(2.2))
-        im = Image.alpha_composite(im.convert('RGBA'), lay).convert('RGB')
-        out[Y0:Y1, X0:X1] = np.asarray(im)
+    out[Y0:Y1, X0:X1] = np.clip(reg, 0, 255).astype(np.uint8)
     return out
+
+def speech_track():
+    """Per frame: jaw travel d (px) and width wd, read from the voice itself."""
+    import wave
+    n = NF
+    e = np.zeros(n); c1 = np.full(n, 500.0); c2 = np.full(n, 1500.0); hi = np.zeros(n)
+    try:
+        w = wave.open(AUDIO); sr = w.getframerate(); ch = w.getnchannels()
+        a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768; w.close()
+        if ch > 1: a = a.reshape(-1, ch).mean(1)
+        N = 1024; win = np.hanning(N); fr = np.fft.rfftfreq(N, 1.0 / sr)
+        m1 = (fr > 250) & (fr < 1000); m2 = (fr > 800) & (fr < 2600); mh = fr > 3500; ma = fr > 120
+        for i in range(n):
+            c = int((i + 0.5) / FPS * sr); seg = a[max(0, c - N // 2):c + N // 2]
+            if len(seg) < N: seg = np.pad(seg, (0, N - len(seg)))
+            p = np.abs(np.fft.rfft(seg * win)) ** 2
+            tot = p[ma].sum() + 1e-12
+            e[i] = np.sqrt(tot); hi[i] = p[mh].sum() / tot
+            c1[i] = (fr[m1] * p[m1]).sum() / (p[m1].sum() + 1e-12)
+            c2[i] = (fr[m2] * p[m2]).sum() / (p[m2].sum() + 1e-12)
+        e = e / (np.percentile(e, 95) + 1e-9)
+    except Exception:
+        e = np.resize(env, n).astype(float)
+    e = np.clip(e, 0, 1)
+    d = np.zeros(n); wd = np.zeros(n)
+    for i in range(n):
+        if e[i] < 0.09:
+            d[i] = -9; wd[i] = 0                         # lips together between words
+        elif hi[i] > 0.45:
+            d[i] = 2.5; wd[i] = 0.7                      # s, f, sh: teeth close, lips wide
+        else:
+            vow = np.clip((c1[i] - 380) / 330.0, 0, 1)   # ee/oo small, ah large
+            d[i] = 4 + (e[i] ** 0.6) * (7 + 17 * vow)
+            wd[i] = float(np.clip((c2[i] - 1450) / 420.0, -1, 1))
+    ds = np.zeros(n); ws = np.zeros(n); pd, pw = -9.0, 0.0
+    for i in range(n):
+        k = 0.78 if d[i] > pd else 0.55                  # open fast, close a touch slower
+        pd += k * (d[i] - pd); pw += 0.45 * (wd[i] - pw)
+        ds[i] = pd; ws[i] = pw
+    emph = np.convolve(e, np.ones(9) / 9, mode='same')
+    return ds, ws, emph
+
 
 def rounded(d, box, r, fill):
     d.rounded_rectangle(box, r, fill=fill)
@@ -163,12 +216,16 @@ def layer_at(t):
             return layers[i]
     return None
 
+TRACK_D, TRACK_W, EMPH = speech_track()
+
 def render(fi):
     t = fi / FPS
-    e = float(env[min(fi, len(env) - 1)]) if len(env) else 0.0
-    o = 0.0 if e < 0.10 else 3 + 23 * min(1.0, e)
-    im = Image.fromarray(mouth_frame(o))
-    z = 1.0 + 0.05 * (t / DUR)
+    k = min(fi, NF - 1)
+    im = Image.fromarray(mouth_frame(float(TRACK_D[k]), float(TRACK_W[k])))
+    # small head movement: slow sway plus a nod on stressed words
+    ang = 0.45 * math.sin(t * 1.1) + 0.25 * math.sin(t * 2.3 + 1) - 0.5 * float(EMPH[k])
+    im = im.rotate(ang, resample=Image.BICUBIC, center=(540, 1500), translate=(0, 5 * float(EMPH[k])))
+    z = 1.035 + 0.05 * (t / DUR)
     cw, ch = W / z, H / z
     cx = W / 2 + 7 * math.sin(t * 0.9)
     cy = H / 2 + 5 * math.sin(t * 0.7 + 1)
