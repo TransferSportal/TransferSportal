@@ -19,11 +19,13 @@ TICK 12:40 PM (11 AM to 1:59 PM)
 5. lottery (Sunday). Dedupe 'Sunday TD lottery'. Remove any leg whose game has kicked off.
 
 TICK 2:40 PM (2 PM to 3:59 PM)
+0. lines (daily, ALWAYS runs, posts nothing). The DraftKings line desk.
 1. ladder_data (daily). Skip if ladder_picks/<today>.json already exists on main.
 2. ladder (daily). Dedupe 'Rung'.
 3. host_reel (daily). Dedupe 'Host:'. Needs today's Ladder post.
 
 TICK 5:40 PM (4 PM to 7:59 PM)
+0. lines (daily, ALWAYS runs, posts nothing). The DraftKings line desk.
 1. lock_data (daily). Skip if nba_picks.json on main has today's date and at least 3 picks.
 2. best5 (daily). Dedupe 'Best '. If no Best 5 post is possible after the games have tipped, skip.
 3. thursday_td (Thursday only). Dedupe 'Thursday TD picks'. Skip if the kickoff is less than 45 minutes away.
