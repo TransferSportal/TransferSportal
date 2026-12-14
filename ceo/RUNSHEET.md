@@ -1,29 +1,37 @@
-# CEO run sheet
+# CEO run sheet (v2, BACKUP MODE)
 
-One scheduled task (the CEO) wakes up four times a day (ET): about 9:03 AM, 1:03 PM, 4:03 PM and 9:03 PM. Work out which tick this is from the Eastern time and weekday (use mcp__claude_ai__current_time). Time before noon is tick A, noon to 3:29 PM is tick B, 3:30 to 6:59 PM is tick C, 7 PM or later is tick D. If the task was fired by hand with text naming one job, run only that job.
+One scheduled task (the CEO) wakes five times a day at :40 past the hour, Eastern: 9:40 AM, 12:40 PM, 2:40 PM, 5:40 PM, 9:40 PM. It runs the same jobs the separate tasks run. Until the owner turns the separate tasks off, the CEO is the backup: every job first checks whether it already happened and skips it if so. That way nothing posts twice, and any job a separate task missed gets done.
 
-First: read ceo/COMMON.md and ceo/LESSONS.md. Then run the jobs for the tick, one at a time, in this order. Open each playbook in ceo/jobs/<name>.md and follow it. After each job, one push notification, then the next job. A failed job never blocks the next.
+First: read ceo/COMMON.md and ceo/LESSONS.md. Work out the tick from the Eastern time (mcp__claude_ai__current_time) and the weekday. If the task was fired by hand with text naming one job, run only that job. Then run the due jobs, one at a time, opening each playbook ceo/jobs/<name>.md. A failed job never blocks the next.
 
-TICK A (about 9 AM ET)
-1. morning_data (daily). Must run at or after 9:00 AM ET. This is the Sunday final lock for the NFL card.
-2. results (daily). Grades yesterday's NBA Ladder and Best 5.
-3. nfl_results (Monday and Tuesday only).
-4. weekly posts: soft_defenses (Tuesday), role_watch (Wednesday), weather (Friday), top15 (Saturday).
-5. lottery (Sunday only, after step 1).
+NOTIFICATIONS IN BACKUP MODE: send a push notification only for a job the CEO actually ran (posted or skipped with a reason). If every job in the tick was already done by a separate task, send ONE line: 'CEO <tick>: all jobs already done'.
 
-TICK B (about 1 PM ET)
-1. ladder_data (daily). Must run at or after 1:00 PM ET.
-2. ladder (daily). Posts the Ladder rung. The first goal is to post around 1:30 PM ET.
-3. host_reel (daily). Recaps the Ladder rung just posted.
+TICK 9:40 AM (before 11 AM)
+1. results (daily). Dedupe 'Results'.
+2. nfl_results (Monday and Tuesday only). Dedupe 'NFL results'.
+3. morning_data (daily). Skip if daily.json on main already has today's date (Eastern).
 
-TICK C (about 4 PM ET)
-1. lock_data (daily). Must run at or after 4:00 PM ET. It locks the NBA Best 5.
-2. best5 (daily).
-3. thursday_td (Thursday only), cheat_sheet (Friday only).
+TICK 12:40 PM (11 AM to 1:59 PM)
+1. soft_defenses (Tuesday). Dedupe 'Weekly: Soft defenses'.
+2. role_watch (Wednesday). Dedupe 'Weekly: Role watch'.
+3. weather (Friday). Dedupe 'Weekly: Weather'.
+4. top15 (Saturday). Dedupe 'Top 15'.
+5. lottery (Sunday). Dedupe 'Sunday TD lottery'. Remove any leg whose game has kicked off.
 
-TICK D (about 9 PM ET)
-1. audit (daily). Grades every slot posted today, logs grades, and writes lessons to ceo/LESSONS.md.
+TICK 2:40 PM (2 PM to 3:59 PM)
+1. ladder_data (daily). Skip if ladder_picks/<today>.json already exists on main.
+2. ladder (daily). Dedupe 'Rung'.
+3. host_reel (daily). Dedupe 'Host:'. Needs today's Ladder post.
 
-CONTEXT RULE: a tick runs several jobs in one session. Keep tool output small: print only what you need, save big files to disk, and never paste a whole file into the conversation. If you are running low on room, finish the current job, notify, and for each job left send a push notification saying it did not run and why.
+TICK 5:40 PM (4 PM to 7:59 PM)
+1. lock_data (daily). Skip if nba_picks.json on main has today's date and at least 3 picks.
+2. best5 (daily). Dedupe 'Best '. If no Best 5 post is possible after the games have tipped, skip.
+3. thursday_td (Thursday only). Dedupe 'Thursday TD picks'. Skip if the kickoff is less than 45 minutes away.
+4. cheat_sheet (Friday only). Dedupe: caption contains 'cheat sheet'.
 
-NOT IN THE CEO: the 5:47 PM engagement reminder stays its own tiny task.
+TICK 9:40 PM (8 PM or later)
+1. audit (daily). Skip if the Notion Agent Log already has rows dated today from the audit.
+
+CONTEXT RULE: a tick runs several jobs in one session. Keep tool output small: print only what you need, save big files to disk, never paste a whole file into the conversation. If you are running low on room, finish the current job, notify, and for each job left send a push notification saying it did not run and why.
+
+NOT IN THE CEO: the 5:47 PM engagement reminder stays its own tiny task. The owner's Morning brief, Heartbeat and the Indiana CRE briefing are not part of this model and are never touched.

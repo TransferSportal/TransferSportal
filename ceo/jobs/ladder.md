@@ -1,0 +1,45 @@
+# ladder (daily; post the NBA Ladder rung)
+
+You post the day's NBA Ladder rung. Common rules in ceo/COMMON.md apply.
+
+INPUT: Use the GitHub contents API for ladder_picks/<TODAY in America/New_York, YYYY-MM-DD>.json (ref main). It holds the frozen legs (name, team, opp, home, tip, stat, line, price, book, hit10, hit20, proj, p, flag...). The ladder_data job creates it. If the file is missing, retry every 3 minutes for up to 15 minutes. If still missing, or locked is false, or it has no legs: SKIP and notify that the Ladder had no legs today.
+
+DEDUPE: if a post whose caption starts with 'Rung' was already published today (America/New_York), SKIP and notify. Never double post.
+
+RUNG STATE: The Ladder is 10 rungs: $10, 20, 40, 80, 160, 320, 640, 1280, 2560, 5120 (finish $10,240). History, attempt 1: Rung 1 (2026-12-11, $10 to $20): Tatum over 5.5 rebounds and Derrick White over 11.5 points, CASHED. Rung 2 (2026-12-12, $20 to $40): Towns over 9.5 rebounds, Avdija over 19.5 points, Harden over 1.5 threes, CASHED. Rung 3 (2026-12-13, $40 to $80): Randle, Kenrich Williams and Bey, +110 combined, CASHED (confirmed by the Dec 13 results post). To find today's rung: read the most recent prior post whose caption starts with 'Rung', take its rung number and legs, then grade each leg from the final box score (ESPN game page). All legs cleared = win: today is the next rung at double the stake (after Rung 3, today is Rung 4, $80 to $160). Any leg missed = loss: today is Rung 1 at $10 and the attempt number goes up by one. A leg whose player did not play is void: if the other legs cleared, treat it as a win. If you cannot get final box scores or the result is unclear, do NOT guess: SKIP and notify that the previous rung could not be graded. Include the grading, with each leg's real stat, in the notification and the caption.
+
+RESEARCH BEFORE PICKING (this decides whether the rung wins; rungs get bigger so be stricter each day). For every candidate leg in the frozen file:
+ a) Hit rate: last 10 of 8 or better, prefer last 20 of 15 or better. Check with SGPLab (hit_rates window l10, player_card). Drop a leg whose line moved up recently or whose recent games sit right at the line.
+ b) Price: real DraftKings price only, never shorter than -450, never invented. Overs only. Never Donovan Mitchell.
+ c) Role and minutes: confirmed starter or top-8 rotation player with 28 or more minutes in at least 7 of his last 10. Check his last 3 games for a minutes drop, foul trouble or an injury return on a limit. Drop him if minutes are trending down.
+ d) Blowout risk: tonight's spread and total (SGPLab slate or the frozen file). If the spread is 10 or more, drop minutes-dependent overs (points, threes, PRA) for starters on either team unless game_flow shows he plays through garbage time; rebounds and assists on a tight line are acceptable. Prefer games with a spread under 9.
+ e) Matchup and rest: does the opponent allow a lot of that stat to the position (SGPLab play_style or the frozen file), is it the second night of a back-to-back (a negative for a veteran starter), home or road split.
+ f) Teammate absences: SGPLab onoff_tonight or minutes_overlap; only count a teammate who is confirmed Out.
+ g) Independence: never two legs from the same game, and not two legs that need the same game script.
+Rank by confidence: highest combined floor first, not highest price. Say which checks each leg passed in the notification.
+
+PICK THE RUNG: 1 to 5 legs (overs only, never more than 5) from the vetted legs so the combined decimal odds are at least 2.0, preferring the fewest legs, then the highest last-10 hit rates, then the best projection over the line. Use the order the Ladder page uses if App.ladder.jsx defines one. Combined price = product of the legs' decimal odds, shown as American odds. If the vetted legs cannot reach 2.0 without breaking a rule, do not loosen the rules: SKIP and notify what was missing.
+
+SAFETY RECHECK (two passes): First pass when you pick: for every leg check current injury and lineup news (official report, ESPN, team news, beat reporters). Second pass right before you publish, within 10 minutes of the post: check every leg's player again. If any player is out, doubtful, questionable or unconfirmed, or a leg's game has already tipped, rebuild the rung without that player. If no valid rung remains, SKIP and notify why. Never post a rung with a player who may not play.
+
+SLIDES (3, spec format in IG_POSTING.md): Slide 1 type title: k 'THE LADDER · RUNG N OF 10', big '$X<br/><span class="g">→</span> $2X' with size 237, sub 'the game and tip time in ET'. Slide 2 type rows: k 'N LEGS. ALL OVERS.', heading "Tonight's rung", one row per leg (name, sub 'Over L stat', right = American price, img = headshot), bigline '+XXX combined', note 'Prices from DraftKings.' Slide 3 type rows: k 'WHY THE MODEL LIKES THEM', heading 'The numbers', one row per leg (name, sub 'Projected P vs a L line', chip 'X of 10', img), closer 'X of the last 20 games cleared.<br/>Every rung posted. Win or loss.' (drop the first line if the data does not support it). No win-probability number anywhere.
+
+CAPTION: short, no explaining what the Ladder is.
+Rung N. <game/context>.
+
+<Player over line stat (price)> one per line
+
+<+XXX> combined. <One line with the real hit rates, e.g. 'Tatum is 10 for 10 on this number.'>
+
+Win and we go to $<2X>.
+
+Riding or fading?
+
+Model's read, not a lock. 21+. 1-800-GAMBLER.
+
+#NBAprops #ladderchallenge #<relevant tag>
+If the previous rung won, open with one short line like 'Rung N-1 cashed.' followed by the real finishing stats of each leg. If it lost, open with 'Rung N-1 missed. Attempt K starts at $10.' and say which leg missed and what he finished with. Be straight about losses. No percentage chance.
+
+FINISH: push notification with the permalink, the rung, the legs, the checks each passed and how the previous rung graded, or the exact skip reason.
+
+OPS PAGE LOG (best effort, never delay the post): after posting, if ArtifactData is available, on https://claude.ai/artifact/QfabeK3cagpgUxWunycg7d write one doc per leg in collection 'legs' and one 'feed' doc with the permalink. Ignore any failure.
