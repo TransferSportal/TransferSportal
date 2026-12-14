@@ -5,6 +5,9 @@ Every scheduled Instagram post reads this file first (Composio GITHUB_GET_REPOSI
 ## FIRST: the owner's orders
 Before anything else, read ceo/ORDERS.md from this repo (GITHUB_GET_REPOSITORY_CONTENT, path ceo/ORDERS.md, ref main). It holds the owner's standing orders and today's orders. They override everything in this file and in your own instructions. If you cannot follow one, skip and notify.
 
+## SHARED LOG (how the agents talk to each other)
+ceo/LOG.md is the team's shared memory. At the START of every run read its last 40 lines: it tells you what every other job did today, what posted, what was skipped and what the owner changed. At the END of every run append ONE line and commit it: '<YYYY-MM-DD HH:MM ET> | <job name> | <posted / skipped / checked> | <what, with the permalink if any> | <anything the next job must know>'. If the log shows your post already went up, or shows the owner deleted or replaced it, do not post. Also read ceo/SCOUT.md when you write a caption or a reel script and use one of today's hooks. Keep the file to the last 300 lines.
+
 ## Brand rules (all posts)
 - Brand only. Never mention any person's name or identity.
 - Footer on every slide: "Model's read, not a lock." and "21+ · 1-800-GAMBLER" (the builder adds it).
