@@ -10,6 +10,7 @@ TICK 9:40 AM (before 11 AM)
 1. results (daily). Dedupe 'Results'.
 2. nfl_results (Monday and Tuesday only). Dedupe 'NFL results'.
 3. morning_data (daily). Skip if daily.json on main already has today's date (Eastern).
+4. scout (daily, posts nothing). The competitor scout. Dedupe: ceo/SCOUT_LOG.md already has today's date.
 
 TICK 12:40 PM (11 AM to 1:59 PM)
 1. soft_defenses (Tuesday). Dedupe 'Weekly: Soft defenses'.
