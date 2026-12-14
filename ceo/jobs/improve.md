@@ -2,6 +2,8 @@
 
 Goal: the account gets a little better every day. One real lesson a night, written down so tomorrow's jobs use it. This job changes ONLY ceo/LESSONS.md and ceo/IMPROVE_LOG.md. It reads ceo/FIX_LOG.md but never edits it. It never edits code, other playbooks, scheduled tasks or anything on Instagram.
 
+STEP 0 (do this before step 1, every night): read ceo/INCIDENTS.md. It holds what went wrong and what the owner said, in his own terms. For every incident marked [open]: check whether a rule in ceo/LESSONS.md or a playbook already prevents it. If yes, mark it '[closed <date>: <rule that covers it>]'. If no, it becomes tonight's lesson ahead of anything from steps 2 to 5 (you may write up to THREE lessons on a night with open incidents). If only the owner can fix it, put it under 'needs owner' in the push and leave it open. Also add a new incident yourself whenever a post was deleted by the owner, posted twice, posted late, skipped without a reason, or broke a rule. Commit ceo/INCIDENTS.md with the other files. In the push, lead with how many incidents are still open.
+
 STEPS
 1. TODAY'S POSTS: INSTAGRAM_GET_IG_USER_MEDIA {ig_user_id 29175904412082107, limit 15, fields 'id,permalink,timestamp,media_type,caption,like_count,comments_count'}. Keep the posts dated today (America/New_York). For each, try INSTAGRAM_GET_IG_MEDIA_INSIGHTS for reach, views, saved and shares. If insights fail, write 'not available', never a guess.
 2. WHAT WAS DUE: from ceo/RUNSHEET.md and the weekday, list the posts that were due today. Mark each posted, late (more than 20 minutes after its slot) or missing.
