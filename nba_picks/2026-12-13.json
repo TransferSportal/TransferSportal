@@ -49,8 +49,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 1.0,
    "why": "2+ threes. Model has him at 3.1 tonight. Cleared 2 in 9 of his last 10 and 16 of his last 20. OKC gives up 16 percent more threes than average to his position. Teammates out: Kawhi Leonard. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -95,8 +95,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 7.0,
    "why": "2+ threes. Model has him at 2.9 tonight. Cleared 2 in 9 of his last 10 and 19 of his last 20. NO gives up 8 percent more threes than average to his position. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -141,8 +141,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 7.0,
    "why": "9+ rebounds. Model has him at 12.7 tonight. Cleared 9 in 9 of his last 10 and 17 of his last 20. NO gives up 8 percent more rebounds than average to his position. Close game, 4.5 points either way, so he should play to the end."
   },
   {
@@ -194,8 +194,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 8.0,
    "why": "5+ rebounds. Model has him at 7.2 tonight. Cleared 5 in 8 of his last 10 and 18 of his last 20. IND gives up 8 percent more rebounds than average to his position. Teammates out: Cade Cunningham, Jalen Duren, Tobias Harris, Paul Reed. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -245,8 +245,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 44.0,
    "why": "31+ pts+reb+ast. Model has him at 39.1 tonight. Cleared 31 in 8 of his last 10 and 15 of his last 20. OKC gives up 2 percent more pts+reb+ast than average to his position. Teammates out: Kawhi Leonard. Close game, 4.5 points either way, so he should play to the end."
   }
  ]
