@@ -31,6 +31,7 @@ TICK 5:40 PM (4 PM to 7:59 PM)
 
 TICK 9:40 PM (8 PM or later)
 1. audit (daily). Skip if the Notion Agent Log already has rows dated today from the audit.
+2. improve (daily, ALWAYS runs, never skipped by backup mode). Dedupe: skip only if ceo/IMPROVE_LOG.md already has a line starting with today's date (Eastern).
 
 CONTEXT RULE: a tick runs several jobs in one session. Keep tool output small: print only what you need, save big files to disk, never paste a whole file into the conversation. If you are running low on room, finish the current job, notify, and for each job left send a push notification saying it did not run and why.
 
