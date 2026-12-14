@@ -17,6 +17,8 @@ TICK 12:40 PM (11 AM to 1:59 PM)
 3. weather (Friday). Dedupe 'Weekly: Weather'.
 4. top15 (Saturday). Dedupe 'Top 15'.
 5. lottery (Sunday). Dedupe 'Sunday TD lottery'. Remove any leg whose game has kicked off.
+6. results_reel (daily). The reel editor. Dedupe: a REELS post today whose caption starts 'Results reel'. Needs today's 'Results' post.
+7. community (daily, ALWAYS runs). Replies to new comments on our own posts.
 
 TICK 2:40 PM (2 PM to 3:59 PM)
 0. lines (daily, ALWAYS runs, posts nothing). The DraftKings line desk.
@@ -34,6 +36,9 @@ TICK 5:40 PM (4 PM to 7:59 PM)
 TICK 9:40 PM (8 PM or later)
 1. audit (daily). Skip if the Notion Agent Log already has rows dated today from the audit.
 2. improve (daily, ALWAYS runs, never skipped by backup mode). Dedupe: skip only if ceo/IMPROVE_LOG.md already has a line starting with today's date (Eastern).
+3. clv (daily, ALWAYS runs, posts nothing). The closing line tracker. Dedupe: ceo/CLV_LOG.md already has today's date.
+4. community (daily, ALWAYS runs). Replies to new comments on our own posts.
+5. growth (Sunday only, posts nothing). The growth analyst. Dedupe: ceo/GROWTH_LOG.md already has a line starting with today's date.
 
 CONTEXT RULE: a tick runs several jobs in one session. Keep tool output small: print only what you need, save big files to disk, never paste a whole file into the conversation. If you are running low on room, finish the current job, notify, and for each job left send a push notification saying it did not run and why.
 
