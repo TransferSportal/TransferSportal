@@ -4,7 +4,7 @@ usage: make_host_reel.py LINES.json OUTDIR FFMPEG
 LINES.json = [{"text": caption words, "say": optional spoken spelling, "title": [small, big], "cards": [[label, right], ...]}]
 Writes OUTDIR/reel.mp4, OUTDIR/spec.json. Needs: pip install edge-tts, numpy, pillow.
 """
-import sys, os, json, subprocess, wave
+import sys, os, json, subprocess, wave, time
 import numpy as np
 LINES, OUT, FF = sys.argv[1:4]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -16,9 +16,20 @@ segs, t = [], 0.35
 for i, ln in enumerate(lines):
     mp3 = os.path.join(OUT, f'l{i}.mp3'); wav = os.path.join(OUT, f'l{i}.wav')
     spoken = ln.get('say') or ln['text']
-    r = subprocess.run(['edge-tts', '--voice', VOICE, '--rate=+3%', '--text', spoken, '--write-media', mp3], capture_output=True, text=True, timeout=90)
-    if r.returncode != 0 or not os.path.exists(mp3):
-        sys.exit('TTS FAILED: ' + r.stderr[-200:])
+    ok, last = False, ''
+    for attempt in range(6):
+        if os.path.exists(mp3): os.remove(mp3)
+        try:
+            r = subprocess.run(['edge-tts', '--voice', VOICE, '--rate=+3%', '--text', spoken, '--write-media', mp3], capture_output=True, text=True, timeout=90)
+            last = r.stderr[-200:]
+            if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000:
+                ok = True; break
+        except subprocess.TimeoutExpired:
+            last = 'timeout'
+        time.sleep(6 * (attempt + 1))
+    if not ok:
+        sys.exit('TTS FAILED after 6 tries: ' + last)
+    time.sleep(2)
     subprocess.run([FF, '-y', '-loglevel', 'error', '-i', mp3, '-ar', str(SR), '-ac', '1', wav], check=True)
     w = wave.open(wav); n = w.getnframes(); a = np.frombuffer(w.readframes(n), dtype=np.int16).astype(np.float32) / 32768; w.close()
     segs.append((t, a)); ln['start'] = t; ln['end'] = t + len(a) / SR; t = ln['end'] + GAP
