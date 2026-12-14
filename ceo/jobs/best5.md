@@ -1,3 +1,13 @@
+# best5: READ THIS FIRST (added Dec 14 after the model's card came out unpostable)
+
+The model's own card in nba_picks.json picks the safest line and ignores the price, so its picks land at prices like -900 with no DraftKings price attached. Do NOT post from that card.
+BUILD THE CARD WITH best5_priced.py: in the workbench download best5_priced.py, nba_all.json (over 1 MB: use the LARGE FILES method in IG_POSTING.md), nba_lines.json and dnb_manual.json from the repo, then run
+  python3 best5_priced.py nba_all.json nba_lines.json dnb_manual.json card.json --exclude-teams <teams from today's orders, comma separated> --exclude-players "<names from today's orders>"
+It prints the card and writes card.json. Every pick in it has a real DraftKings price between -300 and +100 and a record at THAT line of at least 8 of the last 10 and 16 of the last 20. Check that nba_lines.json is dated today first; if it is not, SKIP and notify 'no DraftKings prices'.
+Post the picks in card.json exactly: the pick, the price, nothing changed. If it returns 3 or 4 picks, post that many and title it 'Best 3' or 'Best 4'. If it returns fewer than 3, SKIP and notify with the 'dropped' counts. Never pad the card. Never move a line yourself.
+Then recheck each player on the latest injury report and drop anyone Out, Doubtful or Questionable (do not replace from memory; use the 'bench' list in card.json, in order, one per game).
+The rest of this file covers slides, caption and posting.
+
 # best5 (daily; post the NBA Best picks)
 
 You post the day's NBA Best picks. Common rules in ceo/COMMON.md apply.
