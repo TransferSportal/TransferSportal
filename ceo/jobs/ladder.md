@@ -1,6 +1,24 @@
 # ladder (daily; post the NBA Ladder rung)
 
-You post the day's NBA Ladder rung. Common rules in ceo/COMMON.md apply.
+You post the day's NBA Ladder rung. Common rules in ceo/COMMON.md apply. Read ceo/LESSONS.md first.
+
+## ONE LADDER A DAY (hard rule, check this before anything else)
+1. Read ladder_state.json on main (GITHUB_GET_REPOSITORY_CONTENT). If its date is today (America/New_York) and posted is true: STOP. Do not post, even if no 'Rung' post shows on Instagram. The owner may have deleted a post on purpose, and a deleted post is never replaced. Notify 'Ladder: already posted today, nothing to do' only if this run was started by hand; otherwise stay silent.
+2. The ONLY exception: this run was started by hand and its text contains the words OWNER OVERRIDE. Then follow that text exactly.
+3. Never start a new attempt (back to Rung 1 at $10) unless the previous rung is graded a LOSS from final box scores. If the previous rung's games are not final or cannot be graded, STOP and notify. A live climb is never restarted.
+4. If the run text from the owner names exact legs, post exactly those legs. Never add, drop or swap a leg. If one of his players is Out, Doubtful or Questionable, do not post: notify him and stop.
+5. Right after publishing, write ladder_state.json on main with GITHUB_COMMIT_MULTIPLE_FILES: {"date": "<today>", "posted": true, "rung": N, "attempt": K, "legs": [the legs as posted], "combined": "<price>", "permalink": "<link>", "posted_at": "<time ET>"}. If the write fails, notify the owner that the state file was not saved.
+
+## HARD FILTERS on the frozen file (apply before any ranking; these are not suggestions)
+Drop a leg if ANY of these is true:
+- b2b is true (his team played yesterday).
+- matchup is below 0.96 (the opponent allows clearly less of that stat to his position).
+- the player is in dnb_manual.json on main (the do-not-bet list). Read that file every run.
+- hit10 is below 0.9 or hit20 is below 0.8.
+- spread is 9 or more and the stat is points, threes or a points combo.
+- price is shorter than -450, or there is no real price.
+- the owner's run text rules him out. Rules in the run text are binding.
+Then no two legs from the same game. If the legs that remain cannot reach +100 combined in 3 to 5 legs, SKIP and notify what was missing. Never loosen a filter to make a rung.
 
 INPUT: Use the GitHub contents API for ladder_picks/<TODAY in America/New_York, YYYY-MM-DD>.json (ref main). It holds the frozen legs (name, team, opp, home, tip, stat, line, price, book, hit10, hit20, proj, p, flag...). The ladder_data job creates it. If the file is missing, retry every 3 minutes for up to 15 minutes. If still missing, or locked is false, or it has no legs: SKIP and notify that the Ladder had no legs today.
 
