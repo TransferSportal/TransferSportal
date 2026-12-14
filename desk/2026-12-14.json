@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-14",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -331,
+   "priced_at": "2026-12-14 21:12 UTC",
+   "break_even": 0.768,
+   "floor_record": "57-24",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -900,
+   "priced_at": "2026-12-14 21:12 UTC",
+   "break_even": 0.9,
+   "floor_record": "57-24",
+   "pays": false,
+   "main_line": 11.5
+  },
+  {
+   "pid": "4903027",
+   "name": "Cedric Coward",
+   "stat": "pra",
+   "line": 21.5,
+   "price": null,
+   "priced_at": "2026-12-14 21:12 UTC",
+   "break_even": null,
+   "floor_record": "57-24",
+   "pays": false,
+   "main_line": 30.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -412
+   }
+  },
+  {
+   "pid": "4066383",
+   "name": "Miles Bridges",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -220,
+   "priced_at": "2026-12-14 21:12 UTC",
+   "break_even": 0.688,
+   "floor_record": "57-24",
+   "pays": true,
+   "main_line": 14.5
+  },
+  {
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -455,
+   "priced_at": "2026-12-14 21:12 UTC",
+   "break_even": 0.82,
+   "floor_record": "57-24",
+   "pays": false,
+   "main_line": 2.5
+  }
+ ]
+}
