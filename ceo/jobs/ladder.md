@@ -1,3 +1,23 @@
+# SECOND LOOK (owner's order, Dec 15): every pick passes this before it posts
+
+After prop_finder.py builds board.json, run the second look on it. Download research_depth.py and nba_defense_depth.json from the repo, then
+  python3 research_depth.py nba_all.json board.json depth.json nba_defense_depth.json
+It pulls each player's game log and adds, for every prop on the board:
+- chances: shots, threes and free throws attempted and his per-30-minute rate, last 5, 10, 20 and season
+- full minutes: his record only in games where he played close to his normal minutes
+- the floor: his worst result in his last 10 full-minutes games, against the line (cushion)
+- head to head: every game against tonight's opponent this season and last, game by game
+- defense: how tonight's opponent defends each play type and shot zone (rank 1 is toughest, 30 is softest), with its soft and tough spots listed
+- flags and a verdict: clean, caution or drop
+Rules:
+1. A prop with verdict 'drop' is never posted. Replace it with the next prop on the board that is not 'drop'.
+2. For the Ladder, prefer 'clean' legs. Use a 'caution' leg only if no clean leg is left, and say which flag it carries in the notification.
+3. Count hits at the real line. Never describe a streak at a lower number than the pick.
+4. The data line on each pick's card comes from this file: his record, his floor or his history against this opponent, whichever is strongest and true.
+5. If research_depth.py fails or returns 'no game log' for a player, do not post that player. If it fails for the whole board, SKIP and notify.
+6. For assist and rebound props on the final card only, if the Firecrawl scrape tool is available, read the player's team page for chances (ceo/jobs/research_depth.md has the links) and put the last-10 average in the notification. If the tool is not available, say so in the notification and carry on.
+The owner's own legs are still posted exactly as given. Run the second look on them anyway and put the flags in the notification, but change nothing.
+
 # ladder: RESEARCH DESK (added Dec 14, read before the rest)
 
 RUN THE RESEARCH DESK FIRST. In the workbench download prop_finder.py, nba_all.json (over 1 MB: use the LARGE FILES method in IG_POSTING.md), nba_lines.json and dnb_manual.json from the repo. Check nba_lines.json is dated today (if not, SKIP and notify 'no DraftKings prices'). Then run
