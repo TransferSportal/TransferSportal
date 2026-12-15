@@ -1,22 +1,26 @@
 {
  "date": "2026-12-15",
  "posted": true,
- "rung": 4,
+ "rung": 5,
  "attempt": 1,
  "legs": [
-  "Desmond Bane 12+ points",
-  "Walker Kessler 10+ rebounds",
-  "Yaxel Lendeborg 6+ rebounds"
+  "Harden 4+ assists",
+  "Wembanyama 35+ points + rebounds",
+  "Castle 20+ points + assists",
+  "Clingan 8+ rebounds",
+  "Avdija 20+ points",
+  "Jokic 15+ points"
  ],
- "combined": "-108",
+ "combined": "+100",
  "permalink": "https://www.instagram.com/p/Dg8IoROnUJF/",
  "posted_at": "1:52 PM ET, posted by hand",
- "note": "Owner passed on Dec 15 (two-game slate). No Ladder post today. Rung 4 cashed. Next is Rung 5 on Wed Dec 16, Day 5, $160 to $320. Do not restart the climb.",
- "media_id": "18118811588465687",
- "skipped": true,
- "result": "cashed",
+ "note": "Owner changed his mind on Dec 15 and ran Rung 5 tonight with his own six legs. Posted from chat at 4:40 PM ET. Grade from final box scores on Dec 16. If it cashes, next is Rung 6, $320 to $640, Day 6. If it misses, the climb restarts at Rung 1.",
+ "media_id": "18346913530257268",
+ "skipped": false,
+ "result": "pending",
  "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores",
- "next_rung": 5,
- "next_date": "2026-12-16",
- "day_count": 4
+ "day_count": 5,
+ "post": "https://www.instagram.com/reel/Dg_BASfOMKJ/",
+ "stake": "$160",
+ "pays": "$320"
 }

@@ -11,7 +11,7 @@ import sys, json, os, io, base64, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 SPEC, OUT, FF = sys.argv[1:4]
 PREVIEW = '--preview' in sys.argv
-sp = json.load(open(SPEC)); legs = sp['legs'][:5]
+sp = json.load(open(SPEC)); legs = sp['legs'][:6]
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS = 1080, 1920, 30
 GREEN, INK, CARD, ROW, MUTE = (43, 224, 138), (8, 10, 9), (20, 24, 22), (30, 36, 33), (150, 170, 160)
@@ -36,7 +36,7 @@ def head(key, size):
     bg = Image.new('RGBA', (size, size), (16, 60, 40, 255)); bg.alpha_composite(im)
     m = Image.new('L', (size, size), 0); ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255); bg.putalpha(m); return bg
 # ---- the ticket card, drawn once ----
-RH = 232 if len(legs) <= 3 else 190
+RH = 232 if len(legs) <= 3 else (190 if len(legs) <= 5 else 142)
 LADDER = bool(sp.get('stake'))
 CW, HEADH = 980, (330 if LADDER else 160)
 CH = HEADH + RH * len(legs) + 40

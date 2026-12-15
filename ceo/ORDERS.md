@@ -16,7 +16,7 @@ These come straight from the owner, through his one chat. They override every pl
 11. The daily reel is the ticket reel (ceo/jobs/host_reel.md): about 9 seconds, our own TransferSportal ticket card, each leg spotlighted, no voice and no talking host. Never copy or recreate a sportsbook's bet slip. The owner adds a trending sound by hand. Any other reel is 8 to 12 seconds, hook first, no narration unless the owner asks, and is skipped if it would feel robotic.
 
 ## Today only
-- 2026-12-15: NO LADDER TODAY. The owner is passing on the two-game slate. Do not post a Ladder, a Ladder reel or a 'Rung' post of any kind today. The climb is NOT restarted: Rung 4 cashed on Dec 14 (Bane 18 points, Kessler 10 rebounds, Lendeborg 8 rebounds, from the final box scores). The next rung is Rung 5 on Wednesday Dec 16, $160 to $320, and the reel calls it Day 5.
+- 2026-12-15: RUNG 5 IS POSTED (owner changed his call and ran it tonight). The Ladder is DONE for today: https://www.instagram.com/reel/Dg_BASfOMKJ/ (Day 5, Rung 5, $160 to $320, +100 combined: Harden 4+ assists, Wembanyama 35+ points + rebounds, Castle 20+ points + assists, Clingan 8+ rebounds, Avdija 20+ points, Jokic 15+ points). Do not post another Ladder, Ladder reel or 'Rung' or 'Day' post today. Rung 4 cashed on Dec 14. Grade Rung 5 from final box scores in the Dec 16 results post; Denver at Portland ends after 1:30 AM ET.
 - 2026-12-15: The results post for Dec 14 must be honest about the Best 5 Props: grade all five from final box scores and show every miss plainly (Kessler 12+ rebounds missed with 10). Say Rung 4 cashed and that Day 5 is Wednesday.
 
 ## How this file changes
