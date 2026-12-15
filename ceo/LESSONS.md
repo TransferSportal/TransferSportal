@@ -9,3 +9,6 @@
 - Ladder: b2b, matchup and spread in the frozen file are hard filters. On Dec 14 the file ranked Towns first against a 0.905 rebounding matchup, with back-to-back players Randle and Durant above him, and a run posted Towns after being told not to.
 - When the owner names exact legs, post exactly those. Rules in the run text are binding.
 - Read dnb_manual.json every run. Devin Booker and Donovan Mitchell are never used.
+- Right before publishing any post, re-read ceo/ORDERS.md and the run text, then drop every named player, team or leg they ban for today.
+- Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
+- Before rendering anything, check that Playwright chromium is installed and reinstall it first; a missing browser delayed the Dec 14 Results post.
