@@ -1,6 +1,6 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-15 18:07 UTC (date 2026-12-15). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5).
+Fetched: 2026-12-15 18:07 UTC (date 2026-12-15). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-15 4:16 PM ET, prices unchanged since that fetch.
 
 ## San Antonio Spurs at Cleveland Cavaliers
 Devin Vassell (SA) | pts: 6+ -1400, 8+ -583, 10+ -282, 12+ -156, 13+ -121, 15+ +140, 18+ +294, 20+ +482, 25+ +1460 | reb: 3+ -422, 4+ -169, 5+ +128, 6+ +258, 7+ +501, 8+ +940, 9+ +1660, 10+ +2700 | 3s: 1+ -1160, 2+ -229, 3+ +130, 4+ +327, 5+ +760, 6+ +1600, 7+ +2800 | pra: 15+ -531, 20+ -134, 21+ -107, 25+ +228, 30+ +660, 35+ +1580
