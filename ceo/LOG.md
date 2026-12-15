@@ -16,3 +16,4 @@
 2026-12-15 09:50 ET | results | posted | https://www.instagram.com/p/Dg-RpLCFAQn/ | Best 5 2 for 5, Ladder Rung 4 cashed; Dybantsa, Powell, Quickley, Simons actuals single-source (fetch_sports_data only)
 2026-12-15 09:50 ET | scout | checked | ceo/SCOUT.md committed, 5 hooks, 2 fresh comment targets + 1 older | no push channel connected
 2026-12-15 09:50 ET | nfl_results, morning_data | skipped | already done today | dedupe
+2026-12-15 11:51 ET | soft_defenses | posted | https://www.instagram.com/p/Dg-f4grlA8W/ | Weekly soft defenses carousel (RB, WR, TE, 4 slides). Injury check used data.json inj_status only; the web search returned only 2025 reports. No push channel connected
