@@ -195,6 +195,7 @@ function ResearchCenter({ DATA }) {
               <div className="rcWhy">{v.why}</div>
               {v.notes.map((n, i) => <div className="rcWhy" key={i}>{n}</div>)}
             </div>
+            <SecondLook pid={p.id} stat={stat} L={L} />
             <div className="rcSides">
               {[v.o, v.u].map(s => (
                 <div key={s.side} className={'rcSide' + (s.side === v.best.side ? ' best' : '')}>

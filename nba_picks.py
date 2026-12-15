@@ -83,6 +83,30 @@ EARLY_LOCK = {"2026-12-13": 12}   # date -> Eastern lock hour, for days with aft
 MU_SOFT = 1.05            # matchup index at which a soft spot can clear the gap test
 MU_W = 2.0                # log-odds weight on the position matchup index. Set by judgment on 2026-11-22, not backtested
 ALLOW_W = 4.0              # score points per 100 percent of allowance edge; matches pick_backtest.py
+DEPTH_W = 1.0              # score points taken off per second-look flag (nba_depth.py). Set by judgment 2026-12-15, not backtested
+DEPTH_P = 0.02             # Ladder win chance taken off per second-look flag
+
+# The second look (owner's order, Dec 15 2026): chances, full-minutes record, the floor against the line and the
+# history against tonight's opponent. Built by nba_depth.py earlier in the same run. A prop it marks 'drop' is left
+# out; a 'caution' is marked down. A player with no entry, or an entry built for a different opponent, gets no
+# second look at all: no penalty and no pass.
+try:
+    import nba_depth
+    _DEPTH = nba_depth.load()
+except Exception:
+    nba_depth, _DEPTH = None, {}
+
+
+def second_look(pid, opp, stat, line):
+    if nba_depth is None or not _DEPTH:
+        return None
+    d = _DEPTH.get(str(pid))
+    if not d or d.get("opp") != nba_depth._team(opp):
+        return None
+    try:
+        return nba_depth.look(d, stat, line)
+    except Exception:
+        return None
 
 
 def load_extras():
@@ -287,6 +311,11 @@ def candidates(n, now, min_z=MIN_Z, min_h=MIN_HIT10):
             ae = allow_edge(gm, nx["opp"], p.get("grp"), s) if adopt.get("allowance") else None
             if ae is not None:
                 score += ALLOW_W * ae * (1 if side == "over" else -1)
+            sl = second_look(p["id"], nx["opp"], s, line) if side == "over" else None
+            if sl:
+                if sl["verdict"] == "drop":
+                    continue               # two or more second-look flags: not a pick
+                score -= DEPTH_W * len(sl["flags"])
             f = (p.get("factors") or {}).get(s) or {}
             out.append({
                 "pid": p["id"], "name": p["name"], "team": p["team"], "pos": p["pos"],
@@ -299,7 +328,7 @@ def candidates(n, now, min_z=MIN_Z, min_h=MIN_HIT10):
                 "matchup": round(mu, 3) if mu else None, "allow_edge": round(ae, 3) if ae is not None else None, "fav": nx.get("fav"), "blowout": bool(blow), "def": f.get("def"), "teammates_out": p.get("teammates_out") or [],
                 "opp_out": (n.get("injuries_out") or {}).get(nx["opp"], []),
                 "lean": not (z >= MIN_Z and h10 >= MIN_HIT10 and edge >= EDGE_MIN), "p_hat": round(p_hat, 3), "breakeven": round(be, 3), "edge": round(edge, 3),
-                "result": None, "actual": None,
+                "result": None, "actual": None, "depth": sl,
             })
     return out
 
@@ -363,6 +392,11 @@ def floor_candidates(n, now, min_mu=FLOOR_MU):
                 if mk[1] + 1 < floor:
                     continue
                 score += 3.0 * min(max((mk[1] - floor) / max(floor, 1), -0.2), 0.3)
+            sl = second_look(p["id"], nx["opp"], s, floor - 0.5)
+            if sl:
+                if sl["verdict"] == "drop":
+                    continue               # two or more second-look flags: not a pick
+                score -= DEPTH_W * len(sl["flags"])
             f = (p.get("factors") or {}).get(s) or {}
             out.append({
                 "mkt_p25": mk[1] if mk else None, "mkt_med": mk[2] if mk else None,
@@ -377,7 +411,7 @@ def floor_candidates(n, now, min_mu=FLOOR_MU):
                 "blowout": bool(blow), "def": f.get("def"), "teammates_out": p.get("teammates_out") or [],
                 "opp_out": (n.get("injuries_out") or {}).get(nx["opp"], []),
                 "lean": False, "p_hat": None, "breakeven": None, "edge": None,
-                "result": None, "actual": None,
+                "result": None, "actual": None, "depth": sl,
             })
     return out
 
@@ -505,6 +539,11 @@ def why(c):
     if ae is not None and abs(ae) >= 0.03:
         bits.append(f"Opponent allows {abs(ae) * 100:.0f} percent {'more' if ae > 0 else 'less'} {LABEL[c['stat']]} than average to his position.")
     if c.get("lean"): bits.append("A lean: the gap or the recent run is smaller than on a full pick.")
+    sl = c.get("depth")
+    if sl and c["side"] == "over":
+        bits.append(f"Second look: {sl['full10'][0]} of his last {sl['full10'][1]} full-minutes games, worst of those {sl['floor10']}."
+                    + (f" Against {c['opp']}: {sl['h2h'][0]} of {sl['h2h'][1]}." if sl["h2h"][1] else "")
+                    + (" Flag: " + "; ".join(sl["flags"]) + "." if sl["flags"] else " No flags."))
     return " ".join(b for b in bits if b)
 
 
@@ -644,16 +683,21 @@ def ladder_pool(n, now, files, cur):
                 h10, h20 = hit_rate(v10, line), hit_rate(v20, line)
                 if h10 < LADDER_H10 or h20 < LADDER_H20:
                     continue
+                sl = second_look(p["id"], nx["opp"], s, line)
+                if sl and sl["verdict"] == "drop":
+                    continue               # two or more second-look flags: not a Ladder leg
                 be = breakeven(pr)
                 pw = 0.5 * (0.5 * h10 + 0.5 * h20) + 0.5 * (be * 0.95)
                 if mu:
                     pw += max(-0.03, min(0.03, 0.15 * (mu - 1.0)))
+                if sl:
+                    pw -= DEPTH_P * len(sl["flags"])
                 pw = round(min(0.85, max(0.35, pw)), 3)
                 mine.append({"pid": p["id"], "name": p["name"], "team": p["team"], "opp": nx["opp"], "home": nx["home"],
                              "tip": nx["date"], "stat": s, "line": line, "price": int(pr), "book": book,
                              "hit10": round(h10, 2), "hit20": round(h20, 2), "p": pw, "edge": round(pw - be, 3),
                              "matchup": round(mu, 3) if mu else None, "spread": spread, "b2b": nx.get("b2b", False),
-                             "proj": p["proj"].get(s) if p.get("proj") else None, "in_card": (p["id"], s) in card})
+                             "proj": p["proj"].get(s) if p.get("proj") else None, "in_card": (p["id"], s) in card, "depth": sl})
         mine.sort(key=lambda x: -x["p"])
         legs += mine[:LADDER_PER_PLAYER]
     legs.sort(key=lambda x: -x["p"])

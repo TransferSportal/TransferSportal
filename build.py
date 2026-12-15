@@ -27,7 +27,7 @@ css = (HERE / "theme.css").read_text()
 # <script type="text/babel"> block, so they behave exactly as the single
 # file they used to be: App.jsx has the helpers and shared pieces,
 # App.tabs.jsx has the tabs and the root component.
-app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.nbasheets.jsx", "App.nflsheets.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.dnb.jsx", "App.faces.jsx", "App.board.jsx", "App.research.jsx", "App.bets.jsx", "App.slips.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.ladder.jsx", "App.shell.jsx", "App.tabs.jsx"))
+app = "\n".join((HERE / f).read_text() for f in ("App.jsx", "App.props.jsx", "App.nba.jsx", "App.nbasheets.jsx", "App.nflsheets.jsx", "App.matchups.jsx", "App.nflmatchups.jsx", "App.dvp.jsx", "App.nbadvp.jsx", "App.dnb.jsx", "App.faces.jsx", "App.board.jsx", "App.depth.jsx", "App.research.jsx", "App.bets.jsx", "App.slips.jsx", "App.nfl.jsx", "App.gamepreds.jsx", "App.ncaa.jsx", "App.calcs.jsx", "App.ladder.jsx", "App.shell.jsx", "App.tabs.jsx"))
 
 # The NBA tab can be driven from the Shell sidebar: pass view and noBar to use its own switch no more.
 app = sub(app, "function NbaTab({ DATA }) {", "function NbaTab({ DATA, view: vProp, noBar }) {", "nba props")
@@ -138,6 +138,9 @@ if data["nba"]:
         _p["logs"] = {s: [g[s] for g in (_p.get("log20") or []) if g.get(s) is not None] for s in ("pts", "reb", "ast", "fg3", "pra")}
         _p.pop("log20", None)          # raw logs are for nba_picks.py only
 # Daily best 5 props and the running record, built by nba_picks.py. Missing is fine.
+# The second look (nba_depth.py): chances, full-minutes rows and head to head for tonight's players. Optional.
+ndp = HERE / "nba_depth.json"
+data["nba_depth"] = json.loads(ndp.read_text()) if ndp.exists() else None
 npk = HERE / "nba_picks.json"
 data["nba_picks"] = json.loads(npk.read_text()) if npk.exists() else None
 # Today's picks carry their last 20 raw values so the page can check a sportsbook line.

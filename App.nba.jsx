@@ -277,6 +277,7 @@ function NbaPickRow({ c, rank }) {
         </div>
         <div className="kmLine">{kmSentence(c)}</div>
         <div className="kmSub">Season average {c.avg}, model has {c.proj} tonight. L5 {c.l5 == null ? '—' : Number(c.l5).toFixed(1)}, L10 {c.l10 == null ? '—' : Number(c.l10).toFixed(1)}.</div>
+        {c.side === 'over' && <SecondLookLine pid={c.pid} stat={c.stat} line={c.line} />}
         <div className="kmCheck" onClick={e => e.stopPropagation()}>{/*LINECHECK*/}</div>
         {open && (
           <div className="kmWhy">

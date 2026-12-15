@@ -322,6 +322,7 @@ function HomePage({ DATA, meta, openItem, show }) {
   );
 }
 function Shell({ DATA, meta, CURVE, CALP, CAL, CALPP, CALP2 }) {
+  if (typeof window !== 'undefined') window.__TS_DATA = DATA;   // the second-look block reads nba_depth from here
   const [home, setHome] = useState(true);
   const [drop, setDrop] = useState(null);
   const [top, setTop] = useState('nfl');
