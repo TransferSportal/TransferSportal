@@ -12,15 +12,18 @@
   "Jokic 15+ points"
  ],
  "combined": "+100",
- "permalink": "https://www.instagram.com/p/Dg8IoROnUJF/",
- "posted_at": "1:52 PM ET, posted by hand",
+ "permalink": "https://www.instagram.com/reel/Dg_BASfOMKJ/",
+ "posted_at": "4:40 PM ET Dec 15, posted from the owner chat",
  "note": "Owner changed his mind on Dec 15 and ran Rung 5 tonight with his own six legs. Posted from chat at 4:40 PM ET. Grade from final box scores on Dec 16. If it cashes, next is Rung 6, $320 to $640, Day 6. If it misses, the climb restarts at Rung 1.",
  "media_id": "18346913530257268",
  "skipped": false,
  "result": "pending",
- "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores",
  "day_count": 5,
- "post": "https://www.instagram.com/reel/Dg_BASfOMKJ/",
  "stake": "$160",
- "pays": "$320"
+ "pays": "$320",
+ "previous": {
+  "rung": 4,
+  "result": "cashed",
+  "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores"
+ }
 }
