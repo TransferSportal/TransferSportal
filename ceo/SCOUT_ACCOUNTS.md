@@ -3,3 +3,7 @@
 # The scout: find their exact Instagram handles by web search on the first run and add them below.
 dpattofficial
 bettingprosnfl
+codybrownpicks
+vipsportslv
+kellyinvegas
+barstoolgambling
