@@ -68,7 +68,7 @@ function SecondLookLine({ pid, stat, line }) {
       <style>{DP_CSS}</style>
       Second look: <b className={o.verdict}>{DP_WORD[o.verdict]}</b>. {o.full10[0]} of his last {o.full10[1]} full-minutes games, worst {o.floor10}.
       {o.h2h[1] > 0 ? ' ' + o.h2h[0] + ' of ' + o.h2h[1] + ' against ' + d.opp + '.' : ''}
-      {o.flags.length > 0 ? ' ' + o.flags.join('; ') + '.' : ''}
+      {o.flags.length > 0 ? ' Flag: ' + o.flags.join('; ') + '.' : ' No flags.'}
     </div>
   );
 }
