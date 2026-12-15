@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-15",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -369,
+   "priced_at": "2026-12-15 21:07 UTC",
+   "break_even": 0.787,
+   "floor_record": "62-24",
+   "pays": false,
+   "main_line": 25.5
+  },
+  {
+   "pid": "4845367",
+   "name": "Stephon Castle",
+   "stat": "pra",
+   "line": 25.5,
+   "price": null,
+   "priced_at": "2026-12-15 21:07 UTC",
+   "break_even": null,
+   "floor_record": "62-24",
+   "pays": false,
+   "main_line": 30.5,
+   "next_rung": {
+    "line": 29.5,
+    "price": -150
+   }
+  },
+  {
+   "pid": "5104157",
+   "name": "Victor Wembanyama",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -246,
+   "priced_at": "2026-12-15 21:07 UTC",
+   "break_even": 0.711,
+   "floor_record": "62-24",
+   "pays": true,
+   "main_line": 2.5
+  }
+ ]
+}
