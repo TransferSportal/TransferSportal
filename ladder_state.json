@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "posted": true,
  "rung": 4,
  "attempt": 1,
@@ -11,6 +11,12 @@
  "combined": "-108",
  "permalink": "https://www.instagram.com/p/Dg8IoROnUJF/",
  "posted_at": "1:52 PM ET, posted by hand",
- "note": "Owner's exact ticket. Do not post another Ladder today.",
- "media_id": "18118811588465687"
+ "note": "Owner passed on Dec 15 (two-game slate). No Ladder post today. Rung 4 cashed. Next is Rung 5 on Wed Dec 16, Day 5, $160 to $320. Do not restart the climb.",
+ "media_id": "18118811588465687",
+ "skipped": true,
+ "result": "cashed",
+ "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores",
+ "next_rung": 5,
+ "next_date": "2026-12-16",
+ "day_count": 4
 }

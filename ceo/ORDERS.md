@@ -16,7 +16,8 @@ These come straight from the owner, through his one chat. They override every pl
 11. The daily reel is the ticket reel (ceo/jobs/host_reel.md): about 9 seconds, our own TransferSportal ticket card, each leg spotlighted, no voice and no talking host. Never copy or recreate a sportsbook's bet slip. The owner adds a trending sound by hand. Any other reel is 8 to 12 seconds, hook first, no narration unless the owner asks, and is skipped if it would feel robotic.
 
 ## Today only
-- 2026-12-14: The Ladder is done for today (Rung 4: Desmond Bane 12+ points, Walker Kessler 10+ rebounds, Yaxel Lendeborg 6+ rebounds, -108). No other Ladder post today. Do not use Karl-Anthony Towns in any post today (bad matchup against Houston). Teams on a back-to-back tonight, no players from them: DET, BKN, TOR, BOS, CHI, HOU, NOP.
+- 2026-12-15: NO LADDER TODAY. The owner is passing on the two-game slate. Do not post a Ladder, a Ladder reel or a 'Rung' post of any kind today. The climb is NOT restarted: Rung 4 cashed on Dec 14 (Bane 18 points, Kessler 10 rebounds, Lendeborg 8 rebounds, from the final box scores). The next rung is Rung 5 on Wednesday Dec 16, $160 to $320, and the reel calls it Day 5.
+- 2026-12-15: The results post for Dec 14 must be honest about the Best 5 Props: grade all five from final box scores and show every miss plainly (Kessler 12+ rebounds missed with 10). Say Rung 4 cashed and that Day 5 is Wednesday.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
