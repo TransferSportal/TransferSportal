@@ -1,6 +1,7 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-16 18:13 UTC (date 2026-12-16). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-16 1:15 PM ET, 122 players, 3612 alt prices, 13 games.
+Fetched: 2026-12-16 18:13 UTC (date 2026-12-16). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-16 4:15 PM ET, 122 players, 3612 alt prices, 13 games.
+
 
 ## Washington Wizards at Boston Celtics
 Jayson Tatum (BOS) | pts: 18+ -950, 20+ -546, 25+ -179, 27+ -122, 30+ +142, 35+ +335, 40+ +780, 45+ +1700 | reb: 4+ -4000, 5+ -1200, 6+ -533, 7+ -277, 8+ -155, 9+ +109, 10+ +178, 11+ +288, 12+ +449, 13+ +710, 14+ +1060, 15+ +1580, 16+ +2200, 17+ +2900 | 3s: 1+ -2800, 2+ -435, 3+ -144, 4+ +169, 5+ +390, 6+ +810, 7+ +1620, 8+ +2700 | pra: 30+ -1360, 35+ -427, 40+ -179, 43+ -109, 45+ +125, 50+ +261, 55+ +541, 60+ +1060, 65+ +1900
