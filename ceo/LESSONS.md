@@ -12,3 +12,4 @@
 - Right before publishing any post, re-read ceo/ORDERS.md and the run text, then drop every named player, team or leg they ban for today.
 - Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
 - Before rendering anything, check that Playwright chromium is installed and reinstall it first; a missing browser delayed the Dec 14 Results post.
+- Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
