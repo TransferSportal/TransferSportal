@@ -66,7 +66,7 @@ for x in P:
         rungs = dict(ent.get('alts') or {})
         if ent.get('line') is not None and ent.get('over') is not None: rungs[str(ent['line'])] = ent['over']
         v = [val(h, st) for h in H]; l5, l10, l20, l40 = v[-5:], v[-10:], v[-20:], v[-40:]
-        ven = [val(h, st) for h in H if len(h) > 6 and h[6] == home][-10:]
+        ven = [val(h, st) for h in H if len(h) > 4 and h[4] == home][-10:]   # h[4] is the home flag (fixed Dec 16: h[6] is not)
         for ln, pr in rungs.items():
             ln = float(ln)
             if pr is None or pr < -450 or pr > 130: continue
