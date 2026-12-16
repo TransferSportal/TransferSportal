@@ -1,32 +1,28 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "posted": true,
- "rung": 5,
+ "rung": 6,
  "attempt": 1,
  "legs": [
-  "Harden 4+ assists",
-  "Wembanyama 35+ points + rebounds",
-  "Castle 20+ points + assists",
-  "Clingan 8+ rebounds",
-  "Avdija 20+ points",
-  "Jokic 15+ points"
+  "Lendeborg 5+ rebounds",
+  "Siakam 18+ points",
+  "Giannis 30+ points + rebounds",
+  "Powell 12+ points",
+  "Brunson 20+ points"
  ],
  "combined": "+100",
- "permalink": "https://www.instagram.com/reel/Dg_BASfOMKJ/",
- "posted_at": "4:40 PM ET Dec 15, posted from the owner chat",
- "note": "Rung 5 cashed on Dec 15. Next is Rung 6 on Wed Dec 16, Day 6, $320 to $640. Do not restart the climb. This file still shows Dec 15 as the last posted date, so today has not posted yet.",
- "media_id": "18346913530257268",
+ "permalink": "https://www.instagram.com/reel/DhBHln5BqcS/",
+ "posted_at": "12:16 PM ET Dec 16, posted from the owner chat",
+ "note": "Rung 6 is the owner's own ticket, placed at +100. The Ladder is done for Dec 16. Do not post another Ladder or ticket reel today. Do not restart the climb.",
+ "media_id": "18114872966244823",
  "skipped": false,
- "result": "cashed",
- "day_count": 5,
- "stake": "$160",
- "pays": "$320",
+ "result": "pending",
+ "day_count": 6,
+ "stake": "$320",
+ "pays": "$640",
  "previous": {
-  "rung": 4,
+  "rung": 5,
   "result": "cashed",
-  "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores"
- },
- "graded": "Harden 9 assists (4+), Wembanyama 51 points + rebounds (35+), Castle 37 points + assists (20+), Clingan 8 rebounds (8+), Avdija 25 points (20+), Jokic 30 points (15+), from game logs Dec 16",
- "next_rung": 6,
- "next_date": "2026-12-16"
+  "graded": "Harden 9 assists (4+), Wembanyama 51 points + rebounds (35+), Castle 37 points + assists (20+), Clingan 8 rebounds (8+), Avdija 25 points (20+), Jokic 30 points (15+), from game logs Dec 16"
+ }
 }
