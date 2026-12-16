@@ -17,8 +17,7 @@ These come straight from the owner, through his one chat. They override every pl
 12. Every pick gets the second look before it posts (ceo/jobs/research_depth.md): chances (shot, three and free-throw attempts, assist and rebound chances, per-30 rates), his record in full-minutes games, his floor against the line, every game against tonight's opponent this season and last, and how the opponent defends play types and shot zones. A prop the second look marks 'drop' is never posted. Count hits at the real line, never at a lower number.
 
 ## Today only
-- 2026-12-15: RUNG 5 IS POSTED (owner changed his call and ran it tonight). The Ladder is DONE for today: https://www.instagram.com/reel/Dg_BASfOMKJ/ (Day 5, Rung 5, $160 to $320, +100 combined: Harden 4+ assists, Wembanyama 35+ points + rebounds, Castle 20+ points + assists, Clingan 8+ rebounds, Avdija 20+ points, Jokic 15+ points). Do not post another Ladder, Ladder reel or 'Rung' or 'Day' post today. Rung 4 cashed on Dec 14. Grade Rung 5 from final box scores in the Dec 16 results post; Denver at Portland ends after 1:30 AM ET.
-- 2026-12-15: The results post for Dec 14 must be honest about the Best 5 Props: grade all five from final box scores and show every miss plainly (Kessler 12+ rebounds missed with 10). Say Rung 4 cashed and that Day 5 is Wednesday.
+- 2026-12-16: Rung 5 cashed on Dec 15 (Harden 9 assists, Wembanyama 51 points + rebounds, Castle 37 points + assists, Clingan 8 rebounds, Avdija 25 points, Jokic 30 points). The climb is 5 for 5. Today is Rung 6, Day 6, $320 to $640. Cleveland and San Antonio are on the second night of a back-to-back: no players from either team.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.

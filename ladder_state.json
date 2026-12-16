@@ -14,10 +14,10 @@
  "combined": "+100",
  "permalink": "https://www.instagram.com/reel/Dg_BASfOMKJ/",
  "posted_at": "4:40 PM ET Dec 15, posted from the owner chat",
- "note": "Owner changed his mind on Dec 15 and ran Rung 5 tonight with his own six legs. Posted from chat at 4:40 PM ET. Grade from final box scores on Dec 16. If it cashes, next is Rung 6, $320 to $640, Day 6. If it misses, the climb restarts at Rung 1.",
+ "note": "Rung 5 cashed on Dec 15. Next is Rung 6 on Wed Dec 16, Day 6, $320 to $640. Do not restart the climb. This file still shows Dec 15 as the last posted date, so today has not posted yet.",
  "media_id": "18346913530257268",
  "skipped": false,
- "result": "pending",
+ "result": "cashed",
  "day_count": 5,
  "stake": "$160",
  "pays": "$320",
@@ -25,5 +25,8 @@
   "rung": 4,
   "result": "cashed",
   "graded": "Bane 18 points (12+), Kessler 10 rebounds (10+), Lendeborg 8 rebounds (6+), final box scores"
- }
+ },
+ "graded": "Harden 9 assists (4+), Wembanyama 51 points + rebounds (35+), Castle 37 points + assists (20+), Clingan 8 rebounds (8+), Avdija 25 points (20+), Jokic 30 points (15+), from game logs Dec 16",
+ "next_rung": 6,
+ "next_date": "2026-12-16"
 }
