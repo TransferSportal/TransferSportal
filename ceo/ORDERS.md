@@ -18,6 +18,7 @@ These come straight from the owner, through his one chat. They override every pl
 
 ## Today only
 - 2026-12-16: Rung 5 cashed on Dec 15 (Harden 9 assists, Wembanyama 51 points + rebounds, Castle 37 points + assists, Clingan 8 rebounds, Avdija 25 points, Jokic 30 points). The climb is 5 for 5. Today is Rung 6, Day 6, $320 to $640. Cleveland and San Antonio are on the second night of a back-to-back: no players from either team.
+- 2026-12-16, 12:15 PM ET: The owner is building Rung 6 himself in this chat. His ticket is Lendeborg 5+ rebounds, Siakam 18+ points, Brunson 20+ points, Powell 12+ points, Giannis 30+ points + rebounds, five legs, +105 on his slip. The owner's chat posts Rung 6 once he confirms it is placed. The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder today. Post nothing, log one line, and stop.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
