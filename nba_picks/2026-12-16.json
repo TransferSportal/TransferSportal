@@ -1,0 +1,374 @@
+{
+ "date": "2026-12-16",
+ "made_at": "2026-12-16 21:07 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "pos": "G",
+   "opp": "CLE",
+   "home": true,
+   "tip": "2026-12-17T00:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "n20": 20,
+   "proj": 3.9,
+   "avg": 3.0,
+   "l5": 4.6,
+   "l10": 4.2,
+   "sd10": null,
+   "z": null,
+   "score": 6.833,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.074,
+   "allow_edge": null,
+   "fav": "ORL",
+   "blowout": false,
+   "def": 1.022,
+   "teammates_out": [
+    "Franz Wagner",
+    "Paolo Banchero"
+   ],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     21,
+     23
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     4,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.9 tonight. Cleared 2 in 9 of his last 10 and 19 of his last 20. CLE gives up 7 percent more threes than average to his position. Teammates out: Franz Wagner, Paolo Banchero. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3136195",
+   "name": "Karl-Anthony Towns",
+   "team": "NY",
+   "pos": "C",
+   "opp": "NO",
+   "home": false,
+   "tip": "2026-12-17T01:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 8.5,
+   "floor": 9,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 1.0,
+   "n20": 20,
+   "proj": 13.2,
+   "avg": 12.3,
+   "l5": 12.8,
+   "l10": 12.0,
+   "sd10": 1.7,
+   "z": null,
+   "score": 6.509,
+   "spread": 6.5,
+   "model_margin": null,
+   "matchup": 1.135,
+   "allow_edge": null,
+   "fav": "NY",
+   "blowout": true,
+   "def": 1.04,
+   "teammates_out": [],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 9,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     20,
+     20
+    ],
+    "full_season": [
+     23,
+     23
+    ],
+    "floor10": 10,
+    "floor20": 10,
+    "cushion": 1,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [],
+    "verdict": "clean"
+   },
+   "why": "9+ rebounds. Model has him at 13.2 tonight. Cleared 9 in 10 of his last 10 and 20 of his last 20. NO gives up 14 percent more rebounds than average to his position. Spread is 6.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "pos": "F",
+   "opp": "IND",
+   "home": false,
+   "tip": "2026-12-17T00:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 5.5,
+   "floor": 6,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 7.8,
+   "avg": 7.6,
+   "l5": 8.2,
+   "l10": 8.0,
+   "sd10": 0.7,
+   "z": null,
+   "score": 5.785,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.06,
+   "allow_edge": null,
+   "fav": "IND",
+   "blowout": false,
+   "def": 1.018,
+   "teammates_out": [
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "Quenton Jackson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 6,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     19,
+     23
+    ],
+    "floor10": 7,
+    "floor20": 4,
+    "cushion": 1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [],
+    "verdict": "clean"
+   },
+   "why": "6+ rebounds. Model has him at 7.8 tonight. Cleared 6 in 10 of his last 10 and 16 of his last 20. IND gives up 6 percent more rebounds than average to his position. Teammates out: Moses Moody. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "2595516",
+   "name": "Norman Powell",
+   "team": "CHI",
+   "pos": "G",
+   "opp": "UTAH",
+   "home": true,
+   "tip": "2026-12-17T01:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 14.5,
+   "floor": 15,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 20.1,
+   "avg": 20.0,
+   "l5": 21.6,
+   "l10": 21.1,
+   "sd10": 7.9,
+   "z": null,
+   "score": 5.192,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.078,
+   "allow_edge": null,
+   "fav": "CHI",
+   "blowout": false,
+   "def": 1.023,
+   "teammates_out": [],
+   "opp_out": [
+    "Darryn Peterson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 15,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     12,
+     13
+    ],
+    "full_season": [
+     12,
+     13
+    ],
+    "floor10": 14,
+    "floor20": 14,
+    "cushion": -1,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "15+ points. Model has him at 20.1 tonight. Cleared 15 in 8 of his last 10 and 15 of his last 20. UTAH gives up 8 percent more points than average to his position. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "pos": "F",
+   "opp": "CLE",
+   "home": true,
+   "tip": "2026-12-17T00:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "n20": 20,
+   "proj": 3.5,
+   "avg": 2.3,
+   "l5": 4.0,
+   "l10": 3.9,
+   "sd10": null,
+   "z": null,
+   "score": 4.841,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.033,
+   "allow_edge": null,
+   "fav": "ORL",
+   "blowout": false,
+   "def": 1.01,
+   "teammates_out": [
+    "Franz Wagner",
+    "Paolo Banchero"
+   ],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     20,
+     22
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.5 tonight. Cleared 2 in 9 of his last 10 and 19 of his last 20. CLE gives up 3 percent more threes than average to his position. Teammates out: Franz Wagner, Paolo Banchero. Close game, 2.5 points either way, so he should play to the end."
+  }
+ ]
+}
