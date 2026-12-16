@@ -47,8 +47,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 25.0,
    "why": "20+ points. Model has him at 26.1 tonight. Cleared 20 in 9 of his last 10 and 18 of his last 20. DEN gives up 9 percent more points than average to his position. Teammates out: Damian Lillard, Jrue Holiday. Close game, 1.5 points either way, so he should play to the end."
   },
   {
@@ -97,8 +97,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 43.0,
    "why": "26+ pts+reb+ast. Model has him at 33.2 tonight. Cleared 26 in 9 of his last 10 and 15 of his last 20. CLE gives up 4 percent more pts+reb+ast than average to his position. Teammates out: De'Aaron Fox, Keldon Johnson, Luke Kornet. Close game, 5.5 points either way, so he should play to the end."
   },
   {
@@ -147,8 +147,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 2.0,
    "why": "2+ threes. Model has him at 2.5 tonight. Cleared 2 in 9 of his last 10 and 15 of his last 20. CLE gives up 4 percent more threes than average to his position. Teammates out: De'Aaron Fox, Keldon Johnson, Luke Kornet. Close game, 5.5 points either way, so he should play to the end."
   }
  ]

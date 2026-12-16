@@ -1,21 +1,21 @@
 {
  "all": {
-  "w": 12,
+  "w": 14,
   "l": 3,
-  "priced": 15,
-  "units": 0.71
+  "priced": 17,
+  "units": 1.39
  },
  "pays": {
-  "w": 3,
+  "w": 4,
   "l": 1,
-  "priced": 4,
-  "units": 0.56
+  "priced": 5,
+  "units": 0.96
  },
  "overpriced": {
-  "w": 9,
+  "w": 10,
   "l": 2,
-  "priced": 11,
-  "units": 0.16
+  "priced": 12,
+  "units": 0.43
  },
  "vetoed": {
   "w": 0,
@@ -24,9 +24,9 @@
   "units": 0
  },
  "kept": {
-  "w": 16,
+  "w": 19,
   "l": 5,
-  "priced": 13,
-  "units": 0.43
+  "priced": 15,
+  "units": 1.11
  }
 }
