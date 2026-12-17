@@ -17,3 +17,14 @@
 2026-12-15 | Best | Deni Avdija pts 20+ | posted -369 | market main 25.5 at -119, the 19.5 rung at -369, 1:07 PM ET | close n/a
 2026-12-15 | Best | Stephon Castle pra 25+ | posted -413 | market main 30.5 at -123, the 24.5 rung at -413, 1:07 PM ET | close n/a
 2026-12-15 | Best | Victor Wembanyama fg3 2+ | posted -246 | market main 2.5 at +115, the 1.5 rung at -246, 1:07 PM ET | close n/a
+2026-12-16 | Ladder | Yaxel Lendeborg reb 5+ | posted n/a (caption shows +100 combined only) | market main 7.5 at -105, the 4.5 rung at -740, 1:13 PM ET | close n/a
+2026-12-16 | Ladder | Pascal Siakam pts 18+ | posted n/a (caption shows +100 combined only) | market main 21.5 at -116, the 17.5 rung at -283, 1:13 PM ET | close n/a
+2026-12-16 | Ladder | Giannis Antetokounmpo pts + reb 30+ | posted n/a (caption shows +100 combined only) | market n/a, no points + rebounds market in nba_lines.json, 1:13 PM ET | close n/a
+2026-12-16 | Ladder | Norman Powell pts 12+ | posted n/a (caption shows +100 combined only) | market main 22.5 at -116, the 11.5 rung not in file, 1:13 PM ET | close n/a
+2026-12-16 | Ladder | Jalen Brunson pts 20+ | posted n/a (caption shows +100 combined only) | market main 27.5 at -109, the 19.5 rung at -620, 1:13 PM ET | close n/a
+2026-12-16 | Best | Yaxel Lendeborg reb over 6.5 | posted -200 | market main 7.5 at -105, the 6.5 rung at -185, 1:13 PM ET | close n/a
+2026-12-16 | Best | Zion Williamson pts over 20.5 | posted -120 | market main 21.5 at -108, the 20.5 rung not in file, 1:13 PM ET | close n/a
+2026-12-16 | Best | Julius Randle pts over 19.5 | posted -194 | market main 22.5 at -106, the 19.5 rung at -198, 1:13 PM ET | close n/a
+2026-12-16 | Best | Rui Hachimura fg3 over 1.5 | posted -165 | market main 1.5 at -171, the 1.5 rung at -174, 1:13 PM ET | close n/a
+2026-12-16 | Best | Pascal Siakam fg3 over 1.5 | posted -143 | market main 1.5 at -138, the 1.5 rung at -135, 1:13 PM ET | close n/a
+
