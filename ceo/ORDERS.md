@@ -18,6 +18,7 @@ These come straight from the owner, through his one chat. They override every pl
 
 ## Today only
 - 2026-12-17, 1:08 PM ET: The owner said "Back to day 1 of the ladder challenge." Attempt 2, Day 1, Rung 1, $10 to $20 is POSTED and the Ladder is DONE for today. His placed ticket at +103: McCaffrey anytime touchdown (-330), Murray 20+ points + assists (-1140), Avdija 30+ points + rebounds + assists, Siakam 18+ points. Reel: https://www.instagram.com/reel/DhDyPPWgvl2/ . The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder or a ticket reel today. Post nothing, log one line, and stop. Siakam is the owner's own leg even though Indiana is on a back-to-back.
+- 2026-12-17, 5:02 PM ET: The owner gave his own Best 5 and it is POSTED: Siakam 18+ points, Nembhard 6+ assists, Edgecombe 20+ points + rebounds + assists, Daniels 7+ rebounds, 76ers moneyline. Reel: https://www.instagram.com/reel/DhEM9CgoTLO/ . Best is DONE for today, no other Best post. The Results run grades these five tomorrow.
 - 2026-12-17: Indiana and Dallas are on the second night of a back-to-back: no players from either team.
 
 ## How this file changes
