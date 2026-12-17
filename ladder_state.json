@@ -13,10 +13,10 @@
  "combined": "+100",
  "permalink": "https://www.instagram.com/reel/DhBHln5BqcS/",
  "posted_at": "12:16 PM ET Dec 16, posted from the owner chat",
- "note": "Rung 6 is the owner's own ticket, placed at +100. The Ladder is done for Dec 16. Do not post another Ladder or ticket reel today. Do not restart the climb.",
+ "note": "Rung 6 LOST on Dec 16. The climb ended with five wins and then a miss on Day 6. Show the loss plainly in the results post. Whether and when a new climb starts is the owner's call: check ceo/ORDERS.md before posting any Ladder.",
  "media_id": "18114872966244823",
  "skipped": false,
- "result": "pending",
+ "result": "lost",
  "day_count": 6,
  "stake": "$320",
  "pays": "$640",
@@ -24,5 +24,7 @@
   "rung": 5,
   "result": "cashed",
   "graded": "Harden 9 assists (4+), Wembanyama 51 points + rebounds (35+), Castle 37 points + assists (20+), Clingan 8 rebounds (8+), Avdija 25 points (20+), Jokic 30 points (15+), from game logs Dec 16"
- }
+ },
+ "graded": "Siakam 14 points (needed 18+), per the owner at 9:19 PM ET with Indiana up 28 late in the fourth. He had 9 at the half and barely played the second half of a blowout. The other legs were still in progress. Final box scores to be confirmed by the morning results run.",
+ "climb_over": true
 }
