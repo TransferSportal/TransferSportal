@@ -1,6 +1,6 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-17 18:12 UTC (date 2026-12-17). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-17 1:15 PM ET, 38 players, 1078 alt prices, 3 games.
+Fetched: 2026-12-17 18:12 UTC (date 2026-12-17). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-17 4:15 PM ET, 38 players, 1078 alt prices, 3 games.
 
 
 ## Dallas Mavericks at Philadelphia 76ers
