@@ -17,8 +17,8 @@ These come straight from the owner, through his one chat. They override every pl
 12. Every pick gets the second look before it posts (ceo/jobs/research_depth.md): chances (shot, three and free-throw attempts, assist and rebound chances, per-30 rates), his record in full-minutes games, his floor against the line, every game against tonight's opponent this season and last, and how the opponent defends play types and shot zones. A prop the second look marks 'drop' is never posted. Count hits at the real line, never at a lower number.
 
 ## Today only
-- 2026-12-16: Rung 5 cashed on Dec 15 (Harden 9 assists, Wembanyama 51 points + rebounds, Castle 37 points + assists, Clingan 8 rebounds, Avdija 25 points, Jokic 30 points). The climb is 5 for 5. Today is Rung 6, Day 6, $320 to $640. Cleveland and San Antonio are on the second night of a back-to-back: no players from either team.
-- 2026-12-16, 12:17 PM ET: Rung 6 is POSTED and the Ladder is DONE for today. The owner placed his own ticket at +100: Lendeborg 5+ rebounds, Siakam 18+ points, Giannis 30+ points + rebounds, Powell 12+ points, Brunson 20+ points. Reel: https://www.instagram.com/reel/DhBHln5BqcS/ . The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder or a ticket reel today. Post nothing, log one line, and stop.
+- 2026-12-17, 12:55 PM ET: The owner said "Back to day 1 of the ladder challenge." Rung 6 lost on Dec 16, so this is Attempt 2, Day 1, Rung 1, $10 to $20. He is building today's ticket himself in his chat from NFL and NBA props. The owner's chat posts Rung 1 once he confirms it is placed. The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder today. Post nothing, log one line, and stop.
+- 2026-12-17: Indiana and Dallas are on the second night of a back-to-back: no players from either team.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
