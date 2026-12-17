@@ -17,7 +17,7 @@ These come straight from the owner, through his one chat. They override every pl
 12. Every pick gets the second look before it posts (ceo/jobs/research_depth.md): chances (shot, three and free-throw attempts, assist and rebound chances, per-30 rates), his record in full-minutes games, his floor against the line, every game against tonight's opponent this season and last, and how the opponent defends play types and shot zones. A prop the second look marks 'drop' is never posted. Count hits at the real line, never at a lower number.
 
 ## Today only
-- 2026-12-17, 12:55 PM ET: The owner said "Back to day 1 of the ladder challenge." Rung 6 lost on Dec 16, so this is Attempt 2, Day 1, Rung 1, $10 to $20. He is building today's ticket himself in his chat from NFL and NBA props. The owner's chat posts Rung 1 once he confirms it is placed. The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder today. Post nothing, log one line, and stop.
+- 2026-12-17, 1:08 PM ET: The owner said "Back to day 1 of the ladder challenge." Attempt 2, Day 1, Rung 1, $10 to $20 is POSTED and the Ladder is DONE for today. His placed ticket at +103: McCaffrey anytime touchdown (-330), Murray 20+ points + assists (-1140), Avdija 30+ points + rebounds + assists, Siakam 18+ points. Reel: https://www.instagram.com/reel/DhDyPPWgvl2/ . The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder or a ticket reel today. Post nothing, log one line, and stop. Siakam is the owner's own leg even though Indiana is on a back-to-back.
 - 2026-12-17: Indiana and Dallas are on the second night of a back-to-back: no players from either team.
 
 ## How this file changes
