@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-17",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4017837",
+   "name": "Ivica Zubac",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -960,
+   "priced_at": "2026-12-17 21:07 UTC",
+   "break_even": 0.906,
+   "floor_record": "67-27",
+   "pays": false,
+   "main_line": 10.5
+  },
+  {
+   "pid": "5105565",
+   "name": "Donovan Clingan",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -790,
+   "priced_at": "2026-12-17 21:07 UTC",
+   "break_even": 0.888,
+   "floor_record": "67-27",
+   "pays": false,
+   "main_line": 11.5
+  },
+  {
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -670,
+   "priced_at": "2026-12-17 21:07 UTC",
+   "break_even": 0.87,
+   "floor_record": "67-27",
+   "pays": false,
+   "main_line": 3.5
+  },
+  {
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -598,
+   "priced_at": "2026-12-17 21:07 UTC",
+   "break_even": 0.857,
+   "floor_record": "67-27",
+   "pays": false,
+   "main_line": 27.5
+  }
+ ]
+}

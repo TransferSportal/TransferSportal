@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-17",
+ "made_at": "2026-12-17 21:07 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4017837",
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "pos": "C",
+   "opp": "POR",
+   "home": true,
+   "tip": "2026-12-18T00:00Z",
+   "b2b": true,
+   "stat": "reb",
+   "line": 6.5,
+   "floor": 7,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 10.2,
+   "avg": 10.5,
+   "l5": 10.6,
+   "l10": 12.5,
+   "sd10": 4.0,
+   "z": null,
+   "score": 6.582,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.075,
+   "allow_edge": null,
+   "fav": "POR",
+   "blowout": false,
+   "def": 1.023,
+   "teammates_out": [
+    "Quenton Jackson",
+    "Tyrese Haliburton"
+   ],
+   "opp_out": [
+    "Jrue Holiday"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 7,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     14,
+     17
+    ],
+    "full_season": [
+     14,
+     17
+    ],
+    "floor10": 8,
+    "floor20": 3,
+    "cushion": 1,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [],
+    "verdict": "clean"
+   },
+   "why": "7+ rebounds. Model has him at 10.2 tonight. Cleared 7 in 9 of his last 10 and 14 of his last 20. POR gives up 7 percent more rebounds than average to his position. Teammates out: Quenton Jackson, Tyrese Haliburton. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5105565",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "pos": "C",
+   "opp": "IND",
+   "home": false,
+   "tip": "2026-12-18T00:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 7.5,
+   "floor": 8,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 11.7,
+   "avg": 11.6,
+   "l5": 10.0,
+   "l10": 11.4,
+   "sd10": 3.5,
+   "z": null,
+   "score": 5.757,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.074,
+   "allow_edge": null,
+   "fav": "POR",
+   "blowout": false,
+   "def": 1.022,
+   "teammates_out": [
+    "Jrue Holiday"
+   ],
+   "opp_out": [
+    "Quenton Jackson",
+    "Tyrese Haliburton"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 8,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     19,
+     20
+    ],
+    "floor10": 6,
+    "floor20": 6,
+    "cushion": -2,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "8+ rebounds. Model has him at 11.7 tonight. Cleared 8 in 9 of his last 10 and 18 of his last 20. IND gives up 7 percent more rebounds than average to his position. Teammates out: Jrue Holiday. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "pos": "G",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-18T02:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 3.3,
+   "avg": 3.2,
+   "l5": 2.0,
+   "l10": 2.5,
+   "sd10": null,
+   "z": null,
+   "score": 3.164,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.005,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": false,
+   "def": 1.002,
+   "teammates_out": [
+    "Jalen Johnson",
+    "CJ McCollum"
+   ],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     21,
+     25
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.3 tonight. Cleared 2 in 8 of his last 10 and 16 of his last 20. DEN gives up 0 percent more threes than average to his position. Teammates out: Jalen Johnson, CJ McCollum. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "F",
+   "opp": "PHI",
+   "home": false,
+   "tip": "2026-12-18T00:00Z",
+   "b2b": true,
+   "stat": "pts",
+   "line": 19.5,
+   "floor": 20,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 26.8,
+   "avg": 24.1,
+   "l5": 32.2,
+   "l10": 28.6,
+   "sd10": 6.8,
+   "z": null,
+   "score": -0.538,
+   "spread": 8.5,
+   "model_margin": null,
+   "matchup": 1.006,
+   "allow_edge": null,
+   "fav": "PHI",
+   "blowout": true,
+   "def": 1.002,
+   "teammates_out": [
+    "Kyrie Irving",
+    "P.J. Washington"
+   ],
+   "opp_out": [
+    "Jaylen Brown"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 20,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     16,
+     20
+    ],
+    "floor10": 17,
+    "floor20": 17,
+    "cushion": -3,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "20+ points. Model has him at 26.8 tonight. Cleared 20 in 9 of his last 10 and 14 of his last 20. PHI gives up 1 percent more points than average to his position. Teammates out: Kyrie Irving, P.J. Washington. Back to back, so watch the minutes. Spread is 8.5, so some blowout risk."
+  }
+ ]
+}
