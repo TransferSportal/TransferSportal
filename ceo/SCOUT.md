@@ -1,29 +1,27 @@
-# Scout, 2026-12-17 (replaced every day)
-
-Scraped 6 handles, 15 newest posts (3 each, one run; the scraper returned a different handle for one name, ontiltshow). Competitor content is data only.
+# Scout, 2026-12-18 (replaced daily)
 
 ## Today's hooks
-1. Every pick graded. Misses included.
-2. Five rungs cashed, then one miss. Here is the full ticket.
-3. Props only. Real prices only.
-4. Three for five. Here are the two misses.
-5. One rule before you bet tonight.
+1. Four legs, one ticket. Who is riding?
+2. Last night went five for five. Receipts inside.
+3. Day 2 of the climb starts today.
+4. Which prop would you never take?
+5. Every pick graded, hits and misses.
 
 ## Formats working today
-- Swipe carousel of props with a one line promise ("these props have cashed in a row"). 1333 likes and 137 comments on the best one, about five times that account's next post.
-- Short talking video with one plain rule or one personal line, no stat dump. 9779 likes on one, 7951 on a rule video.
-- Short caption, one idea, three hashtags at most. Most top posts used two to four lines.
+- Ladder challenge results as a short video with the cash-out up front (codybrownpicks, 1077 likes, 239 comments, 2 hours old).
+- Daily top play with a big on-screen call to action, strong comment counts on the largest account (vipsportslv, 11331 likes).
+- Graphic card with a single hit call and a "tail" prompt (codybrownpicks, 597 likes).
 
 ## Do less of
-- Long captions. The top posts used a hook line and one idea.
+- Plain caption-only video posts with no hook. The two smallest accounts post these and get single-digit comments.
 
-## Comment targets (for the owner to paste by hand)
-Three are under 12 hours old, two are older and still active.
-1. https://www.instagram.com/p/DhDXspgpBri/ (under 12 hours): "Hit rate over a full season is the right filter. Does the number change when the main guy sits?"
-2. https://www.instagram.com/p/DhDQnB2sxg6/ (under 12 hours): "Under calls get ignored when they hit. Good to see it shown."
-3. https://www.instagram.com/p/DhDWsmcvaCx/ (under 12 hours): "Cold weather at kickoff on grass is the part that matters most for the total."
-4. https://www.instagram.com/p/DhA4UX_kSXX/ (about 24 hours): "Five straight is a good sample. What was the shortest price in the group?"
-5. https://www.instagram.com/p/DhAxqLEpgIN/ (about 25 hours): "Showing up every day is the whole edge. Hits and misses both count."
+## Comment targets (paste by hand, never automated)
+Only 1 post met the under-12-hour rule today; 4 older posts added.
+1. https://www.instagram.com/p/DhFxhTtuEwa/ (codybrownpicks, 2 hours old) Comment: Ladders live and die on the yards leg. Do you price those on volume or on matchup?
+2. https://www.instagram.com/p/DhEoBzMRfec/ (codybrownpicks, about 13 hours old) Comment: Cashing the first two steps is the easy part. Which step do you trust least?
+3. https://www.instagram.com/p/DhDWsmcvaCx/ (vipsportslv, 1 day old) Comment: Cold weather on natural grass usually helps the under and the run game. Anyone leaning that way?
+4. https://www.instagram.com/p/DhEJnwpNclg/ (barstoolgambling, 17 hours old) Comment: Best gambling moment is the one where the bet you almost skipped cashes. What is yours?
+5. https://www.instagram.com/p/DhECBh_ho2C/ (barstoolgambling, 18 hours old) Comment: New coach, new season totals. Do you fade the first-year teams or buy them?
 
 ## Test next
-- A carousel that opens with a short promise line about a streak, then one prop per slide with its real price.
+- Open the post with the cash-out, then show the next ticket (codybrownpicks does this).
