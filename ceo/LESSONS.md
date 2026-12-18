@@ -13,3 +13,5 @@
 - Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
 - Before rendering anything, check that Playwright chromium is installed and reinstall it first; a missing browser delayed the Dec 14 Results post.
 - Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
+- Find today's Ladder post by ladder_state.json or a 'Rung N' line in the caption, not by a caption starting with 'Rung'. Ticket reels start with 'Day N'.
+- Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess. A workbench 403 on the first cell is transient, so retry after 45 seconds.

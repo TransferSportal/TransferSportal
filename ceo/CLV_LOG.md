@@ -27,4 +27,12 @@
 2026-12-16 | Best | Julius Randle pts over 19.5 | posted -194 | market main 22.5 at -106, the 19.5 rung at -198, 1:13 PM ET | close n/a
 2026-12-16 | Best | Rui Hachimura fg3 over 1.5 | posted -165 | market main 1.5 at -171, the 1.5 rung at -174, 1:13 PM ET | close n/a
 2026-12-16 | Best | Pascal Siakam fg3 over 1.5 | posted -143 | market main 1.5 at -138, the 1.5 rung at -135, 1:13 PM ET | close n/a
-
+2026-12-17 | Ladder | Christian McCaffrey anytime touchdown | posted -330 | market n/a (NFL, not in nba_lines.json), 1:12 PM ET | close n/a
+2026-12-17 | Ladder | Jamal Murray pts + ast 20+ | posted -1140 | market n/a (no points + assists market in the file), 1:12 PM ET | close n/a
+2026-12-17 | Ladder | Deni Avdija pra 30+ | posted n/a (caption shows +103 combined only) | market main 39.5 at -117, the 29.5 rung at -730, 1:12 PM ET | close n/a
+2026-12-17 | Ladder | Pascal Siakam pts 18+ | posted n/a (caption shows +103 combined only) | market main 21.5 at -125, the 17.5 rung at -301, 1:12 PM ET | close n/a
+2026-12-17 | Best | Pascal Siakam pts 18+ | posted -301 | market main 21.5 at -125, the 17.5 rung at -301, 1:12 PM ET | close n/a
+2026-12-17 | Best | Andrew Nembhard ast 6+ | posted n/a | market n/a (no assists market in the file), 1:12 PM ET | close n/a
+2026-12-17 | Best | VJ Edgecombe pra 20+ | posted -209 | market main 22.5 at -103, the 19.5 rung at -209, 1:12 PM ET | close n/a
+2026-12-17 | Best | Dyson Daniels reb 7+ | posted -295 | market main 8.5 at -102, the 6.5 rung at -295, 1:12 PM ET | close n/a
+2026-12-17 | Best | Philadelphia 76ers moneyline | posted -334 | market n/a (no game lines in the file), 1:12 PM ET | close n/a
