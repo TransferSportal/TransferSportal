@@ -18,6 +18,7 @@ These come straight from the owner, through his one chat. They override every pl
 
 ## Today only
 - 2026-12-18: Attempt 2, Rung 1 cashed on Dec 17 (McCaffrey touchdown, Murray 43 points + assists, Avdija 39 points + rebounds + assists, Siakam 18 points). Today is Attempt 2, Day 2, Rung 2, $20 to $40. The Results post for Dec 17 is up, posted from the owner chat: https://www.instagram.com/p/DhGF-bdIVEX/ . Do not post a second Results post for Dec 17.
+- 2026-12-18, 1:29 PM ET: The owner is building Rung 2 himself in his chat, from the Lakers at Timberwolves and Warriors at Raptors games. The owner's chat posts Rung 2 once he confirms it is placed. The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder today. Post nothing, log one line, and stop.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
