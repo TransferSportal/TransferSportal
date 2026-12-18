@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-18",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "3135045",
+   "name": "Grayson Allen",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": null,
+   "priced_at": "2026-12-18 21:12 UTC",
+   "break_even": null,
+   "floor_record": "70-28",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4433249",
+   "name": "Moussa Diabate",
+   "stat": "reb",
+   "line": 7.5,
+   "price": null,
+   "priced_at": "2026-12-18 21:12 UTC",
+   "break_even": null,
+   "floor_record": "70-28",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4432639",
+   "name": "Jabari Smith Jr.",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -358,
+   "priced_at": "2026-12-18 21:12 UTC",
+   "break_even": 0.782,
+   "floor_record": "70-28",
+   "pays": false,
+   "main_line": 6.5
+  },
+  {
+   "pid": "4432816",
+   "name": "LaMelo Ball",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -840,
+   "priced_at": "2026-12-18 21:12 UTC",
+   "break_even": 0.894,
+   "floor_record": "70-28",
+   "pays": false,
+   "main_line": 3.5
+  },
+  {
+   "pid": "4871144",
+   "name": "Alperen Sengun",
+   "stat": "pra",
+   "line": 29.5,
+   "price": -352,
+   "priced_at": "2026-12-18 21:12 UTC",
+   "break_even": 0.779,
+   "floor_record": "70-28",
+   "pays": false,
+   "main_line": 36.5
+  }
+ ]
+}
