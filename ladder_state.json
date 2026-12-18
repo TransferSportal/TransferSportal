@@ -1,32 +1,29 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "posted": true,
- "rung": 1,
+ "rung": 2,
  "attempt": 2,
  "legs": [
-  "McCaffrey anytime touchdown",
-  "Murray 20+ points + assists",
-  "Avdija 30+ points + rebounds + assists",
-  "Siakam 18+ points"
+  "Curry 18+ points",
+  "Lendeborg 6+ rebounds",
+  "Kessler 15+ points + rebounds",
+  "Reaves 15+ points",
+  "Amen Thompson 20+ points + rebounds + assists"
  ],
- "combined": "+103",
- "permalink": "https://www.instagram.com/reel/DhDyPPWgvl2/",
- "posted_at": "1:07 PM ET Dec 17, posted from the owner chat",
- "note": "Attempt 2, Rung 1 cashed on Dec 17. Next is Rung 2 on Fri Dec 18, Day 2, $20 to $40. Do not restart the climb. This file still shows Dec 17 as the last posted date, so today has not posted yet.",
- "media_id": "18138862021851463",
+ "combined": "+108",
+ "permalink": "https://www.instagram.com/reel/DhGzvDrgTb_/",
+ "posted_at": "5:18 PM ET Dec 18, posted from the owner chat",
+ "note": "Attempt 2, Day 2. The owner's own ticket, +108, $20 to $40. The Ladder is done for Dec 18. Do not post another Ladder or ticket reel today. Curry was questionable at post time: a player who does not play is a void leg, not a miss.",
+ "media_id": "17962715811270781",
  "skipped": false,
- "result": "cashed",
- "day_count": 1,
- "stake": "$10",
- "pays": "$20",
+ "result": "pending",
+ "day_count": 2,
+ "stake": "$20",
+ "pays": "$40",
  "previous": {
-  "rung": 6,
-  "attempt": 1,
-  "result": "lost",
-  "graded": "Siakam 14 points (needed 18+). Lendeborg, Giannis, Powell and Brunson legs per the Dec 16 results post."
- },
- "graded": "McCaffrey touchdown (50 yard catch), Murray 43 points + assists (20+), Avdija 39 points + rebounds + assists (30+), Siakam 18 points (18+), final box scores Dec 18",
- "next_rung": 2,
- "next_date": "2026-12-18",
- "next_attempt": 2
+  "rung": 1,
+  "attempt": 2,
+  "result": "cashed",
+  "graded": "McCaffrey touchdown (50 yard catch), Murray 43 points + assists (20+), Avdija 39 points + rebounds + assists (30+), Siakam 18 points (18+), final box scores Dec 18"
+ }
 }
