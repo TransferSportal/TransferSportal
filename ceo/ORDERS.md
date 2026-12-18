@@ -17,9 +17,7 @@ These come straight from the owner, through his one chat. They override every pl
 12. Every pick gets the second look before it posts (ceo/jobs/research_depth.md): chances (shot, three and free-throw attempts, assist and rebound chances, per-30 rates), his record in full-minutes games, his floor against the line, every game against tonight's opponent this season and last, and how the opponent defends play types and shot zones. A prop the second look marks 'drop' is never posted. Count hits at the real line, never at a lower number.
 
 ## Today only
-- 2026-12-17, 1:08 PM ET: The owner said "Back to day 1 of the ladder challenge." Attempt 2, Day 1, Rung 1, $10 to $20 is POSTED and the Ladder is DONE for today. His placed ticket at +103: McCaffrey anytime touchdown (-330), Murray 20+ points + assists (-1140), Avdija 30+ points + rebounds + assists, Siakam 18+ points. Reel: https://www.instagram.com/reel/DhDyPPWgvl2/ . The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post a Ladder or a ticket reel today. Post nothing, log one line, and stop. Siakam is the owner's own leg even though Indiana is on a back-to-back.
-- 2026-12-17, 5:02 PM ET: The owner gave his own Best 5 and it is POSTED: Siakam 18+ points, Nembhard 6+ assists, Edgecombe 20+ points + rebounds + assists, Daniels 7+ rebounds, 76ers moneyline. Reel: https://www.instagram.com/reel/DhEM9CgoTLO/ . Best is DONE for today, no other Best post. The Results run grades these five tomorrow.
-- 2026-12-17: Indiana and Dallas are on the second night of a back-to-back: no players from either team.
+- 2026-12-18: Attempt 2, Rung 1 cashed on Dec 17 (McCaffrey touchdown, Murray 43 points + assists, Avdija 39 points + rebounds + assists, Siakam 18 points). Today is Attempt 2, Day 2, Rung 2, $20 to $40. The Results post for Dec 17 is up, posted from the owner chat: https://www.instagram.com/p/DhGF-bdIVEX/ . Do not post a second Results post for Dec 17.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
