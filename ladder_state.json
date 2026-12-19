@@ -13,10 +13,10 @@
  "combined": "+108",
  "permalink": "https://www.instagram.com/reel/DhGzvDrgTb_/",
  "posted_at": "5:18 PM ET Dec 18, posted from the owner chat",
- "note": "Attempt 2, Day 2. The owner's own ticket, +108, $20 to $40. The Ladder is done for Dec 18. Do not post another Ladder or ticket reel today. Curry was questionable at post time: a player who does not play is a void leg, not a miss.",
+ "note": "Attempt 2 ended on Day 2: Rung 2 LOST on Dec 18 (Lendeborg 2 rebounds). Show the loss plainly in the results post. Whether and when a new climb starts is the owner's call: check ceo/ORDERS.md before posting any Ladder.",
  "media_id": "17962715811270781",
  "skipped": false,
- "result": "pending",
+ "result": "lost",
  "day_count": 2,
  "stake": "$20",
  "pays": "$40",
@@ -26,5 +26,7 @@
   "result": "cashed",
   "graded": "McCaffrey touchdown (50 yard catch), Murray 43 points + assists (20+), Avdija 39 points + rebounds + assists (30+), Siakam 18 points (18+), final box scores Dec 18"
  },
- "placed": "+110 on the placed ticket, $20.00 to pay $42.15. The reel and caption say +108, the price when it was posted."
+ "placed": "+110 on the placed ticket, $20.00 to pay $42.15. The reel and caption say +108, the price when it was posted.",
+ "graded": "Lendeborg 2 rebounds (needed 6+) in 29 minutes. Curry 19 points (18+), Kessler 20 points + rebounds (15+), Reaves 35 points (15+), Amen Thompson 25 points + rebounds + assists (20+) all cleared. Final box scores, Dec 19.",
+ "climb_over": true
 }
