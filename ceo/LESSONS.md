@@ -15,3 +15,4 @@
 - Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
 - Find today's Ladder post by ladder_state.json or a 'Rung N' line in the caption, not by a caption starting with 'Rung'. Ticket reels start with 'Day N'.
 - Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess. A workbench 403 on the first cell is transient, so retry after 45 seconds.
+- If Weekly: Weather was skipped for a technical reason on Friday, retry it at the 5:40 PM tick. It is still useful until Saturday kickoff. Check the 'Weekly: Weather' dedupe first.

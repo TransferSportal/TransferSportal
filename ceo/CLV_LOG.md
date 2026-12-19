@@ -36,3 +36,8 @@
 2026-12-17 | Best | VJ Edgecombe pra 20+ | posted -209 | market main 22.5 at -103, the 19.5 rung at -209, 1:12 PM ET | close n/a
 2026-12-17 | Best | Dyson Daniels reb 7+ | posted -295 | market main 8.5 at -102, the 6.5 rung at -295, 1:12 PM ET | close n/a
 2026-12-17 | Best | Philadelphia 76ers moneyline | posted -334 | market n/a (no game lines in the file), 1:12 PM ET | close n/a
+2026-12-18 | Ladder | Stephen Curry pts 18+ | posted -527 | market n/a (no Curry line in the file), 1:20 PM ET | close n/a
+2026-12-18 | Ladder | Yaxel Lendeborg reb 6+ | posted -327 | market main 7.5 at +107, the 5.5 rung at -299, 1:20 PM ET | close n/a
+2026-12-18 | Ladder | Walker Kessler pts + reb 15+ | posted -790 | market n/a (no points + rebounds market in the file), 1:20 PM ET | close n/a
+2026-12-18 | Ladder | Austin Reaves pts 15+ | posted -980 | market main 24.5 at -121, the 14.5 rung at -1220, 1:20 PM ET | close n/a
+2026-12-18 | Ladder | Amen Thompson pra 20+ | posted -559 | market main 26.5 at -106, the 19.5 rung at -554, 1:20 PM ET | close n/a
