@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-19",
+ "made_at": "2026-12-19 21:07 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "pos": "F",
+   "opp": "ATL",
+   "home": false,
+   "tip": "2026-12-20T00:00Z",
+   "b2b": true,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 3.1,
+   "avg": 2.3,
+   "l5": 2.6,
+   "l10": 3.7,
+   "sd10": null,
+   "z": null,
+   "score": 4.829,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.05,
+   "allow_edge": null,
+   "fav": "ATL",
+   "blowout": false,
+   "def": 1.015,
+   "teammates_out": [
+    "Franz Wagner",
+    "Paolo Banchero"
+   ],
+   "opp_out": [
+    "Jalen Johnson",
+    "CJ McCollum",
+    "Aaron Wiggins"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     21,
+     24
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.1 tonight. Cleared 2 in 8 of his last 10 and 18 of his last 20. ATL gives up 5 percent more threes than average to his position. Teammates out: Franz Wagner, Paolo Banchero. Back to back, so watch the minutes. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "F",
+   "opp": "CHI",
+   "home": true,
+   "tip": "2026-12-20T01:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 6.9,
+   "avg": 6.9,
+   "l5": 8.4,
+   "l10": 7.3,
+   "sd10": 2.5,
+   "z": null,
+   "score": 1.182,
+   "spread": 6.5,
+   "model_margin": null,
+   "matchup": 1.042,
+   "allow_edge": null,
+   "fav": "DAL",
+   "blowout": true,
+   "def": 1.012,
+   "teammates_out": [
+    "Kyrie Irving",
+    "P.J. Washington"
+   ],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     19,
+     21
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -2,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 6.9 tonight. Cleared 5 in 9 of his last 10 and 17 of his last 20. CHI gives up 4 percent more rebounds than average to his position. Teammates out: Kyrie Irving, P.J. Washington. Spread is 6.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3936299",
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "pos": "G",
+   "opp": "LAL",
+   "home": true,
+   "tip": "2026-12-20T02:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 17.5,
+   "floor": 18,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 23.9,
+   "avg": 24.5,
+   "l5": 23.2,
+   "l10": 27.4,
+   "sd10": 10.7,
+   "z": null,
+   "score": -0.809,
+   "spread": 7.5,
+   "model_margin": null,
+   "matchup": 1.004,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": true,
+   "def": 1.001,
+   "teammates_out": [],
+   "opp_out": [
+    "Luka Doncic"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 18,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     18,
+     24
+    ],
+    "floor10": 15,
+    "floor20": 14,
+    "cushion": -3,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "18+ points. Model has him at 23.9 tonight. Cleared 18 in 8 of his last 10 and 15 of his last 20. LAL gives up 0 percent more points than average to his position. Spread is 7.5, so some blowout risk."
+  }
+ ]
+}

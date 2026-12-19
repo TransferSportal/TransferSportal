@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-19",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -490,
+   "priced_at": "2026-12-19 21:07 UTC",
+   "break_even": 0.831,
+   "floor_record": "74-29",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -660,
+   "priced_at": "2026-12-19 21:07 UTC",
+   "break_even": 0.868,
+   "floor_record": "74-29",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "3936299",
+   "name": "Jamal Murray",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -574,
+   "priced_at": "2026-12-19 21:07 UTC",
+   "break_even": 0.852,
+   "floor_record": "74-29",
+   "pays": false,
+   "main_line": 24.5
+  }
+ ]
+}
