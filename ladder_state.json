@@ -1,35 +1,29 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "posted": true,
- "rung": 2,
- "attempt": 2,
+ "rung": 1,
+ "attempt": 3,
+ "sport": "NFL",
  "legs": [
-  "Curry 18+ points",
-  "Lendeborg 6+ rebounds",
-  "Kessler 15+ points + rebounds",
-  "Reaves 15+ points",
-  "Amen Thompson 20+ points + rebounds + assists"
+  "Burden 30+ receiving yards",
+  "Cook 70+ rushing + receiving yards",
+  "Smith-Njigba 5+ receptions",
+  "Emanuel Wilson 25+ rushing yards"
  ],
- "combined": "+108",
- "permalink": "https://www.instagram.com/reel/DhGzvDrgTb_/",
- "posted_at": "5:18 PM ET Dec 18, posted from the owner chat",
- "note": "Attempt 2 ended Dec 18 (Rung 2 lost). Owner started Attempt 3 on Dec 19: Day 1, Rung 1, $10 to $20. He builds the Dec 19 ticket in his chat and the owner's chat posts it. Scheduled runs do not post a Ladder on Dec 19.",
- "media_id": "17962715811270781",
+ "combined": "+101",
+ "permalink": "https://www.instagram.com/reel/DhItrYwSZ98/",
+ "posted_at": "11:05 AM ET Dec 19, posted from the owner chat",
+ "note": "Attempt 3, Day 1. The owner's own ticket, all NFL, placed at +101 (+133 with a promo boost), $10.00 charged, pays $19.58 or $22.62 boosted. The Ladder is done for Dec 19. Do not post another Ladder or ticket reel today. Grade from final NFL box scores.",
+ "media_id": "18102984266662526",
  "skipped": false,
- "result": "lost",
- "day_count": 2,
- "stake": "$20",
- "pays": "$40",
+ "result": "pending",
+ "day_count": 1,
+ "stake": "$10",
+ "pays": "$20",
  "previous": {
-  "rung": 1,
+  "rung": 2,
   "attempt": 2,
-  "result": "cashed",
-  "graded": "McCaffrey touchdown (50 yard catch), Murray 43 points + assists (20+), Avdija 39 points + rebounds + assists (30+), Siakam 18 points (18+), final box scores Dec 18"
- },
- "placed": "+110 on the placed ticket, $20.00 to pay $42.15. The reel and caption say +108, the price when it was posted.",
- "graded": "Lendeborg 2 rebounds (needed 6+) in 29 minutes. Curry 19 points (18+), Kessler 20 points + rebounds (15+), Reaves 35 points (15+), Amen Thompson 25 points + rebounds + assists (20+) all cleared. Final box scores, Dec 19.",
- "climb_over": true,
- "next_rung": 1,
- "next_date": "2026-12-19",
- "next_attempt": 3
+  "result": "lost",
+  "graded": "Lendeborg 2 rebounds (needed 6+) in 29 minutes. Curry 19 points (18+), Kessler 20 points + rebounds (15+), Reaves 35 points (15+), Amen Thompson 25 points + rebounds + assists (20+) all cleared. Final box scores, Dec 19."
+ }
 }
