@@ -1,8 +1,10 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-19 18:07 UTC (date 2026-12-19). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-19 1:16 PM ET, 49 players, 1326 alt prices, 4 games.
+Fetched: 2026-12-19 18:07 UTC (date 2026-12-19). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-19 4:16 PM ET, 49 players, 1326 alt prices, 4 games.
 
 A player or rung not on this sheet has NO real price. No line on file for: Brandon Miller (CHA), Quentin Grimes (LAL), Scoot Henderson (POR).
+
+Priced but listed Out in nba_all.json: Jrue Holiday, Luka Doncic.
 
 Team shown as ? where the player is not in nba_all.json: Coby White, Ja Morant, Grant Williams, Ryan Kalkbrenner, Jalen Suggs, Corey Kispert, Kevin Porter Jr., Goga Bitadze, Santi Aldama, Caleb Martin, Nicolas Claxton, Jake LaRavia.
 
