@@ -1,0 +1,1609 @@
+{
+ "date": "2026-12-19",
+ "made_at": "2026-12-19 18:13 UTC",
+ "rec": 0.718,
+ "rec_n": 103,
+ "book": "DraftKings",
+ "legs": [
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -418,
+   "book": "DraftKings",
+   "hit10": 1.0,
+   "hit20": 1.0,
+   "p": 0.85,
+   "edge": 0.043,
+   "matchup": 0.95,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 24.2,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     20,
+     20
+    ],
+    "full_season": [
+     25,
+     26
+    ],
+    "floor10": 21,
+    "floor20": 21,
+    "cushion": 1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "shot attempts falling"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "reb",
+   "line": 8.5,
+   "price": -400,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "p": 0.796,
+   "edge": -0.004,
+   "matchup": 0.99,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 10.7,
+   "in_card": false,
+   "depth": {
+    "need": 9,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     20,
+     26
+    ],
+    "floor10": 8,
+    "floor20": 7,
+    "cushion": -1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -335,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "p": 0.788,
+   "edge": 0.018,
+   "matchup": 0.949,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 24.0,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     20,
+     20
+    ],
+    "full_season": [
+     22,
+     22
+    ],
+    "floor10": 20,
+    "floor20": 20,
+    "cushion": 0,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3135045",
+   "name": "Grayson Allen",
+   "team": "CHA",
+   "opp": "POR",
+   "home": true,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -369,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "p": 0.782,
+   "edge": -0.005,
+   "matchup": 0.937,
+   "spread": 4.5,
+   "b2b": true,
+   "proj": 2.9,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     17,
+     20
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3945274",
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "pra",
+   "line": 39.5,
+   "price": -371,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "p": 0.775,
+   "edge": -0.013,
+   "matchup": 0.972,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 48.5,
+   "in_card": false,
+   "depth": {
+    "need": 40,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     20,
+     23
+    ],
+    "floor10": 36,
+    "floor20": 36,
+    "cushion": -4,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "ATL",
+   "home": false,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -348,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "p": 0.769,
+   "edge": -0.008,
+   "matchup": 0.965,
+   "spread": 4.5,
+   "b2b": true,
+   "proj": 19.2,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     21,
+     25
+    ],
+    "floor10": 7,
+    "floor20": 7,
+    "cushion": -8,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "CHI",
+   "home": true,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -312,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.75,
+   "p": 0.759,
+   "edge": 0.002,
+   "matchup": 1.042,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 6.9,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     16,
+     21
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "reb",
+   "line": 9.5,
+   "price": -250,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "p": 0.755,
+   "edge": 0.041,
+   "matchup": 0.99,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 10.7,
+   "in_card": false,
+   "depth": {
+    "need": 10,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     18,
+     26
+    ],
+    "floor10": 8,
+    "floor20": 7,
+    "cushion": -2,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4869342",
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -341,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.746,
+   "edge": -0.027,
+   "matchup": 0.991,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 9.0,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     17,
+     25
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -3,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4711294",
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -313,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.736,
+   "edge": -0.022,
+   "matchup": 0.974,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 15.8,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     19,
+     24
+    ],
+    "floor10": 10,
+    "floor20": 4,
+    "cushion": -2,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -289,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.75,
+   "p": 0.733,
+   "edge": -0.01,
+   "matchup": 0.92,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 6.8,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     16,
+     22
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "2595516",
+   "name": "Norman Powell",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -436,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.73,
+   "edge": -0.083,
+   "matchup": 1.005,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 19.7,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     15
+    ],
+    "full_season": [
+     13,
+     15
+    ],
+    "floor10": 14,
+    "floor20": 14,
+    "cushion": -1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "2595516",
+   "name": "Norman Powell",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -390,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.728,
+   "edge": -0.068,
+   "matchup": 1.049,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 24.6,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     15
+    ],
+    "full_season": [
+     13,
+     15
+    ],
+    "floor10": 17,
+    "floor20": 17,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5105565",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -295,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.726,
+   "edge": -0.021,
+   "matchup": 0.942,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 24.4,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     19,
+     21
+    ],
+    "floor10": 19,
+    "floor20": 19,
+    "cushion": -1,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066457",
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -386,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.717,
+   "edge": -0.077,
+   "matchup": 0.982,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 24.7,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     16,
+     20
+    ],
+    "floor10": 18,
+    "floor20": 16,
+    "cushion": -2,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3936299",
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "LAL",
+   "home": true,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -383,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.707,
+   "edge": -0.086,
+   "matchup": 1.001,
+   "spread": 5.5,
+   "b2b": false,
+   "proj": 3.0,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     17,
+     24
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066457",
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "pra",
+   "line": 29.5,
+   "price": -380,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.702,
+   "edge": -0.09,
+   "matchup": 0.972,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 34.8,
+   "in_card": false,
+   "depth": {
+    "need": 30,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     15,
+     20
+    ],
+    "floor10": 22,
+    "floor20": 22,
+    "cushion": -8,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3936299",
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "LAL",
+   "home": true,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -349,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.7,
+   "edge": -0.077,
+   "matchup": 1.004,
+   "spread": 5.5,
+   "b2b": false,
+   "proj": 23.9,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     16,
+     24
+    ],
+    "floor10": 15,
+    "floor20": 14,
+    "cushion": -5,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -373,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.699,
+   "edge": -0.09,
+   "matchup": 0.966,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 23.6,
+   "in_card": false,
+   "depth": {
+    "need": 18,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     18,
+     26
+    ],
+    "floor10": 9,
+    "floor20": 9,
+    "cushion": -9,
+    "h2h": [
+     5,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "pra",
+   "line": 34.5,
+   "price": -225,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.698,
+   "edge": 0.006,
+   "matchup": 0.928,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 37.6,
+   "in_card": false,
+   "depth": {
+    "need": 35,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     19,
+     22
+    ],
+    "floor10": 34,
+    "floor20": 31,
+    "cushion": -1,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4431736",
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -436,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.695,
+   "edge": -0.118,
+   "matchup": 0.942,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 3.0,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     17,
+     24
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5105565",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "reb",
+   "line": 8.5,
+   "price": -300,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.8,
+   "p": 0.689,
+   "edge": -0.061,
+   "matchup": 0.855,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 10.2,
+   "in_card": false,
+   "depth": {
+    "need": 9,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     18,
+     21
+    ],
+    "floor10": 6,
+    "floor20": 6,
+    "cushion": -3,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4397189",
+   "name": "Jalen Smith",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -293,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.684,
+   "edge": -0.062,
+   "matchup": 0.999,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 7.4,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     16,
+     21
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -5,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066457",
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -315,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.679,
+   "edge": -0.08,
+   "matchup": 1.009,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 2.4,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     13,
+     20
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4869342",
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -192,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.653,
+   "edge": -0.005,
+   "matchup": 0.991,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 9.0,
+   "in_card": false,
+   "depth": {
+    "need": 8,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     16,
+     25
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -4,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "ATL",
+   "home": false,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -202,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.65,
+   "edge": -0.019,
+   "matchup": 1.016,
+   "spread": 4.5,
+   "b2b": true,
+   "proj": 13.8,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     17,
+     24
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -7,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "CHI",
+   "home": true,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -168,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.65,
+   "p": 0.647,
+   "edge": 0.02,
+   "matchup": 1.042,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 6.9,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     13,
+     21
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4871145",
+   "name": "Josh Giddey",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -236,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.647,
+   "edge": -0.055,
+   "matchup": 1.055,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 7.2,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     15,
+     24
+    ],
+    "floor10": 3,
+    "floor20": 1,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -158,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.65,
+   "p": 0.646,
+   "edge": 0.034,
+   "matchup": 0.92,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 6.8,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     14,
+     22
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4711294",
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "opp": "DAL",
+   "home": false,
+   "tip": "2026-12-20T01:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -177,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.639,
+   "edge": 0.0,
+   "matchup": 0.954,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 2.1,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     17,
+     24
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-20T02:00Z",
+   "stat": "reb",
+   "line": 10.5,
+   "price": -163,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.623,
+   "edge": 0.003,
+   "matchup": 0.99,
+   "spread": 5.5,
+   "b2b": true,
+   "proj": 10.7,
+   "in_card": false,
+   "depth": {
+    "need": 11,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     15,
+     26
+    ],
+    "floor10": 8,
+    "floor20": 7,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4431736",
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -181,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.603,
+   "edge": -0.041,
+   "matchup": 0.949,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 13.8,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     12,
+     20
+    ],
+    "full_season": [
+     15,
+     24
+    ],
+    "floor10": 5,
+    "floor20": 3,
+    "cushion": -7,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4869342",
+   "name": "Dyson Daniels",
+   "team": "ATL",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2026-12-20T00:00Z",
+   "stat": "reb",
+   "line": 8.5,
+   "price": -114,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.582,
+   "edge": 0.049,
+   "matchup": 0.991,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 9.0,
+   "in_card": false,
+   "depth": {
+    "need": 9,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     14,
+     25
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -5,
+    "h2h": [
+     3,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4683021",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "home": false,
+   "tip": "2026-12-19T23:00Z",
+   "stat": "pra",
+   "line": 38.5,
+   "price": -116,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.549,
+   "edge": 0.012,
+   "matchup": 0.928,
+   "spread": 4.5,
+   "b2b": false,
+   "proj": 37.6,
+   "in_card": false,
+   "depth": {
+    "need": 39,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     14,
+     22
+    ],
+    "floor10": 34,
+    "floor20": 31,
+    "cushion": -5,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  }
+ ],
+ "note": null,
+ "locked": true
+}
