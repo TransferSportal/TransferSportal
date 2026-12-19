@@ -51,8 +51,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 5.0,
    "depth": {
     "need": 2,
     "full10": [
@@ -130,8 +130,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 4.0,
    "depth": {
     "need": 8,
     "full10": [
@@ -202,8 +202,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 6.0,
    "depth": {
     "need": 5,
     "full10": [
@@ -278,8 +278,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 2.0,
    "depth": {
     "need": 2,
     "full10": [
@@ -350,8 +350,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 37.0,
    "depth": {
     "need": 30,
     "full10": [
