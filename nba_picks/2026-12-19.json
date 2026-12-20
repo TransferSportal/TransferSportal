@@ -51,8 +51,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 3.0,
    "depth": {
     "need": 2,
     "full10": [
@@ -126,8 +126,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 7.0,
    "depth": {
     "need": 5,
     "full10": [
@@ -200,8 +200,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 29.0,
    "depth": {
     "need": 18,
     "full10": [
