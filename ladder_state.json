@@ -1,33 +1,30 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "posted": true,
- "rung": 1,
+ "rung": 2,
  "attempt": 3,
  "sport": "NFL",
  "legs": [
-  "Burden 30+ receiving yards",
-  "Cook 70+ rushing + receiving yards",
-  "Smith-Njigba 5+ receptions",
-  "Emanuel Wilson 25+ rushing yards"
+  "Colts +10.5",
+  "Texans +6.5",
+  "Packers -2.5",
+  "Tee Higgins 40+ receiving yards",
+  "Panthers +17.5"
  ],
- "combined": "+101",
- "permalink": "https://www.instagram.com/reel/DhItrYwSZ98/",
- "posted_at": "11:05 AM ET Dec 19, posted from the owner chat",
- "note": "Attempt 3, Rung 1 cashed on Dec 19. Next is Rung 2 on Sun Dec 20, Day 2, $20 to $40. Do not restart the climb. The owner is building Rung 2 in his chat; scheduled runs do not post a Ladder on Dec 20.",
- "media_id": "18102984266662526",
+ "combined": "+107",
+ "permalink": "https://www.instagram.com/reel/DhLLAy2sVYh/",
+ "posted_at": "9:58 AM ET Dec 20, posted from the owner chat",
+ "note": "Attempt 3, Day 2. The owner's own ticket, all NFL 1:00 PM games, placed at +107, $19.42 wagered, pays $40.33. The owner may place Rung 3 later today if this cashes; only the owner chat posts it. Scheduled runs post no Ladder today. Grade from final NFL scores and box scores.",
+ "media_id": "18148265500614261",
  "skipped": false,
- "result": "cashed",
- "day_count": 1,
- "stake": "$10",
- "pays": "$20",
+ "result": "pending",
+ "day_count": 2,
+ "stake": "$20",
+ "pays": "$40",
  "previous": {
-  "rung": 2,
-  "attempt": 2,
-  "result": "lost",
-  "graded": "Lendeborg 2 rebounds (needed 6+) in 29 minutes. Curry 19 points (18+), Kessler 20 points + rebounds (15+), Reaves 35 points (15+), Amen Thompson 25 points + rebounds + assists (20+) all cleared. Final box scores, Dec 19."
- },
- "graded": "Burden 92 receiving yards (30+), Cook 115 rushing yards (70+ rushing + receiving), Smith-Njigba 5 receptions (5+), Emanuel Wilson 49 rushing yards (25+), final NFL box scores Dec 20",
- "next_rung": 2,
- "next_date": "2026-12-20",
- "next_attempt": 3
+  "rung": 1,
+  "attempt": 3,
+  "result": "cashed",
+  "graded": "Burden 92 receiving yards (30+), Cook 115 rushing yards (70+ rushing + receiving), Smith-Njigba 5 receptions (5+), Emanuel Wilson 49 rushing yards (25+), final NFL box scores Dec 20"
+ }
 }

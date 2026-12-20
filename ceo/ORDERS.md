@@ -19,6 +19,7 @@ These come straight from the owner, through his one chat. They override every pl
 ## Today only
 - 2026-12-20: Attempt 3, Rung 1 cashed on Dec 19 (Burden 92 receiving yards, Cook 115 rushing yards, Smith-Njigba 5 receptions, Emanuel Wilson 49 rushing yards). Today is Attempt 3, Day 2, Rung 2, $20 to $40.
 - 2026-12-20, 8:55 AM ET: The owner said "Let's start finding props for the ladder day 2 and let's put together a lottery TD parlay" and "Find me the Best 5 for today." He is building today's Ladder ticket, the TD lottery parlay and the Best 5 himself in his chat. The owner's chat posts each one when he says go. The 10:00 AM TD lottery run, the 1:30 PM Ladder run, the 1:50 PM ticket reel run and the 4:30 PM Best run must NOT build or post their own today. Post nothing, log one line, and stop. Results, Top 15, cheat sheet and weekly posts run as normal.
+- 2026-12-20, 9:58 AM ET: Attempt 3, Day 2, Rung 2, $20 to $40 is POSTED. The owner's placed ticket at +107, all NFL 1:00 PM games: Colts +10.5, Texans +6.5, Packers -2.5, Tee Higgins 40+ receiving yards, Panthers +17.5. Reel: https://www.instagram.com/reel/DhLLAy2sVYh/ . The owner said he may place another rung today on later games if this one cashes. Only the owner's chat posts it. Scheduled runs post no Ladder and no ticket reel today.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
