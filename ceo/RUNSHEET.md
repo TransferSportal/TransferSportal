@@ -33,13 +33,15 @@ TICK 5:40 PM (4 PM to 7:59 PM)
 2. best5 (daily). Dedupe 'Best '. If no Best 5 post is possible after the games have tipped, skip.
 3. thursday_td (Thursday only). Dedupe 'Thursday TD picks'. Skip if the kickoff is less than 45 minutes away.
 4. cheat_sheet (Friday only). Dedupe: caption contains 'cheat sheet'.
+5. cashed (daily, standing order 13). The cashed reel if today's rung is graded a full hit. Dedupe 'Cashed'. Quiet skip while games are live.
 
 TICK 9:40 PM (8 PM or later)
 1. audit (daily). Skip if the Notion Agent Log already has rows dated today from the audit.
 2. improve (daily, ALWAYS runs, never skipped by backup mode). Dedupe: skip only if ceo/IMPROVE_LOG.md already has a line starting with today's date (Eastern).
 3. clv (daily, ALWAYS runs, posts nothing). The closing line tracker. Dedupe: ceo/CLV_LOG.md already has today's date.
 4. community (daily, ALWAYS runs). Replies to new comments on our own posts.
-5. growth (Sunday only, posts nothing). The growth analyst. Dedupe: ceo/GROWTH_LOG.md already has a line starting with today's date.
+5. cashed (daily, standing order 13). Same job as the 5:40 PM tick, for night games. Dedupe 'Cashed'.
+6. growth (Sunday only, posts nothing). The growth analyst. Dedupe: ceo/GROWTH_LOG.md already has a line starting with today's date.
 
 FIXER (every tick): after each job, if it failed or was skipped for a technical reason (tool error, failed render, voice or upload failure, missing file), open ceo/jobs/fixer.md and run it for that job before moving to the next job. A normal skip (dedupe, no data, a closed window, a rule check) is not a failure and does not call the fixer. At the 9:40 PM tick, run the fixer once more for any job still broken today. The fixer logs to ceo/FIX_LOG.md and the improve job reads it.
 
