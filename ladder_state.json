@@ -1,30 +1,32 @@
 {
  "date": "2026-12-20",
  "posted": true,
- "rung": 2,
+ "rung": 3,
  "attempt": 3,
  "sport": "NFL",
  "legs": [
-  "Colts +10.5",
-  "Texans +6.5",
-  "Packers -2.5",
-  "Tee Higgins 40+ receiving yards",
-  "Panthers +17.5"
+  "Blake Corum 10+ rushing yards, 1st quarter",
+  "Javonte Williams 5+ rushing yards, 1st quarter",
+  "Matthew Stafford 10+ passing yards, 1st quarter",
+  "Jonah Coleman 10+ rushing yards, 1st quarter",
+  "Ashton Jeanty 5+ rushing yards, 1st quarter"
  ],
- "combined": "+107",
- "permalink": "https://www.instagram.com/reel/DhLLAy2sVYh/",
- "posted_at": "9:58 AM ET Dec 20, posted from the owner chat",
- "note": "Attempt 3, Day 2. The owner's own ticket, all NFL 1:00 PM games, placed at +107, $19.42 wagered, pays $40.33. The owner may place Rung 3 later today if this cashes; only the owner chat posts it. Scheduled runs post no Ladder today. Grade from final NFL scores and box scores.",
- "media_id": "18148265500614261",
+ "combined": "+105",
+ "permalink": "https://www.instagram.com/reel/DhL2zGvB8x2/",
+ "media_id": "17951457687382424",
+ "posted_at": "4:21 PM ET Dec 20, posted from the owner chat",
+ "note": "Attempt 3, Day 3, the second rung on Dec 20 by the owner's order ('day 3'). His placed ticket at +105, $40.33 wagered, pays $82.80. Games: DAL at LAR and DEN at LV, 4:25 PM ET. Every leg is a FIRST QUARTER stat: grade from first-quarter plays only, never the full-game box score. The owner chat grades this rung. Scheduled runs post no Ladder, no ticket reel and no cashed reel today.",
  "skipped": false,
  "result": "pending",
- "day_count": 2,
- "stake": "$20",
- "pays": "$40",
+ "day_count": 3,
+ "stake": "$40",
+ "pays": "$80",
  "previous": {
-  "rung": 1,
+  "rung": 2,
   "attempt": 3,
+  "date": "2026-12-20",
   "result": "cashed",
-  "graded": "Burden 92 receiving yards (30+), Cook 115 rushing yards (70+ rushing + receiving), Smith-Njigba 5 receptions (5+), Emanuel Wilson 49 rushing yards (25+), final NFL box scores Dec 20"
+  "permalink": "https://www.instagram.com/reel/DhLLAy2sVYh/",
+  "graded": "Colts +10.5 (lost 20-14, covered), Texans +6.5 (lost 16-10, covered), Packers -2.5 (won 28-7), Tee Higgins 96 receiving yards (40+), Panthers +17.5 (won 45-20). ESPN finals, Dec 20."
  }
 }
