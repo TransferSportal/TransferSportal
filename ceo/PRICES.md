@@ -1,12 +1,14 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-20 18:06 UTC (date 2026-12-20). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-20 1:18 PM ET, 50 players, 1556 alt prices, 10 games.
+Fetched: 2026-12-20 18:06 UTC (date 2026-12-20). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-20 4:19 PM ET, 50 players, 1556 alt prices, 10 games.
 
-A player or rung not on this sheet has NO real price. No line on file for 24 players who play tonight at 28+ minutes and are not Out: De'Andre Hunter (SAC), Tyler Herro (MIL), Daniss Jenkins (DET), Devin Vassell (SA), Isaiah Joe (DET), Ausar Thompson (DET), Ace Bailey (UTAH), Ja'Kobe Walter (TOR), Jared McCain (OKC), Cam Spencer (MEM), Julian Champagnie (SA), Mikel Brown Jr. (BKN), Kingston Flemings (ATL), Russell Westbrook (SAC), Kel'el Ware (MIL), Fred VanVleet (HOU), Ryan Rollins (MIL), Dillon Brooks (PHX), Duncan Robinson (DET), Kyle Kuzma (MIL), Kelly Oubre Jr. (IND), Jalen Green (NO), Jakob Poeltl (TOR), Day'Ron Sharpe (BKN).
+A player or rung not on this sheet has NO real price. No line on file for 22 players who play tonight at 28+ minutes and are not Out: De'Andre Hunter (SAC), Tyler Herro (MIL), Daniss Jenkins (DET), Devin Vassell (SA), Isaiah Joe (DET), Ausar Thompson (DET), Ace Bailey (UTAH), Ja'Kobe Walter (TOR), Jared McCain (OKC), Cam Spencer (MEM), Julian Champagnie (SA), Mikel Brown Jr. (BKN), Kingston Flemings (ATL), Russell Westbrook (SAC), Kel'el Ware (MIL), Fred VanVleet (HOU), Ryan Rollins (MIL), Duncan Robinson (DET), Kyle Kuzma (MIL), Kelly Oubre Jr. (IND), Jalen Green (NO), Day'Ron Sharpe (BKN).
 
 Thin coverage: 2 to 7 players priced per game (Washington Wizards at Brooklyn Nets: 6, Houston Rockets at Toronto Raptors: 5, Phoenix Suns at Memphis Grizzlies: 3, Sacramento Kings at Miami Heat: 6, Utah Jazz at Cleveland Cavaliers: 5, San Antonio Spurs at New Orleans Pelicans: 7, Oklahoma City Thunder at Atlanta Hawks: 5, Detroit Pistons at Boston Celtics: 5, Golden State Warriors at Milwaukee Bucks: 2, Indiana Pacers at Los Angeles Clippers: 6).
 
-Priced but listed Day-To-Day in nba_all.json: Anthony Davis, Jalen Duren, Brandon Ingram.
+Priced but listed Out in nba_all.json: Jalen Duren. Priced but listed Day-To-Day: Brandon Ingram (probable).
+
+Best card (locked 21:09 UTC) carries no prices. Sheet rungs for its five: Alexander-Walker 2+ threes -800, Podziemski 2+ threes -312, Hartenstein 8+ reb -583, Lendeborg 5+ reb -610, Harden 25+ pra -440. All shorter than -300.
 
 
 ## Washington Wizards at Brooklyn Nets
