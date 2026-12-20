@@ -22,3 +22,4 @@
 - Blowout risk is not only the spread. On Dec 16 Siakam lost Rung 6 in a game with a 1.5 point spread that became a 28 point blowout. For Ladder legs prefer lines the player usually clears with his normal first three quarters.
 - Single low-count legs (6+ rebounds, assists) die on foul trouble or a short night. On Dec 18 Lendeborg had 2 rebounds with 4 fouls in 29 minutes and lost Rung 2. For Ladder legs prefer combined-stat lines or lines with at least two units of cushion below the player's worst game in his last 10.
 - If the browser render fails, do not skip the post: draw the slides with PIL (see the Dec 18 Results post from the owner chat), then post.
+- NFL anytime TD prices from data.json dk_odds must be confirmed against a same-day DraftKings or market source before they go on a Best or TD post; drop the price if it cannot be confirmed.

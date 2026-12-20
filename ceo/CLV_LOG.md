@@ -41,3 +41,12 @@
 2026-12-18 | Ladder | Walker Kessler pts + reb 15+ | posted -790 | market n/a (no points + rebounds market in the file), 1:20 PM ET | close n/a
 2026-12-18 | Ladder | Austin Reaves pts 15+ | posted -980 | market main 24.5 at -121, the 14.5 rung at -1220, 1:20 PM ET | close n/a
 2026-12-18 | Ladder | Amen Thompson pra 20+ | posted -559 | market main 26.5 at -106, the 19.5 rung at -554, 1:20 PM ET | close n/a
+2026-12-19 | Ladder | Luther Burden III receiving yards 30+ (NFL) | posted n/a (caption shows +101 combined only) | market n/a (NFL, not in nba_lines.json), 4:16 PM ET sheet | close n/a
+2026-12-19 | Ladder | James Cook rushing + receiving yards 70+ (NFL) | posted n/a | market n/a (NFL) | close n/a
+2026-12-19 | Ladder | Jaxon Smith-Njigba receptions 5+ (NFL) | posted n/a | market n/a (NFL) | close n/a
+2026-12-19 | Ladder | Emanuel Wilson rushing yards 25+ (NFL) | posted n/a | market n/a (NFL) | close n/a
+2026-12-19 | Best | James Cook anytime TD (NFL) | posted -235 | market n/a (NFL, not in nba_lines.json) | close n/a
+2026-12-19 | Best | Jahmyr Gibbs anytime TD (NFL) | posted -190 | market n/a (NFL) | close n/a
+2026-12-19 | Best | Chuba Hubbard anytime TD (NFL) | posted -260 | market n/a (NFL) | close n/a
+2026-12-19 | Best | Cooper Flagg reb 6+ (over 5.5) | posted -312 | market the 6+ rung at -312, 5+ at -660, 7+ at -168, main line n/a in sheet, fetched 1:07 PM ET | close n/a
+2026-12-19 | Best | Deni Avdija reb 6+ (over 5.5) | posted -289 | market the 6+ rung at -289, 5+ at -586, 7+ at -158, main line n/a in sheet, fetched 1:07 PM ET | close n/a
