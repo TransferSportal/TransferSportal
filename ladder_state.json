@@ -13,10 +13,10 @@
  "combined": "+101",
  "permalink": "https://www.instagram.com/reel/DhItrYwSZ98/",
  "posted_at": "11:05 AM ET Dec 19, posted from the owner chat",
- "note": "Attempt 3, Day 1. The owner's own ticket, all NFL, placed at +101 (+133 with a promo boost), $10.00 charged, pays $19.58 or $22.62 boosted. The Ladder is done for Dec 19. Do not post another Ladder or ticket reel today. Grade from final NFL box scores.",
+ "note": "Attempt 3, Rung 1 cashed on Dec 19. Next is Rung 2 on Sun Dec 20, Day 2, $20 to $40. Do not restart the climb. The owner is building Rung 2 in his chat; scheduled runs do not post a Ladder on Dec 20.",
  "media_id": "18102984266662526",
  "skipped": false,
- "result": "pending",
+ "result": "cashed",
  "day_count": 1,
  "stake": "$10",
  "pays": "$20",
@@ -25,5 +25,9 @@
   "attempt": 2,
   "result": "lost",
   "graded": "Lendeborg 2 rebounds (needed 6+) in 29 minutes. Curry 19 points (18+), Kessler 20 points + rebounds (15+), Reaves 35 points (15+), Amen Thompson 25 points + rebounds + assists (20+) all cleared. Final box scores, Dec 19."
- }
+ },
+ "graded": "Burden 92 receiving yards (30+), Cook 115 rushing yards (70+ rushing + receiving), Smith-Njigba 5 receptions (5+), Emanuel Wilson 49 rushing yards (25+), final NFL box scores Dec 20",
+ "next_rung": 2,
+ "next_date": "2026-12-20",
+ "next_attempt": 3
 }
