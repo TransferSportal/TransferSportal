@@ -1,34 +1,32 @@
 {
  "date": "2026-12-20",
  "posted": true,
- "rung": 3,
+ "rung": 4,
  "attempt": 3,
- "sport": "NFL",
+ "sport": "NBA",
  "legs": [
-  "Blake Corum 10+ rushing yards, 1st quarter",
-  "Javonte Williams 5+ rushing yards, 1st quarter",
-  "Matthew Stafford 10+ passing yards, 1st quarter",
-  "Jonah Coleman 10+ rushing yards, 1st quarter",
-  "Ashton Jeanty 5+ rushing yards, 1st quarter"
+  "Jared McCain 2+ points, 1st quarter",
+  "Stephon Castle 2+ points, 1st quarter",
+  "Ace Bailey 2+ points, 1st quarter",
+  "De'Andre Hunter 2+ points, 1st quarter"
  ],
- "combined": "+105",
- "permalink": "https://www.instagram.com/reel/DhL2zGvB8x2/",
- "media_id": "17951457687382424",
- "posted_at": "4:21 PM ET Dec 20, posted from the owner chat",
- "note": "Attempt 3 is 3 for 3. Rung 3 cashed Dec 20 and the cashed reel is posted. The owner is building Rung 4 ($80 to $160) in his chat for tonight's NBA games; only the owner chat posts it. Scheduled runs post no Ladder, no ticket reel and no cashed reel today.",
+ "combined": "+101",
+ "permalink": "https://www.instagram.com/reel/DhMA3PUzswC/",
+ "media_id": "18121698227117726",
+ "posted_at": "5:49 PM ET Dec 20, posted from the owner chat",
+ "note": "Attempt 3, Day 4, the third rung on Dec 20 by the owner's order ('I placed it'). His ticket from the slip he sent: +101, $80.00 to pay $160.83. Games: UTA at CLE and SAC at MIA 6:10 PM ET, OKC at ATL and SA at NO 7:10 PM ET. Every leg is a FIRST QUARTER stat: grade from first-quarter plays only. The owner chat grades this rung. Scheduled runs post no Ladder, no ticket reel and no cashed reel today.",
  "skipped": false,
- "result": "cashed",
- "day_count": 3,
- "stake": "$40",
- "pays": "$80",
+ "result": "pending",
+ "day_count": 4,
+ "stake": "$80",
+ "pays": "$160",
  "previous": {
-  "rung": 2,
+  "rung": 3,
   "attempt": 3,
   "date": "2026-12-20",
   "result": "cashed",
-  "permalink": "https://www.instagram.com/reel/DhLLAy2sVYh/",
-  "graded": "Colts +10.5 (lost 20-14, covered), Texans +6.5 (lost 16-10, covered), Packers -2.5 (won 28-7), Tee Higgins 96 receiving yards (40+), Panthers +17.5 (won 45-20). ESPN finals, Dec 20."
- },
- "graded": "First-quarter plays, ESPN: Corum 54 rushing yards, Javonte Williams 12 rushing yards, Stafford 40+ passing yards, Coleman 26 rushing yards, Jeanty 10 rushing yards.",
- "cashed_reel": "https://www.instagram.com/reel/DhMAqy9MUeu/"
+  "permalink": "https://www.instagram.com/reel/DhL2zGvB8x2/",
+  "cashed_reel": "https://www.instagram.com/reel/DhMAqy9MUeu/",
+  "graded": "First-quarter plays, ESPN: Corum 54 rushing yards, Javonte Williams 12 rushing yards, Stafford 40+ passing yards, Coleman 26 rushing yards, Jeanty 10 rushing yards."
+ }
 }
