@@ -1,27 +1,28 @@
-# Scout, 2026-12-19 (replaced daily)
+# Scout, 2026-12-20 (replaced daily)
 
 ## Today's hooks
-1. Who is tailing the opening game TD?
-2. Five legs, one ticket. Riding or fading?
-3. Last night's ladder, every leg graded.
-4. Which Sunday prop is your lock of the week?
-5. Cold, natural grass, and a big number. Over or under?
+1. Sunday slate. Which prop are you tailing?
+2. Every leg graded, hits and misses alike.
+3. Rung 2 is live. Riding it or fading it?
+4. One ticket, four legs. Which one scares you?
+5. Cold Sunday, big number. Over or under?
 
 ## Formats working today
-- Short video that opens with one pick and a direct question to the comments (codybrownpicks, first TD pick, 1.5 hours old, 153 likes).
-- Swipe carousel with a recent record and a swipe prompt (codybrownpicks, 5-1 thread, 1681 likes, 140 comments).
-- Fast news-style carousel with a big headline over a game result (barstoolgambling, 5038 likes, 92 comments).
+1. Short text-on-screen takes with one question as the whole caption (wagertalk, Indiana or BYU?, 81 likes, 18 comments on a small account).
+2. Talking-head video with a plain rule of thumb and a direct line, around 8k to 11k likes (vipsportslv).
+3. Ladder result reel with the miss shown (codybrownpicks, 2,220 likes, 494 comments on a ladder that fell short). Honest misses drive comments.
 
 ## Do less of
-- Posts with no hook or no question. The two smallest accounts (bettingprosnfl, wagertalk) get under 20 likes with that style.
+Long all-caps hype captions and sale links (dpattofficial). None of the other accounts lean on them for reach.
 
-## Comment targets (paste by hand, never automated)
-Only 2 posts met the under-12-hour rule today; 3 older posts added.
-1. https://www.instagram.com/p/DhIZ2zSBSFe/ (codybrownpicks, 1.5 hours old) Comment: First TD props live on the red zone role. Do you look at goal line carries or targets first?
-2. https://www.instagram.com/p/DhHdVO-mxOA/ (barstoolgambling, about 10 hours old) Comment: Cold weather on natural grass cuts the pace. Did that move your totals this week?
-3. https://www.instagram.com/p/DhG-0uQB7pq/ (codybrownpicks, about 15 hours old) Comment: Sunday boards get crowded fast. What is the one prop you would stake the whole slate on?
-4. https://www.instagram.com/p/DhGZmVfJOFp/ (codybrownpicks, about 20 hours old) Comment: A 5-1 week is great, but the one miss tells you more. What did it teach you?
-5. https://www.instagram.com/p/DhDWsmcvaCx/ (vipsportslv, 2 days old) Comment: Cold weather on natural grass usually helps the under and the run game. Anyone leaning that way?
+## Comment targets (post by hand, never automated)
+Fresh, under 12 hours old, bigger than us:
+1. https://www.instagram.com/p/DhKFHuTG5Ix/ (barstoolgambling, about 10 hours old, 11,784 likes). Comment: Big night. Anyone have a Sunday prop they like after that one?
+2. https://www.instagram.com/p/DhKIblkGxFo/ (barstoolgambling, about 9 hours old). Comment: Wild finish. Does that change how you look at the totals tomorrow?
+Older, still active:
+3. https://www.instagram.com/p/DhFxhTtuEwa/ (codybrownpicks, Dec 18, ladder miss, 494 comments). Comment: Ladders live and die on one leg. Combined stat lines with some cushion hold up better than single low counts.
+4. https://www.instagram.com/p/DhGZmVfJOFp/ (codybrownpicks, Dec 18, coaches thread). Comment: Which of those would you actually put on a ticket Sunday?
+5. https://www.instagram.com/p/DhDWsmcvaCx/ (vipsportslv, Dec 17, 11,345 likes). Comment: Cold on natural grass is real. Do you shade the total or the side?
 
 ## Test next
-- Open with the cash-out or the one pick, then ask a direct question in the first line (codybrownpicks does this).
+Post the ladder result as a short reel that opens on the miss or the cash in the first second, with one question as the caption.
