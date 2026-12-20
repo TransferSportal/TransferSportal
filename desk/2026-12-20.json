@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-20",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -800,
+   "priced_at": "2026-12-20 21:09 UTC",
+   "break_even": 0.889,
+   "floor_record": "77-29",
+   "pays": false,
+   "main_line": 3.5
+  },
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -312,
+   "priced_at": "2026-12-20 21:09 UTC",
+   "break_even": 0.757,
+   "floor_record": "77-29",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -583,
+   "priced_at": "2026-12-20 21:09 UTC",
+   "break_even": 0.854,
+   "floor_record": "77-29",
+   "pays": false,
+   "main_line": 11.5
+  },
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -610,
+   "priced_at": "2026-12-20 21:09 UTC",
+   "break_even": 0.859,
+   "floor_record": "77-29",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "3992",
+   "name": "James Harden",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -440,
+   "priced_at": "2026-12-20 21:09 UTC",
+   "break_even": 0.815,
+   "floor_record": "77-29",
+   "pays": false,
+   "main_line": 30.5
+  }
+ ]
+}

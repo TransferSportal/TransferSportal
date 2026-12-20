@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-20",
+ "made_at": "2026-12-20 21:09 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4278039",
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "pos": "G",
+   "opp": "OKC",
+   "home": true,
+   "tip": "2026-12-21T00:00Z",
+   "b2b": true,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 3.5,
+   "avg": 3.3,
+   "l5": 3.0,
+   "l10": 2.5,
+   "sd10": null,
+   "z": null,
+   "score": 10.221,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.175,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.053,
+   "teammates_out": [
+    "Jalen Johnson",
+    "CJ McCollum",
+    "Aaron Wiggins"
+   ],
+   "opp_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Alex Caruso",
+    "Cason Wallace"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     23,
+     27
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.5 tonight. Cleared 2 in 8 of his last 10 and 17 of his last 20. OKC gives up 18 percent more threes than average to his position. Teammates out: Jalen Johnson, CJ McCollum, Aaron Wiggins. Back to back, so watch the minutes. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "team": "GS",
+   "pos": "G",
+   "opp": "MIL",
+   "home": false,
+   "tip": "2026-12-21T01:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 2.7,
+   "avg": 2.4,
+   "l5": 2.4,
+   "l10": 2.9,
+   "sd10": null,
+   "z": null,
+   "score": 8.926,
+   "spread": 3.5,
+   "model_margin": null,
+   "matchup": 1.163,
+   "allow_edge": null,
+   "fav": "GS",
+   "blowout": false,
+   "def": 1.049,
+   "teammates_out": [
+    "Draymond Green",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "Jaime Jaquez Jr.",
+    "Myles Turner"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     20,
+     24
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 2.7 tonight. Cleared 2 in 9 of his last 10 and 17 of his last 20. MIL gives up 16 percent more threes than average to his position. Teammates out: Draymond Green, Moses Moody. Close game, 3.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "pos": "C",
+   "opp": "ATL",
+   "home": false,
+   "tip": "2026-12-21T00:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 7.5,
+   "floor": 8,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 11.1,
+   "avg": 9.6,
+   "l5": 10.8,
+   "l10": 10.7,
+   "sd10": 3.2,
+   "z": null,
+   "score": 6.166,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.091,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.027,
+   "teammates_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Alex Caruso",
+    "Cason Wallace"
+   ],
+   "opp_out": [
+    "Jalen Johnson",
+    "CJ McCollum",
+    "Aaron Wiggins"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 8,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     18,
+     22
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -3,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "8+ rebounds. Model has him at 11.1 tonight. Cleared 8 in 9 of his last 10 and 17 of his last 20. ATL gives up 9 percent more rebounds than average to his position. Teammates out: Chet Holmgren, Ajay Mitchell, Alex Caruso, Cason Wallace. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "pos": "F",
+   "opp": "MIL",
+   "home": false,
+   "tip": "2026-12-21T01:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "n20": 20,
+   "proj": 7.1,
+   "avg": 7.3,
+   "l5": 6.2,
+   "l10": 7.1,
+   "sd10": 2.1,
+   "z": null,
+   "score": 3.645,
+   "spread": 3.5,
+   "model_margin": null,
+   "matchup": 1.023,
+   "allow_edge": null,
+   "fav": "GS",
+   "blowout": false,
+   "def": 1.007,
+   "teammates_out": [
+    "Draymond Green",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "Jaime Jaquez Jr.",
+    "Myles Turner"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     23,
+     27
+    ],
+    "floor10": 2,
+    "floor20": 2,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 7.1 tonight. Cleared 5 in 9 of his last 10 and 19 of his last 20. MIL gives up 2 percent more rebounds than average to his position. Teammates out: Draymond Green, Moses Moody. Close game, 3.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3992",
+   "name": "James Harden",
+   "team": "CLE",
+   "pos": "G",
+   "opp": "UTAH",
+   "home": true,
+   "tip": "2026-12-20T23:00Z",
+   "b2b": false,
+   "stat": "pra",
+   "line": 24.5,
+   "floor": 25,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 31.2,
+   "avg": 32.4,
+   "l5": 31.8,
+   "l10": 31.3,
+   "sd10": 4.9,
+   "z": null,
+   "score": 1.089,
+   "spread": 8.5,
+   "model_margin": null,
+   "matchup": 1.054,
+   "allow_edge": null,
+   "fav": "CLE",
+   "blowout": true,
+   "def": 1.017,
+   "teammates_out": [],
+   "opp_out": [
+    "Darryn Peterson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 25,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     17,
+     23
+    ],
+    "floor10": 22,
+    "floor20": 14,
+    "cushion": -3,
+    "h2h": [
+     4,
+     4
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "25+ pts+reb+ast. Model has him at 31.2 tonight. Cleared 25 in 9 of his last 10 and 15 of his last 20. UTAH gives up 5 percent more pts+reb+ast than average to his position. Spread is 8.5, so some blowout risk."
+  }
+ ]
+}
