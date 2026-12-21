@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-21",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4903027",
+   "name": "Cedric Coward",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -840,
+   "priced_at": "2026-12-21 21:09 UTC",
+   "break_even": 0.894,
+   "floor_record": "82-29",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4437244",
+   "name": "Jalen Green",
+   "stat": "pts",
+   "line": 11.5,
+   "price": null,
+   "priced_at": "2026-12-21 21:09 UTC",
+   "break_even": null,
+   "floor_record": "82-29",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4395651",
+   "name": "Coby White",
+   "stat": "pra",
+   "line": 21.5,
+   "price": null,
+   "priced_at": "2026-12-21 21:09 UTC",
+   "break_even": null,
+   "floor_record": "82-29",
+   "pays": false,
+   "main_line": 29.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -271
+   }
+  },
+  {
+   "pid": "4396971",
+   "name": "Naz Reid",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -574,
+   "priced_at": "2026-12-21 21:09 UTC",
+   "break_even": 0.852,
+   "floor_record": "82-29",
+   "pays": false,
+   "main_line": 8.5
+  },
+  {
+   "pid": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "stat": "pts",
+   "line": 20.5,
+   "price": null,
+   "priced_at": "2026-12-21 21:09 UTC",
+   "break_even": null,
+   "floor_record": "82-29",
+   "pays": false,
+   "main_line": 28.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -263
+   }
+  }
+ ]
+}
