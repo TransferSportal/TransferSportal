@@ -1,28 +1,28 @@
-# Scout, 2026-12-20 (replaced daily)
+# Scout, 2026-12-21 (replaced daily)
 
 ## Today's hooks
-1. Sunday slate. Which prop are you tailing?
-2. Every leg graded, hits and misses alike.
-3. Rung 2 is live. Riding it or fading it?
-4. One ticket, four legs. Which one scares you?
-5. Cold Sunday, big number. Over or under?
+1. Monday night, one prop we like.
+2. Rung 4 missed. Here is what we learned.
+3. Yesterday's tickets, graded straight.
+4. Which Monday leg would you trust?
+5. Eight of ten games. Does that hold tonight?
 
 ## Formats working today
-1. Short text-on-screen takes with one question as the whole caption (wagertalk, Indiana or BYU?, 81 likes, 18 comments on a small account).
-2. Talking-head video with a plain rule of thumb and a direct line, around 8k to 11k likes (vipsportslv).
-3. Ladder result reel with the miss shown (codybrownpicks, 2,220 likes, 494 comments on a ladder that fell short). Honest misses drive comments.
+1. Short Monday night prop carousel with a hit-rate line in the caption (codybrownpicks, 172 likes, 16 comments within an hour of posting).
+2. Single-play reel on a big moment with one line of text (codybrownpicks, 4,850 likes, 229 comments).
+3. Plain result carousel with a one-line headline (barstoolgambling, 10,036 likes, 39 comments). Short captions beat long ones.
 
 ## Do less of
-Long all-caps hype captions and sale links (dpattofficial). None of the other accounts lean on them for reach.
+All-caps hype captions and group chat sale links (dpattofficial, 85 comments on a long caption). Long captions with phone numbers get views but not conversation.
 
 ## Comment targets (post by hand, never automated)
 Fresh, under 12 hours old, bigger than us:
-1. https://www.instagram.com/p/DhKFHuTG5Ix/ (barstoolgambling, about 10 hours old, 11,784 likes). Comment: Big night. Anyone have a Sunday prop they like after that one?
-2. https://www.instagram.com/p/DhKIblkGxFo/ (barstoolgambling, about 9 hours old). Comment: Wild finish. Does that change how you look at the totals tomorrow?
+1. https://www.instagram.com/p/DhNp0FYpDig/ (codybrownpicks, about 40 minutes old, MNF props). Comment: Eight of ten is a good filter. Anyone checking the minutes in those games too?
+2. https://www.instagram.com/p/DhMonoYm0mG/ (barstoolgambling, about 10 hours old, 10,036 likes). Comment: Lions looked sharp. Does that move your read on their Week 16 total?
 Older, still active:
-3. https://www.instagram.com/p/DhFxhTtuEwa/ (codybrownpicks, Dec 18, ladder miss, 494 comments). Comment: Ladders live and die on one leg. Combined stat lines with some cushion hold up better than single low counts.
-4. https://www.instagram.com/p/DhGZmVfJOFp/ (codybrownpicks, Dec 18, coaches thread). Comment: Which of those would you actually put on a ticket Sunday?
-5. https://www.instagram.com/p/DhDWsmcvaCx/ (vipsportslv, Dec 17, 11,345 likes). Comment: Cold on natural grass is real. Do you shade the total or the side?
+3. https://www.instagram.com/p/DhMXf37BS_J/ (barstoolgambling, about 12 hours old). Comment: Four cashes on one parlay is tough. Do you build it around one anchor leg?
+4. https://www.instagram.com/p/DhMH7fnBNUo/ (codybrownpicks, Dec 20, 4,850 likes, 229 comments). Comment: Big runs like that come from the line opening up. Anyone seeing his next game as a rushing prop?
+5. https://www.instagram.com/p/DhLZhK_BvEu/ (vipsportslv, Dec 20, 7,736 likes). Comment: Fair take. Do you think the extra rules change how props get priced?
 
 ## Test next
 Post the ladder result as a short reel that opens on the miss or the cash in the first second, with one question as the caption.
