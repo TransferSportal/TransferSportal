@@ -1,32 +1,30 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "posted": true,
- "rung": 4,
- "attempt": 3,
- "sport": "NBA",
+ "rung": 1,
+ "attempt": 4,
+ "sport": "NFL",
  "legs": [
-  "Jared McCain 2+ points, 1st quarter",
-  "Stephon Castle 2+ points, 1st quarter",
-  "Ace Bailey 2+ points, 1st quarter",
-  "De'Andre Hunter 2+ points, 1st quarter"
+  "Kenneth Walker III anytime TD",
+  "Patrick Mahomes 180+ passing yards",
+  "Patrick Mahomes 1+ passing TD"
  ],
- "combined": "+101",
- "permalink": "https://www.instagram.com/reel/DhMA3PUzswC/",
- "media_id": "18121698227117726",
- "posted_at": "5:49 PM ET Dec 20, posted from the owner chat",
- "note": "Attempt 3, Day 4, the third rung on Dec 20 by the owner's order ('I placed it'). His ticket from the slip he sent: +101, $80.00 to pay $160.83. Games: UTA at CLE and SAC at MIA 6:10 PM ET, OKC at ATL and SA at NO 7:10 PM ET. Every leg is a FIRST QUARTER stat: grade from first-quarter plays only. The owner chat grades this rung. Scheduled runs post no Ladder, no ticket reel and no cashed reel today.",
+ "combined": "+116",
+ "permalink": "https://www.instagram.com/reel/DhNyY-AMuek/",
+ "media_id": "18137329918806602",
+ "posted_at": "10:21 AM ET Dec 21, posted from the owner chat",
+ "note": "Attempt 4, Day 1. The owner's placed ticket: +116, $9.71 wagered, pays $20.97. One game, NE at KC, Monday 8:15 PM ET. Full-game legs. Scheduled runs post no Ladder and no ticket reel today.",
  "skipped": false,
  "result": "pending",
- "day_count": 4,
- "stake": "$80",
- "pays": "$160",
+ "day_count": 1,
+ "stake": "$10",
+ "pays": "$20",
  "previous": {
-  "rung": 3,
+  "rung": 4,
   "attempt": 3,
   "date": "2026-12-20",
-  "result": "cashed",
-  "permalink": "https://www.instagram.com/reel/DhL2zGvB8x2/",
-  "cashed_reel": "https://www.instagram.com/reel/DhMAqy9MUeu/",
-  "graded": "First-quarter plays, ESPN: Corum 54 rushing yards, Javonte Williams 12 rushing yards, Stafford 40+ passing yards, Coleman 26 rushing yards, Jeanty 10 rushing yards."
+  "result": "lost",
+  "permalink": "https://www.instagram.com/reel/DhMA3PUzswC/",
+  "graded": "First-quarter points, ESPN plays: McCain 11 (hit), Castle 2 (hit), Bailey 3 (hit), De'Andre Hunter 0 (miss). Attempt 3 ended 3 for 4."
  }
 }
