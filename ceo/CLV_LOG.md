@@ -50,3 +50,18 @@
 2026-12-19 | Best | Chuba Hubbard anytime TD (NFL) | posted -260 | market n/a (NFL) | close n/a
 2026-12-19 | Best | Cooper Flagg reb 6+ (over 5.5) | posted -312 | market the 6+ rung at -312, 5+ at -660, 7+ at -168, main line n/a in sheet, fetched 1:07 PM ET | close n/a
 2026-12-19 | Best | Deni Avdija reb 6+ (over 5.5) | posted -289 | market the 6+ rung at -289, 5+ at -586, 7+ at -158, main line n/a in sheet, fetched 1:07 PM ET | close n/a
+2026-12-20 | Ladder | Colts +10.5 spread (Rung 2) | posted -443 | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Texans +6.5 spread (Rung 2) | posted -670 | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Packers -2.5 spread (Rung 2) | posted -760 | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Tee Higgins receiving yards 40+ (Rung 2) | posted n/a | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Panthers +17.5 spread (Rung 2) | posted n/a | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Blake Corum rushing yards 10+ 1Q (Rung 3) | posted n/a (+105 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Javonte Williams rushing yards 5+ 1Q (Rung 3) | posted n/a (+105 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Matthew Stafford passing yards 10+ 1Q (Rung 3) | posted n/a (+105 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Jonah Coleman rushing yards 10+ 1Q (Rung 3) | posted n/a (+105 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Ashton Jeanty rushing yards 5+ 1Q (Rung 3) | posted n/a (+105 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-20 | Ladder | Jared McCain points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
+2026-12-20 | Ladder | Stephon Castle points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
+2026-12-20 | Ladder | Ace Bailey points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
+2026-12-20 | Ladder | De'Andre Hunter points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
+2026-12-20 | Best | none posted today | n/a | n/a | close n/a

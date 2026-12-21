@@ -11,10 +11,9 @@
 - Read dnb_manual.json every run. Devin Booker and Donovan Mitchell are never used.
 - Right before publishing any post, re-read ceo/ORDERS.md and the run text, then drop every named player, team or leg they ban for today.
 - Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
-- Before rendering anything, check that Playwright chromium is installed and reinstall it first; a missing browser delayed the Dec 14 Results post.
 - Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
 - Find today's Ladder post by ladder_state.json or a 'Rung N' line in the caption, not by a caption starting with 'Rung'. Ticket reels start with 'Day N'.
-- Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess. A workbench 403 on the first cell is transient, so retry after 45 seconds.
+- Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess and check the browser starts. A workbench 403 on the first cell is transient, so retry after 45 seconds. A missing browser delayed the Dec 14 Results post.
 - If Weekly: Weather was skipped for a technical reason on Friday, retry it at the 5:40 PM tick. It is still useful until Saturday kickoff. Check the 'Weekly: Weather' dedupe first.
 - STATUS FIRST (owner's order after Dec 19): before any NFL or NBA player is named to the owner or put on a post, check the same-day injury report for that player. Out, Doubtful, Injured Reserve, suspended or retired: never name him. Questionable: name him only with the tag stated next to his name. On Dec 19 Bucky Irving, ruled out and retired, topped a matchup list because data.json carries no status.
 - STARTER CHECK: confirm the player's role from his last two games of carries, targets or pass attempts, not from the roster. On Dec 19 Kyler Murray was listed as a matchup play while he was Minnesota's backup; Kirk Cousins was starting.
@@ -23,3 +22,6 @@
 - Single low-count legs (6+ rebounds, assists) die on foul trouble or a short night. On Dec 18 Lendeborg had 2 rebounds with 4 fouls in 29 minutes and lost Rung 2. For Ladder legs prefer combined-stat lines or lines with at least two units of cushion below the player's worst game in his last 10.
 - If the browser render fails, do not skip the post: draw the slides with PIL (see the Dec 18 Results post from the owner chat), then post.
 - NFL anytime TD prices from data.json dk_odds must be confirmed against a same-day DraftKings or market source before they go on a Best or TD post; drop the price if it cannot be confirmed.
+- Ladder and cashed reel captions open with the day count and the live streak, such as '3 for 3 so far', and end with 'Riding or fading?'. Never add a new post type.
+- Before any post, read the Today only section of ceo/ORDERS.md. If a line names your job or says no scheduled run posts it, stop and log one line. Check again right before publishing.
+- Before any spread, moneyline or team total is judged or posted, confirm both starting quarterbacks (NFL) or the top two scorers on both teams (NBA) on the same-day report.
