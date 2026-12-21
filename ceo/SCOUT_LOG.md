@@ -5,3 +5,4 @@
 2026-12-18 09:55 ET | 6 handles, 18 posts (3 each, 1 apify run QfREh3vP7p0tNpsf9, apify/instagram-post-scraper, about 0.0005 compute units) | 1 comment target met the under-12-hour rule, 4 older added | no new handles added
 2026-12-19 09:48 ET | 6 handles, 18 posts (3 each, 1 apify run yEaxy5n4tWVziir7m, apify/instagram-post-scraper, about 0.0014 compute units) | 2 comment targets met the under-12-hour rule, 3 older added | no new handles added
 2026-12-20 09:50 ET | 6 handles, 15 posts (up to 3 each, 1 apify run LugupaaiyamFIpMHs, apify/instagram-post-scraper, about 0.0009 compute units) | 2 comment targets met the under-12-hour rule, 3 older added | no new handles added
+2026-12-21 09:45 ET | 6 handles, 15 posts (3 each, 1 apify run hdFxEzQnDJfTHxAXc, apify/instagram-post-scraper, about 0.0012 compute units) | 2 comment targets met the under-12-hour rule, 3 older added | no new handles added
