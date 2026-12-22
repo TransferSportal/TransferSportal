@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-22",
+ "made_at": "2026-12-22 21:07 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4395702",
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "pos": "G",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 3.0,
+   "avg": 2.7,
+   "l5": 1.8,
+   "l10": 3.1,
+   "sd10": null,
+   "z": null,
+   "score": 9.19,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.166,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.05,
+   "teammates_out": [
+    "Cade Cunningham",
+    "Jalen Duren"
+   ],
+   "opp_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Alex Caruso",
+    "Cason Wallace"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     10,
+     12
+    ],
+    "full_season": [
+     10,
+     12
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.0 tonight. Cleared 2 in 8 of his last 10 and 15 of his last 20. OKC gives up 17 percent more threes than average to his position. Teammates out: Cade Cunningham, Jalen Duren. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "pos": "G",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 2.6,
+   "avg": 1.7,
+   "l5": 3.8,
+   "l10": 3.0,
+   "sd10": null,
+   "z": null,
+   "score": 8.575,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.166,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.05,
+   "teammates_out": [
+    "Cade Cunningham",
+    "Jalen Duren"
+   ],
+   "opp_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Alex Caruso",
+    "Cason Wallace"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     16,
+     21
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 2.6 tonight. Cleared 2 in 8 of his last 10 and 15 of his last 20. OKC gives up 17 percent more threes than average to his position. Teammates out: Cade Cunningham, Jalen Duren. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "F",
+   "opp": "GS",
+   "home": false,
+   "tip": "2026-12-23T03:30Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 7.2,
+   "avg": 6.8,
+   "l5": 8.4,
+   "l10": 7.7,
+   "sd10": 1.9,
+   "z": null,
+   "score": 3.893,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 0.999,
+   "allow_edge": null,
+   "fav": "DAL",
+   "blowout": false,
+   "def": 1.0,
+   "teammates_out": [
+    "Kyrie Irving",
+    "P.J. Washington"
+   ],
+   "opp_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     20,
+     22
+    ],
+    "floor10": 6,
+    "floor20": 3,
+    "cushion": 1,
+    "h2h": [
+     3,
+     4
+    ],
+    "flags": [],
+    "verdict": "clean"
+   },
+   "thin_fill": "matchup",
+   "why": "5+ rebounds. Model has him at 7.2 tonight. Cleared 5 in 10 of his last 10 and 18 of his last 20. GS gives up 0 percent less rebounds than average to his position. Teammates out: Kyrie Irving, P.J. Washington. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "pos": "G",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 5.5,
+   "floor": 6,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 7.8,
+   "avg": 6.8,
+   "l5": 9.8,
+   "l10": 8.7,
+   "sd10": 3.4,
+   "z": null,
+   "score": 3.835,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.045,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.014,
+   "teammates_out": [
+    "Cade Cunningham",
+    "Jalen Duren"
+   ],
+   "opp_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Alex Caruso",
+    "Cason Wallace"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     22,
+     25
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "6+ rebounds. Model has him at 7.8 tonight. Cleared 6 in 8 of his last 10 and 17 of his last 20. OKC gives up 4 percent more rebounds than average to his position. Teammates out: Cade Cunningham, Jalen Duren. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "pos": "F",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 16.5,
+   "floor": 17,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 22.8,
+   "avg": 22.8,
+   "l5": 21.2,
+   "l10": 23.7,
+   "sd10": 8.0,
+   "z": null,
+   "score": 0.336,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 0.954,
+   "allow_edge": null,
+   "fav": "WSH",
+   "blowout": false,
+   "def": 0.986,
+   "teammates_out": [
+    "Justin Champagnie"
+   ],
+   "opp_out": [
+    "Scottie Barnes",
+    "Kawhi Leonard"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 17,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     21,
+     25
+    ],
+    "floor10": 12,
+    "floor20": 12,
+    "cushion": -5,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "17+ points. Model has him at 22.8 tonight. Cleared 17 in 8 of his last 10 and 17 of his last 20. TOR gives up 5 percent less points than average to his position. Teammates out: Justin Champagnie. Close game, 1.5 points either way, so he should play to the end."
+  }
+ ]
+}
