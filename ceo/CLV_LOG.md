@@ -65,3 +65,7 @@
 2026-12-20 | Ladder | Ace Bailey points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
 2026-12-20 | Ladder | De'Andre Hunter points 2+ 1Q (Rung 4) | posted n/a (+101 combined) | market n/a (first-quarter prop, nba_lines.json fetched 1:06 PM ET carries full-game markets only) | close n/a
 2026-12-20 | Best | none posted today | n/a | n/a | close n/a
+2026-12-21 | Ladder | Kenneth Walker III anytime TD (Attempt 4 Rung 1) | posted n/a (+116 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-21 | Ladder | Patrick Mahomes passing yards 180+ (Attempt 4 Rung 1) | posted n/a (+116 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-21 | Ladder | Patrick Mahomes passing TD 1+ (Attempt 4 Rung 1) | posted n/a (+116 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
+2026-12-21 | Best | none posted today | n/a | n/a | close n/a
