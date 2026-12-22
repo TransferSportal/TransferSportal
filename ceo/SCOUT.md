@@ -1,28 +1,26 @@
-# Scout, 2026-12-21 (replaced daily)
+# Scout, 2026-12-22 (replaced every day)
 
 ## Today's hooks
-1. Monday night, one prop we like.
-2. Rung 4 missed. Here is what we learned.
-3. Yesterday's tickets, graded straight.
-4. Which Monday leg would you trust?
-5. Eight of ten games. Does that hold tonight?
+1. Five straight cashes. Still riding?
+2. Walker scored twice. The ticket still lost.
+3. Every miss shown, same as every hit.
+4. Monday night had one big winner. Who?
+5. Nine scored, six didn't. All graded.
 
 ## Formats working today
-1. Short Monday night prop carousel with a hit-rate line in the caption (codybrownpicks, 172 likes, 16 comments within an hour of posting).
-2. Single-play reel on a big moment with one line of text (codybrownpicks, 4,850 likes, 229 comments).
-3. Plain result carousel with a one-line headline (barstoolgambling, 10,036 likes, 39 comments). Short captions beat long ones.
+- Carousels of props with a streak line ("cashed five straight", "8 of the last 10") got the best likes-to-comments mix from the pick accounts.
+- Short reaction clips on the biggest game moment of the night (Monday night finish) pulled the most plays, 370K to 490K.
+- One-line captions on clips beat long caption recaps.
 
 ## Do less of
-All-caps hype captions and group chat sale links (dpattofficial, 85 comments on a long caption). Long captions with phone numbers get views but not conversation.
+- Long caption recaps. The top posts today use one line and a hook.
 
-## Comment targets (post by hand, never automated)
-Fresh, under 12 hours old, bigger than us:
-1. https://www.instagram.com/p/DhNp0FYpDig/ (codybrownpicks, about 40 minutes old, MNF props). Comment: Eight of ten is a good filter. Anyone checking the minutes in those games too?
-2. https://www.instagram.com/p/DhMonoYm0mG/ (barstoolgambling, about 10 hours old, 10,036 likes). Comment: Lions looked sharp. Does that move your read on their Week 16 total?
-Older, still active:
-3. https://www.instagram.com/p/DhMXf37BS_J/ (barstoolgambling, about 12 hours old). Comment: Four cashes on one parlay is tough. Do you build it around one anchor leg?
-4. https://www.instagram.com/p/DhMH7fnBNUo/ (codybrownpicks, Dec 20, 4,850 likes, 229 comments). Comment: Big runs like that come from the line opening up. Anyone seeing his next game as a rushing prop?
-5. https://www.instagram.com/p/DhLZhK_BvEu/ (vipsportslv, Dec 20, 7,736 likes). Comment: Fair take. Do you think the extra rules change how props get priced?
+## Comment targets (by hand, no follow or promo lines)
+1. https://www.instagram.com/p/DhQPkb4pBFb/ (codybrownpicks, carousel, about 30 min old): "Five straight is a real streak. Which of those has the most cushion under the line?"
+2. https://www.instagram.com/p/DhPPfVsRpWO/ (barstoolsports, clip, about 10 hours old): "Kansas City only had Walker. 109 passing yards for Mahomes is a rare night."
+3. https://www.instagram.com/p/DhPONhtxBf0/ (barstoolsports, clip, about 10 hours old): "That last drive changed every Monday ticket. Anyone have the Patriots team total?"
+4. https://www.instagram.com/p/DhPOcVFG1MV/ (barstoolgambling, carousel, about 10 hours old): "Walker with two rushing TDs and the passing game vanished. Wild split for prop bettors."
+5. https://www.instagram.com/p/DhNp0FYpDig/ (codybrownpicks, carousel, older, 840 likes): "Eight of the last 10 holds up until the QB has a 109 yard night. Always check the game script."
 
 ## Test next
-Post the ladder result as a short reel that opens on the miss or the cash in the first second, with one question as the caption.
+- Hook the Results post with a one-line streak or count ("9 of 15 scored") as the first caption line, as the pick carousels do.
