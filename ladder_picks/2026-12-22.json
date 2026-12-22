@@ -1,0 +1,1750 @@
+{
+ "date": "2026-12-22",
+ "made_at": "2026-12-22 18:11 UTC",
+ "rec": 0.75,
+ "rec_n": 116,
+ "book": "DraftKings",
+ "legs": [
+  {
+   "pid": "4277905",
+   "name": "Trae Young",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -438,
+   "book": "DraftKings",
+   "hit10": 1.0,
+   "hit20": 0.8,
+   "p": 0.815,
+   "edge": 0.001,
+   "matchup": 0.991,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 18.2,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     25,
+     29
+    ],
+    "floor10": 12,
+    "floor20": 0,
+    "cushion": 0,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pra",
+   "line": 34.5,
+   "price": -365,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "p": 0.807,
+   "edge": 0.022,
+   "matchup": 0.942,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 44.4,
+   "in_card": false,
+   "depth": {
+    "need": 35,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     22,
+     27
+    ],
+    "floor10": 26,
+    "floor20": 26,
+    "cushion": -9,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pts",
+   "line": 24.5,
+   "price": -438,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "p": 0.789,
+   "edge": -0.025,
+   "matchup": 0.983,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 34.0,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     23,
+     27
+    ],
+    "floor10": 20,
+    "floor20": 20,
+    "cushion": -5,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "team": "GS",
+   "opp": "DAL",
+   "home": true,
+   "tip": "2026-12-23T03:30Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -387,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "p": 0.787,
+   "edge": -0.008,
+   "matchup": 1.033,
+   "spread": 3.5,
+   "b2b": false,
+   "proj": 28.9,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     21,
+     25
+    ],
+    "floor10": 15,
+    "floor20": 15,
+    "cushion": -5,
+    "h2h": [
+     3,
+     4
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "reb",
+   "line": 8.5,
+   "price": -374,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "p": 0.784,
+   "edge": -0.005,
+   "matchup": 0.944,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 11.6,
+   "in_card": false,
+   "depth": {
+    "need": 9,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     20,
+     25
+    ],
+    "floor10": 7,
+    "floor20": 4,
+    "cushion": -2,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -386,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "p": 0.78,
+   "edge": -0.014,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 8.4,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     15,
+     19
+    ],
+    "full_season": [
+     15,
+     19
+    ],
+    "floor10": 4,
+    "floor20": 3,
+    "cushion": -2,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -446,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.774,
+   "edge": -0.043,
+   "matchup": 0.954,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 22.8,
+   "in_card": false,
+   "depth": {
+    "need": 18,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     21,
+     25
+    ],
+    "floor10": 12,
+    "floor20": 12,
+    "cushion": -6,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 8.5,
+   "price": -435,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.764,
+   "edge": -0.049,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 10.6,
+   "in_card": false,
+   "depth": {
+    "need": 9,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     17,
+     23
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -4,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "opp": "DAL",
+   "home": true,
+   "tip": "2026-12-23T03:30Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -276,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.74,
+   "edge": 0.006,
+   "matchup": 0.995,
+   "spread": 3.5,
+   "b2b": false,
+   "proj": 6.7,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     20,
+     26
+    ],
+    "floor10": 2,
+    "floor20": 2,
+    "cushion": -4,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -300,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.74,
+   "edge": -0.01,
+   "matchup": 1.026,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 16.3,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     17,
+     21
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -8,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -240,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.728,
+   "edge": 0.022,
+   "matchup": 1.166,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 2.6,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     16,
+     21
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -2,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5142718",
+   "name": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -287,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.724,
+   "edge": -0.018,
+   "matchup": 0.944,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 7.8,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     19,
+     25
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -2,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -272,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.722,
+   "edge": -0.009,
+   "matchup": 1.045,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 7.8,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     18,
+     25
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -279,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.7,
+   "p": 0.705,
+   "edge": -0.031,
+   "matchup": 1.004,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 24.0,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     15,
+     21
+    ],
+    "floor10": 10,
+    "floor20": 10,
+    "cushion": -10,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5142718",
+   "name": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -218,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.699,
+   "edge": 0.013,
+   "matchup": 0.954,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 17.8,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     19,
+     25
+    ],
+    "floor10": 10,
+    "floor20": 5,
+    "cushion": -5,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4395724",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "WSH",
+   "home": false,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -347,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.696,
+   "edge": -0.08,
+   "matchup": 1.065,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 31.9,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     16,
+     25
+    ],
+    "floor10": 20,
+    "floor20": 19,
+    "cushion": -5,
+    "h2h": [
+     4,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 19.5,
+   "price": -267,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.8,
+   "p": 0.694,
+   "edge": -0.034,
+   "matchup": 0.954,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 22.8,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     18,
+     25
+    ],
+    "floor10": 12,
+    "floor20": 12,
+    "cushion": -8,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "reb",
+   "line": 9.5,
+   "price": -223,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.687,
+   "edge": -0.003,
+   "matchup": 0.944,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 11.6,
+   "in_card": false,
+   "depth": {
+    "need": 10,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     17,
+     25
+    ],
+    "floor10": 7,
+    "floor20": 4,
+    "cushion": -3,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "opp": "DAL",
+   "home": true,
+   "tip": "2026-12-23T03:30Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -371,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.686,
+   "edge": -0.102,
+   "matchup": 0.959,
+   "spread": 3.5,
+   "b2b": false,
+   "proj": 18.8,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     19,
+     26
+    ],
+    "floor10": 6,
+    "floor20": 6,
+    "cushion": -9,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5142718",
+   "name": "AJ Dybantsa",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -215,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.684,
+   "edge": 0.001,
+   "matchup": 0.949,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 29.2,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     17,
+     25
+    ],
+    "floor10": 23,
+    "floor20": 17,
+    "cushion": -2,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -222,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.7,
+   "p": 0.68,
+   "edge": -0.009,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 8.4,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     19
+    ],
+    "full_season": [
+     13,
+     19
+    ],
+    "floor10": 4,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4395702",
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -232,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.65,
+   "p": 0.678,
+   "edge": -0.021,
+   "matchup": 1.026,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 13.8,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     10,
+     12
+    ],
+    "full_season": [
+     10,
+     12
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -7,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 9.5,
+   "price": -268,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.674,
+   "edge": -0.054,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 10.6,
+   "in_card": false,
+   "depth": {
+    "need": 10,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     15,
+     23
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -5,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -347,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.673,
+   "edge": -0.103,
+   "matchup": 0.91,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 23.3,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     15,
+     23
+    ],
+    "floor10": 14,
+    "floor20": 14,
+    "cushion": -6,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4395724",
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "WSH",
+   "home": false,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -304,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.668,
+   "edge": -0.084,
+   "matchup": 1.038,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 19.4,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     12,
+     20
+    ],
+    "full_season": [
+     16,
+     25
+    ],
+    "floor10": 8,
+    "floor20": 8,
+    "cushion": -7,
+    "h2h": [
+     4,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "6583",
+   "name": "Anthony Davis",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pra",
+   "line": 34.5,
+   "price": -181,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.666,
+   "edge": 0.022,
+   "matchup": 0.949,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 37.4,
+   "in_card": false,
+   "depth": {
+    "need": 35,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     17,
+     25
+    ],
+    "floor10": 25,
+    "floor20": 25,
+    "cushion": -10,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -195,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.6,
+   "p": 0.656,
+   "edge": -0.005,
+   "matchup": 0.91,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 23.9,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     12,
+     19
+    ],
+    "full_season": [
+     12,
+     19
+    ],
+    "floor10": 11,
+    "floor20": 10,
+    "cushion": -9,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4277905",
+   "name": "Trae Young",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -206,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.65,
+   "p": 0.654,
+   "edge": -0.019,
+   "matchup": 0.945,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 28.9,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     22,
+     29
+    ],
+    "floor10": 21,
+    "floor20": 9,
+    "cushion": -4,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4277905",
+   "name": "Trae Young",
+   "team": "WSH",
+   "opp": "TOR",
+   "home": true,
+   "tip": "2026-12-23T00:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -187,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.65,
+   "p": 0.651,
+   "edge": -0.001,
+   "matchup": 0.991,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 18.2,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     21,
+     29
+    ],
+    "floor10": 12,
+    "floor20": 0,
+    "cushion": -3,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "opp": "DAL",
+   "home": true,
+   "tip": "2026-12-23T03:30Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -145,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.8,
+   "p": 0.635,
+   "edge": 0.043,
+   "matchup": 0.995,
+   "spread": 3.5,
+   "b2b": false,
+   "proj": 6.7,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     19,
+     26
+    ],
+    "floor10": 2,
+    "floor20": 2,
+    "cushion": -5,
+    "h2h": [
+     0,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 10.5,
+   "price": -177,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.631,
+   "edge": -0.008,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 10.6,
+   "in_card": false,
+   "depth": {
+    "need": 11,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     15,
+     23
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -6,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4395702",
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "fg3",
+   "line": 2.5,
+   "price": -172,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.63,
+   "edge": -0.002,
+   "matchup": 1.166,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 3.0,
+   "in_card": false,
+   "depth": {
+    "need": 3,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     9,
+     12
+    ],
+    "full_season": [
+     9,
+     12
+    ],
+    "floor10": 0,
+    "floor20": 0,
+    "cushion": -3,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -161,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.617,
+   "edge": 0.0,
+   "matchup": 1.045,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 7.8,
+   "in_card": false,
+   "depth": {
+    "need": 8,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     16,
+     25
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -5,
+    "h2h": [
+     0,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3908845",
+   "name": "John Collins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -169,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.598,
+   "edge": -0.03,
+   "matchup": 0.963,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 15.5,
+   "in_card": false,
+   "depth": {
+    "need": 12,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     15,
+     24
+    ],
+    "floor10": 5,
+    "floor20": 4,
+    "cushion": -7,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -133,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.593,
+   "edge": 0.022,
+   "matchup": 1.026,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 16.3,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     14,
+     21
+    ],
+    "floor10": 4,
+    "floor20": 4,
+    "cushion": -11,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "opp": "DET",
+   "home": true,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -136,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.6,
+   "p": 0.576,
+   "edge": -0.0,
+   "matchup": 0.984,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 8.4,
+   "in_card": false,
+   "depth": {
+    "need": 8,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     12,
+     19
+    ],
+    "full_season": [
+     12,
+     19
+    ],
+    "floor10": 4,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "5107199",
+   "name": "Daniss Jenkins",
+   "team": "DET",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2026-12-23T01:00Z",
+   "stat": "pra",
+   "line": 23.5,
+   "price": -110,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.567,
+   "edge": 0.043,
+   "matchup": 1.004,
+   "spread": 1.5,
+   "b2b": false,
+   "proj": 24.0,
+   "in_card": false,
+   "depth": {
+    "need": 24,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     14,
+     21
+    ],
+    "floor10": 10,
+    "floor20": 10,
+    "cushion": -14,
+    "h2h": [
+     1,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  }
+ ],
+ "note": null,
+ "locked": true
+}
