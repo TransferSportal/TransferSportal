@@ -111,6 +111,7 @@ const NAV = [
   ]],
   ['Bankroll', [
     { label: 'Bet tracker', nfl: 'bank', blurb: 'Stake, odds and profit on logged bets.' },
+    { label: "What's working", nfl: 'growth', blurb: 'Which posts reach people and which posted picks pay.' },
     { label: 'My game picks', nfl: 'mine', blurb: 'Saved game picks next to the model.' },
     { label: 'NBA pick record', nba: 'record', blurb: 'Every graded NBA Best 5 pick.' },
   ]],
@@ -120,7 +121,7 @@ const NAV = [
   ]],
 ];
 // Pages that are the same in every sport carry no sport switch or sport label.
-const ANY_SPORT = ['calc', 'bank', 'learn', 'ladder'];
+const ANY_SPORT = ['calc', 'bank', 'learn', 'ladder', 'growth'];
 const navSports = it => ['nfl', 'nba', 'ncaa'].filter(s => it[s]);
 const SHELL_CSS = `
 .tsBar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:#161719;border-bottom:1px solid var(--line)}
