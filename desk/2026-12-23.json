@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-23",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "stat": "reb",
+   "line": 5.5,
+   "price": null,
+   "priced_at": "2026-12-23 21:09 UTC",
+   "break_even": null,
+   "floor_record": "90-31",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -690,
+   "priced_at": "2026-12-23 21:09 UTC",
+   "break_even": 0.873,
+   "floor_record": "90-31",
+   "pays": false,
+   "main_line": 11.5
+  },
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -238,
+   "priced_at": "2026-12-23 21:09 UTC",
+   "break_even": 0.704,
+   "floor_record": "90-31",
+   "pays": true,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3112335",
+   "name": "Nikola Jokic",
+   "stat": "pts",
+   "line": 16.5,
+   "price": null,
+   "priced_at": "2026-12-23 21:09 UTC",
+   "break_even": null,
+   "floor_record": "90-31",
+   "pays": false,
+   "main_line": 23.5,
+   "next_rung": {
+    "line": 17.5,
+    "price": -418
+   }
+  },
+  {
+   "pid": "3992",
+   "name": "James Harden",
+   "stat": "pra",
+   "line": 26.5,
+   "price": null,
+   "priced_at": "2026-12-23 21:09 UTC",
+   "break_even": null,
+   "floor_record": "90-31",
+   "pays": false,
+   "main_line": 30.5,
+   "next_rung": {
+    "line": 29.5,
+    "price": -142
+   }
+  }
+ ]
+}

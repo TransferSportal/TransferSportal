@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-23",
+ "made_at": "2026-12-23 21:09 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5174983",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "pos": "C",
+   "opp": "NO",
+   "home": false,
+   "tip": "2026-12-24T01:00Z",
+   "b2b": true,
+   "stat": "reb",
+   "line": 5.5,
+   "floor": 6,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 8.6,
+   "avg": 7.7,
+   "l5": 7.6,
+   "l10": 9.4,
+   "sd10": 3.9,
+   "z": null,
+   "score": 7.254,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.116,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.035,
+   "teammates_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jaylin Williams",
+    "Cason Wallace"
+   ],
+   "opp_out": [
+    "Zion Williamson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 6,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     16,
+     20
+    ],
+    "floor10": 4,
+    "floor20": 3,
+    "cushion": -2,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "6+ rebounds. Model has him at 8.6 tonight. Cleared 6 in 9 of his last 10 and 16 of his last 20. NO gives up 12 percent more rebounds than average to his position. Teammates out: Chet Holmgren, Ajay Mitchell, Jaylin Williams, Cason Wallace. Back to back, so watch the minutes. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4222252",
+   "name": "Isaiah Hartenstein",
+   "team": "OKC",
+   "pos": "C",
+   "opp": "NO",
+   "home": false,
+   "tip": "2026-12-24T01:00Z",
+   "b2b": true,
+   "stat": "reb",
+   "line": 7.5,
+   "floor": 8,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 10.7,
+   "avg": 9.8,
+   "l5": 11.6,
+   "l10": 11.9,
+   "sd10": 3.2,
+   "z": null,
+   "score": 7.054,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.116,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.035,
+   "teammates_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jaylin Williams",
+    "Cason Wallace"
+   ],
+   "opp_out": [
+    "Zion Williamson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 8,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     20,
+     24
+    ],
+    "floor10": 5,
+    "floor20": 5,
+    "cushion": -3,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "8+ rebounds. Model has him at 10.7 tonight. Cleared 8 in 9 of his last 10 and 18 of his last 20. NO gives up 12 percent more rebounds than average to his position. Teammates out: Chet Holmgren, Ajay Mitchell, Jaylin Williams, Cason Wallace. Back to back, so watch the minutes. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "team": "GS",
+   "pos": "G",
+   "opp": "LAC",
+   "home": false,
+   "tip": "2026-12-24T03:30Z",
+   "b2b": true,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 3.1,
+   "avg": 2.5,
+   "l5": 3.0,
+   "l10": 3.3,
+   "sd10": null,
+   "z": null,
+   "score": 4.019,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.026,
+   "allow_edge": null,
+   "fav": "GS",
+   "blowout": false,
+   "def": 1.008,
+   "teammates_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "Keaton Wagler",
+    "Isaiah Jackson",
+    "Jordan Miller"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     22,
+     26
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     6,
+     7
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.1 tonight. Cleared 2 in 9 of his last 10 and 17 of his last 20. LAC gives up 3 percent more threes than average to his position. Teammates out: Draymond Green, De'Anthony Melton, Moses Moody. Back to back, so watch the minutes. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3112335",
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "pos": "C",
+   "opp": "LAL",
+   "home": false,
+   "tip": "2026-12-24T03:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 16.5,
+   "floor": 17,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "n20": 20,
+   "proj": 23.0,
+   "avg": 24.3,
+   "l5": 21.8,
+   "l10": 22.7,
+   "sd10": 6.2,
+   "z": null,
+   "score": 3.315,
+   "spread": 3.5,
+   "model_margin": null,
+   "matchup": 1.02,
+   "allow_edge": null,
+   "fav": "LAL",
+   "blowout": false,
+   "def": 1.006,
+   "teammates_out": [],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 17,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     25,
+     27
+    ],
+    "floor10": 13,
+    "floor20": 13,
+    "cushion": -4,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "17+ points. Model has him at 23.0 tonight. Cleared 17 in 9 of his last 10 and 19 of his last 20. LAL gives up 2 percent more points than average to his position. Close game, 3.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3992",
+   "name": "James Harden",
+   "team": "CLE",
+   "pos": "G",
+   "opp": "WSH",
+   "home": false,
+   "tip": "2026-12-24T00:00Z",
+   "b2b": false,
+   "stat": "pra",
+   "line": 26.5,
+   "floor": 27,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 33.8,
+   "avg": 32.1,
+   "l5": 32.4,
+   "l10": 30.7,
+   "sd10": 5.1,
+   "z": null,
+   "score": 1.52,
+   "spread": 8.5,
+   "model_margin": null,
+   "matchup": 1.07,
+   "allow_edge": null,
+   "fav": "CLE",
+   "blowout": true,
+   "def": 1.019,
+   "teammates_out": [
+    "Jaylon Tyson"
+   ],
+   "opp_out": [
+    "Justin Champagnie"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 27,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     18,
+     27
+    ],
+    "floor10": 22,
+    "floor20": 14,
+    "cushion": -5,
+    "h2h": [
+     3,
+     4
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "27+ pts+reb+ast. Model has him at 33.8 tonight. Cleared 27 in 8 of his last 10 and 14 of his last 20. WSH gives up 7 percent more pts+reb+ast than average to his position. Teammates out: Jaylon Tyson. Spread is 8.5, so some blowout risk."
+  }
+ ]
+}
