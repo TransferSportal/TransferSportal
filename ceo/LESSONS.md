@@ -1,6 +1,6 @@
 # Lessons (the audit adds to this every night; every job reads it)
 
-- Best 5 posts must show real DraftKings lines and prices, never 'model line'. Drop any pick with no DraftKings market or priced -300 or shorter.
+- Best 5 posts must show real DraftKings lines and prices, never 'model line'. Drop any pick with no DraftKings market or priced -300 or shorter. Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
 - Results posts copy the original wording of each line, for example '15+ points', not a reworded line.
 - Show every miss on results posts, the same as hits.
 - Reel posts: first frame must not be black, thumb_offset 1500.
@@ -9,9 +9,8 @@
 - Ladder: b2b, matchup and spread in the frozen file are hard filters. On Dec 14 the file ranked Towns first against a 0.905 rebounding matchup, with back-to-back players Randle and Durant above him, and a run posted Towns after being told not to.
 - When the owner names exact legs, post exactly those. Rules in the run text are binding.
 - Read dnb_manual.json every run. Devin Booker and Donovan Mitchell are never used.
-- Right before publishing any post, re-read ceo/ORDERS.md and the run text, then drop every named player, team or leg they ban for today.
+- Before any post, read the Today only section of ceo/ORDERS.md. If a line names your job or says no scheduled run posts it, stop and log one line. Check again right before publishing. Re-read the run text at the same time and drop every named player, team or leg either one bans for today.
 - Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
-- Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
 - Find today's Ladder post by ladder_state.json or a 'Rung N' line in the caption, not by a caption starting with 'Rung'. Ticket reels start with 'Day N'.
 - Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess and check the browser starts. A workbench 403 on the first cell is transient, so retry after 45 seconds. A missing browser delayed the Dec 14 Results post.
 - If Weekly: Weather was skipped for a technical reason on Friday, retry it at the 5:40 PM tick. It is still useful until Saturday kickoff. Check the 'Weekly: Weather' dedupe first.
@@ -23,5 +22,6 @@
 - If the browser render fails, do not skip the post: draw the slides with PIL (see the Dec 18 Results post from the owner chat), then post.
 - NFL anytime TD prices from data.json dk_odds must be confirmed against a same-day DraftKings or market source before they go on a Best or TD post; drop the price if it cannot be confirmed.
 - Ladder and cashed reel captions open with the day count and the live streak, such as '3 for 3 so far', and end with 'Riding or fading?'. Never add a new post type.
-- Before any post, read the Today only section of ceo/ORDERS.md. If a line names your job or says no scheduled run posts it, stop and log one line. Check again right before publishing.
 - Before any spread, moneyline or team total is judged or posted, confirm both starting quarterbacks (NFL) or the top two scorers on both teams (NBA) on the same-day report.
+- When Best 5 is skipped, the push must list every priced prop at -300 or longer with an 8 of 10 record, so the owner can pick well before tip.
+- Soft defenses captions name the position in the stat, such as 'most rushing yards to running backs', because nfl_dvp.json ranks yards by position, not team totals.

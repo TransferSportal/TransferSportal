@@ -69,3 +69,9 @@
 2026-12-21 | Ladder | Patrick Mahomes passing yards 180+ (Attempt 4 Rung 1) | posted n/a (+116 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
 2026-12-21 | Ladder | Patrick Mahomes passing TD 1+ (Attempt 4 Rung 1) | posted n/a (+116 combined) | market n/a (NFL, nba_lines.json has no NFL markets) | close n/a
 2026-12-21 | Best | none posted today | n/a | n/a | close n/a
+2026-12-22 | Ladder | none posted today | n/a | n/a | close n/a
+2026-12-22 | Best | Anthony Davis rebounds 10+ | posted -223 | market main line 11.5 at +107, 1:10 PM ET (posted rung 9.5 at -223) | close n/a
+2026-12-22 | Best | Ausar Thompson points 10+ | posted -221 | market main line 11.5 at -112, 1:10 PM ET (posted rung 9.5 at -221) | close n/a
+2026-12-22 | Best | Aday Mara points 10+ | posted -257 | market main line 12.5 at +105, 1:10 PM ET (posted rung 9.5 at -257) | close n/a
+2026-12-22 | Best | Daniss Jenkins threes 2+ | posted -240 | market main line 2.5 at +118, 1:10 PM ET (posted rung 1.5 at -240) | close n/a
+2026-12-22 | Best | Yaxel Lendeborg rebounds 6+ | posted -276 | market main line 6.5 at -143, 1:10 PM ET (posted rung 5.5 at -276) | close n/a

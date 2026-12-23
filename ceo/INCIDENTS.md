@@ -59,3 +59,17 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 26 update and 27. [open] No Best 5 went up on Dec 21 either (audit graded the slot F). The locked card had 0 of 5 valid (Coward 5+ reb -840 and Reid 6+ reb -574 shorter than -300; White 22+ pra, Antetokounmpo 21+ pts and J. Green 12+ pts had no DraftKings rung or line; Coward, Green and Antetokounmpo on back-to-backs) and the research board held 3 props with only 1 postable (Buzelis 2+ threes -210), minimum 3. Not a rule gap, the filters worked. Same root as 15: the Best card locks with model lines. Needs owner: say if a Best 5 is wanted on days fewer than 3 priced picks clear the filters, or pick the card rungs from nba_lines.json at lock time.
 
 22 update: Dec 21 reach was 22 across 2 posts (Attempt 4 Rung 1 reel and the Results carousel) when measured at 9:40 PM, the reel is about 11 hours old. Still needs owner: bio and pins, manual comments, trending sound on the reel.
+
+## 2026-12-22 (improve, 9:40 PM)
+
+28. [open] No Ladder on Dec 22 (audit grade F). Three games, and the hard filters left 3 legs at -106 combined, short of +100 for Attempt 5 Rung 1. The filters worked, so no lesson. Needs owner: on a small slate, set the rung by hand, or say if a first rung slightly under +100 is fine.
+
+29. [closed 2026-12-22: lesson on listing priced props in the skip push] The Best 5 went up at 6:41 PM ET from the owner chat, 2 hours 11 minutes after its slot (audit grade C). The 4:30 PM and 5:40 PM runs skipped with 1 valid card pick and an empty board list. The owner chat then found five props at -300 or longer in the same 1:10 PM prices. Three of the five were from one game, which the scheduled rules do not allow.
+
+30. [closed 2026-12-22: lesson on naming the position] The Soft defenses caption said Dallas allows the most rushing yards per game. The file ranks yards allowed to running backs, not team rushing yards (audit note).
+
+26 and 27 update: a Best 5 did go up on Dec 22, from the owner chat. The card lock still picks rungs with no usable price (1 of 5 valid). Still needs owner.
+
+25 update: results_reel skipped again on Dec 22. Still needs owner: build a silent builder or retire the step.
+
+22 update: Dec 22 reach summed to 38 across 4 posts at 9:45 PM (one account can count on more than one post). Still needs owner: bio and pins, manual comments, trending sound on reels.
