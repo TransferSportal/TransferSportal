@@ -1,28 +1,28 @@
-# Scout, 2026-12-23 (replaced every day)
+# Scout, 2026-12-24 (replaced every day)
 
 ## Today's hooks
-1. 4 for 5 last night. One rebound leg missed.
-2. Needed 10 rebounds. Davis grabbed 16.
-3. All 30 teams play tonight. Pick one.
-4. Back to $10. Day 1 starts again.
-5. Five picks tonight. Which one are you dropping?
+1. 2 for 5 last night. Here's every pick, graded.
+2. Needed 4 rebounds. Camara grabbed 7.
+3. No NBA tonight. One NFL game. Who scores?
+4. Texans at Eagles. Who's in the end zone first?
+5. Five NBA games on Christmas. Which one's yours?
 
-(Hook 4 only fits if a Ladder rung posts today. Hook 5 only fits if a Best 5 posts today.)
+(Hooks 3 and 4 fit the Thursday TD post, HOU at PHI, 8:15 PM ET. Hook 5 fits a Christmas Day post. There are no NBA games on Dec 24.)
 
 ## Formats working today
-- "Hidden gems" carousels: the codybrownpicks Week 16 workload carousel has 912 likes, the best of his three newest posts.
-- Prediction reels that start arguments: his 41 second Week 16 predictions reel has 198 comments on 347 likes.
-- One-line captions on short clips: barstoolgambling's 51 second clip did 210K plays and its 33 second holiday clip did 75K.
+- Question first, blunt answer second: the 28 second vipsportslv reel asking if AI can beat Vegas has 10,040 likes and 362K plays, the best of that account's three.
+- First touchdown scorer reels: the 30 second codybrownpicks Thursday night reel has 78 comments, against 40 and 45 on his two carousels.
+- Countdown clips: barstoolgambling's "No. 9 best cave moment of 2026" has 2,887 likes and 106K plays, the best of its three.
 
 ## Do less of
-- Captions that only list stats. The best posts relative to their own account today open with one short line or a prompt to swipe.
+- Opening with a label like "Best 5 for tonight." None of today's top three posts open with a series name. They open with a question, a pick or a moment.
 
 ## Comment targets (by hand, no follow or promo lines; ages as of 9:45 AM ET)
-1. https://www.instagram.com/p/DhSxvLcJMdQ/ (codybrownpicks, carousel, about 1 hour old): "2 of 3 on straights is a solid night. Which leg killed the flyer?"
-2. https://www.instagram.com/p/DhS2lk_B16T/ (bettingprosnfl, reel, about 10 minutes old): "Bigger question for Michigan now, the next coach or the next quarterback?"
-3. https://www.instagram.com/p/DhRQjR4JEBK/ (codybrownpicks, reel, older, about 15 hours): "Which Week 16 pick are you least sure about? That's usually the one that swings the week."
-4. https://www.instagram.com/p/DhRHej8JIa0/ (codybrownpicks, carousel, older, about 16 hours): "Workload bumps are real in Week 16, but I'd check last week's snaps before tailing any of them."
-5. https://www.instagram.com/p/DhRBwSshVz6/ (barstoolgambling, reel, older, about 17 hours): "Nobody wants to explain a missed leg at Christmas dinner."
+1. https://www.instagram.com/p/DhVYDC9tLIl/ (vipsportslv, reel, about 40 minutes old): "Leagues getting paid by both sides is the real story. Do you think Nevada ever lets Kalshi back in?"
+2. https://www.instagram.com/p/DhT2YmjBqrU/ (codybrownpicks, reel, older, about 15 hours): "First TD is such a coin flip. Would you still play him anytime at a shorter price?"
+3. https://www.instagram.com/p/DhTwm7ZzSGm/ (bettingprosnfl, reel, older, about 16 hours): "Three games on Christmas. Which of the four props do you like most if you could only play one?"
+4. https://www.instagram.com/p/DhToXkTuDJ2/ (barstoolgambling, reel, older, about 17 hours): "Taking the lead with 2 seconds left and still going to overtime is brutal. If that's number 9, what's number 1?"
+5. https://www.instagram.com/p/DhTjm73pNLS/ (codybrownpicks, carousel, older, about 18 hours): "Which of the six factors matters most to you? I'd lean on recent usage over the matchup."
 
 ## Test next
-- On the Friday or Saturday NFL post, open the caption with a "swipe for the hidden ones" line, as the 912 like workload carousel does.
+- Open the next TD caption with a question fans answer in the comments, such as "Who scores first tonight?", then list the picks.
