@@ -11,7 +11,7 @@ import sys, json, os, io, base64, subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 SPEC, OUT, FF = sys.argv[1:4]
 PREVIEW = '--preview' in sys.argv
-sp = json.load(open(SPEC)); legs = sp['legs'][:6]
+sp = json.load(open(SPEC)); legs = sp['legs'][:8]
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS = 1080, 1920, 30
 GREEN, INK, CARD, ROW, MUTE = (43, 224, 138), (8, 10, 9), (20, 24, 22), (30, 36, 33), (150, 170, 160)
@@ -36,9 +36,10 @@ def head(key, size):
     bg = Image.new('RGBA', (size, size), (16, 60, 40, 255)); bg.alpha_composite(im)
     m = Image.new('L', (size, size), 0); ImageDraw.Draw(m).ellipse([0, 0, size - 1, size - 1], fill=255); bg.putalpha(m); return bg
 # ---- the ticket card, drawn once ----
-RH = 232 if len(legs) <= 3 else (190 if len(legs) <= 5 else 142)
+RH = 232 if len(legs) <= 3 else (190 if len(legs) <= 5 else (142 if len(legs) == 6 else 100))
+TIGHT = len(legs) > 6
 LADDER = bool(sp.get('stake'))
-CW, HEADH = 980, (330 if LADDER else 160)
+CW, HEADH = 980, ((290 if TIGHT else 330) if LADDER else 160)
 CH = HEADH + RH * len(legs) + 40
 card = Image.new('RGB', (CW, CH), CARD); d = ImageDraw.Draw(card)
 d.rounded_rectangle([40, 40, 116, 116], 18, fill=GREEN); d.text((53, 52), 'TS', font=F(40), fill=(6, 20, 14))
@@ -53,6 +54,18 @@ BLOCKS = []
 for i, lg in enumerate(legs):
     y = HEADH + i * RH; BLOCKS.append((y - 6, y + RH - 14))
     d.rounded_rectangle([24, y, CW - 24, y + RH - 20], 30, fill=ROW)
+    if TIGHT:
+        hs = 64; hd = head(lg.get('img'), hs)
+        if hd: card.paste(hd, (44, y + 8), hd)
+        tx = 128; pw = d.textlength(lg.get('price', ''), font=F(36)); fs = 36
+        while d.textlength(lg['name'], font=F(fs)) > CW - tx - pw - 90 and fs > 24: fs -= 2
+        d.text((tx, y + 1), lg['name'], font=F(fs), fill=(255, 255, 255))
+        d.text((tx, y + 41), lg['pick'], font=F(27), fill=GREEN)
+        sub = '  ·  '.join(v for v in [lg.get('game'), lg.get('time')] if v); sx = tx + d.textlength(lg['pick'], font=F(27)) + 24
+        if sub: d.text((sx, y + 45), sub, font=F(23), fill=MUTE)
+        if lg.get('price'): d.text((CW - 52 - pw, y + 14), lg['price'], font=F(36), fill=(225, 235, 230))
+        assert sx + d.textlength(sub, font=F(23)) < CW - 60 - pw, 'row too wide: ' + lg['name']
+        continue
     hs = RH - 76; hd = head(lg.get('img'), hs)
     if hd: card.paste(hd, (48, y + 28), hd)
     else:
@@ -71,7 +84,7 @@ bg = Image.new('RGB', (W, H), INK); g = Image.new('L', (W, H), 0); dg = ImageDra
 dg.ellipse([-300, -500, 1380, 700], fill=70); dg.ellipse([200, 1500, 1500, 2500], fill=45)
 bg = Image.composite(Image.new('RGB', (W, H), (20, 120, 74)), bg, g.filter(ImageFilter.GaussianBlur(220)))
 n = len(legs); T0 = 2.4; PER = float(sp.get('per') or (1.35 if n <= 3 else 1.05)); T1 = T0 + PER * n; DUR = round(T1 + 2.3, 1)
-CY = 460 + CH // 2 if 460 + CH < 1560 else (460 + 1560) // 2
+CY = 460 + CH // 2 if TIGHT or 460 + CH < 1560 else (460 + 1560) // 2
 def tc(d, txt, f, y, fill): d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=fill)
 def frame(t):
     im = bg.copy(); d = ImageDraw.Draw(im)
