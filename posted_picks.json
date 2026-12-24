@@ -40,7 +40,12 @@
 ["2026-12-22", "A. Thompson 10+ points", -221, "hit"],
 ["2026-12-22", "Mara 10+ points", -257, "hit"],
 ["2026-12-22", "Jenkins 2+ threes", -240, "hit"],
-["2026-12-22", "Lendeborg 6+ rebounds", -276, "miss"]],
+["2026-12-22", "Lendeborg 6+ rebounds", -276, "miss"],
+["2026-12-23", "Kessler 10+ rebounds", -249, "miss"],
+["2026-12-23", "Camara 4+ rebounds", -237, "hit"],
+["2026-12-23", "Harden 4+ rebounds", -219, "miss"],
+["2026-12-23", "Adebayo 18+ points", -211, "miss"],
+["2026-12-23", "Reid 8+ rebounds", -164, "hit"]],
 "ladder":[
 [1, 1, "cashed"],
 [1, 2, "cashed"],
