@@ -1,31 +1,31 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-24",
  "posted": true,
  "rung": 1,
- "attempt": 4,
+ "attempt": 5,
  "sport": "NFL",
  "legs": [
-  "Kenneth Walker III anytime TD",
-  "Patrick Mahomes 180+ passing yards",
-  "Patrick Mahomes 1+ passing TD"
+  "Texans moneyline",
+  "Eagles team total under 18.5",
+  "C.J. Stroud 1+ passing TD",
+  "Nico Collins or Woody Marks to score a TD"
  ],
- "combined": "+116",
- "permalink": "https://www.instagram.com/reel/DhNyY-AMuek/",
- "media_id": "18137329918806602",
- "posted_at": "10:21 AM ET Dec 21, posted from the owner chat",
- "note": "Attempt 4, Day 1. The owner's placed ticket: +116, $9.71 wagered, pays $20.97. One game, NE at KC, Monday 8:15 PM ET. Full-game legs. Scheduled runs post no Ladder and no ticket reel today.",
+ "combined": "+158",
+ "permalink": "https://www.instagram.com/reel/DhWUg5nCahZ/",
+ "media_id": "18144667144650006",
+ "posted_at": "2026-12-24T22:53:37+0000 from the owner chat",
+ "note": "Attempt 5, Day 1. The owner's placed ticket: +158, $9.71 wagered, pays $25.05. One game, HOU at PHI, 8:15 PM ET. Grade from the final: Houston wins, Eagles score 18 or fewer, Stroud 1+ passing TD, and Collins or Marks scores a rushing or receiving TD. Scheduled runs post no Ladder and no ticket reel today.",
  "skipped": false,
- "result": "lost",
- "graded": "ESPN final box score, NE at KC: Walker 2 rushing TDs (hit), Mahomes 109 passing yards (miss, needed 180), Mahomes 0 passing TDs (miss, needed 1). Attempt 4 ended 0 for 1.",
+ "result": "pending",
  "day_count": 1,
  "stake": "$10",
  "pays": "$20",
  "previous": {
-  "rung": 4,
-  "attempt": 3,
-  "date": "2026-12-20",
+  "rung": 1,
+  "attempt": 4,
+  "date": "2026-12-21",
   "result": "lost",
-  "permalink": "https://www.instagram.com/reel/DhMA3PUzswC/",
-  "graded": "First-quarter points, ESPN plays: McCain 11 (hit), Castle 2 (hit), Bailey 3 (hit), De'Andre Hunter 0 (miss). Attempt 3 ended 3 for 4."
+  "permalink": "https://www.instagram.com/reel/DhNyY-AMuek/",
+  "graded": "ESPN final box score, NE at KC: Walker 2 rushing TDs (hit), Mahomes 109 passing yards (miss, needed 180), Mahomes 0 passing TDs (miss, needed 1). Attempt 4 ended 0 for 1."
  }
 }

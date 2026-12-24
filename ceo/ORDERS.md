@@ -18,8 +18,7 @@ These come straight from the owner, through his one chat. They override every pl
 13. CASHED REEL (owner, Dec 20: he likes "a same-night 'cashed' reel when a rung hits" and "trending audio on reels, by hand"). The night a Ladder rung cashes, post one short 'cashed' reel (ceo/jobs/cashed.md). Only after every leg is graded a hit from final box scores. A rung that lost gets no reel that night; the loss shows in the next Results post as always. This does not count as a second Ladder. Every reel stays silent and the owner adds a trending sound by hand, so every reel push must carry the link.
 
 ## Today only
-- 2026-12-21: Attempt 3 ended on Dec 20. Rung 4 missed on one leg (De'Andre Hunter 0 first-quarter points; McCain 11, Castle 2, Bailey 3 hit). Attempt 4 starts at $10.
-- 2026-12-21, 10:21 AM ET: The owner sent his placed ticket. Attempt 4, Day 1, Rung 1, $10 to $20 is POSTED at +116: Kenneth Walker III anytime TD, Patrick Mahomes 180+ passing yards, Patrick Mahomes 1+ passing TD (NE at KC, 8:15 PM ET). Reel: https://www.instagram.com/reel/DhNyY-AMuek/ . The 1:30 PM Ladder run and the 1:50 PM ticket reel run must NOT build or post today. Post nothing, log one line, and stop. Everything else runs as normal. The cashed job may run as normal.
+- 2026-12-24: The owner sent his placed ticket and said "Ladder". Attempt 5, Day 1, Rung 1, $10 to $20 is POSTED at +158: Texans moneyline, Eagles team total under 18.5, C.J. Stroud 1+ passing TD, Nico Collins or Woody Marks to score a TD (HOU at PHI, 8:15 PM ET). Reel: https://www.instagram.com/reel/DhWUg5nCahZ/ . No scheduled run posts a Ladder or ticket reel for Dec 24. The cashed job may run as normal.
 
 ## How this file changes
 Only the assistant in the owner's chat edits this file, and only with the owner's words. Scheduled runs never edit it. 'Today only' lines are removed the next day.
