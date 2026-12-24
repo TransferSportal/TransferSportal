@@ -75,3 +75,9 @@
 2026-12-22 | Best | Aday Mara points 10+ | posted -257 | market main line 12.5 at +105, 1:10 PM ET (posted rung 9.5 at -257) | close n/a
 2026-12-22 | Best | Daniss Jenkins threes 2+ | posted -240 | market main line 2.5 at +118, 1:10 PM ET (posted rung 1.5 at -240) | close n/a
 2026-12-22 | Best | Yaxel Lendeborg rebounds 6+ | posted -276 | market main line 6.5 at -143, 1:10 PM ET (posted rung 5.5 at -276) | close n/a
+2026-12-23 | Ladder | none posted today | n/a | n/a | close n/a
+2026-12-23 | Best | Walker Kessler rebounds 10+ | posted -249 | market main line 11.5 at -106, 1:04 PM ET (posted rung 9.5 at -249) | close n/a
+2026-12-23 | Best | Toumani Camara rebounds 4+ | posted -237 | market main line 4.5 at -115, 1:04 PM ET (posted rung 3.5 at -237) | close n/a
+2026-12-23 | Best | James Harden rebounds 4+ | posted -219 | market main line 4.5 at +102, 1:04 PM ET (posted rung 3.5 at -219) | close n/a
+2026-12-23 | Best | Bam Adebayo points 18+ | posted -211 | market main line 20.5 at -106, 1:04 PM ET (posted rung 17.5 at -211) | close n/a
+2026-12-23 | Best | Naz Reid rebounds 8+ | posted -164 | market main line 8.5 at +100, 1:04 PM ET (posted rung 7.5 at -164) | close n/a

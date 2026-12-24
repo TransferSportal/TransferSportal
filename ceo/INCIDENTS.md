@@ -73,3 +73,15 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 25 update: results_reel skipped again on Dec 22. Still needs owner: build a silent builder or retire the step.
 
 22 update: Dec 22 reach summed to 38 across 4 posts at 9:41 PM (one account can count on more than one post). Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-23 (improve, 9:40 PM)
+
+28 update: no Ladder on Dec 23 either (audit grade F, second day in a row), this time on a 15 game slate. The board held two Ladder legs (Tatum 6+ reb -411, Harden 25+ pra -415), about -184 combined, short of +100 for Attempt 5 Rung 1. The filters worked, so no lesson. It is not only a small slate problem. Needs owner: set the rung by hand, or change the leg filters or the +100 floor.
+
+31. [closed 2026-12-23: lesson on not committing to main while daily.yml runs] The daily.yml run started at 18:16 UTC failed on git push at 18:19 UTC because the line desk committed its log line at 18:17 UTC while it was running. The Ladder pool was late and the injury refresh was lost until a later run. The pool was on main by the 2:40 PM tick, so no post was lost.
+
+26 and 27 update: a Best 5 went up on Dec 23 at 5:50 PM ET from the owner chat, 1 hour 20 minutes after its slot (audit grade C). The 4:30 PM run skipped with 0 of 5 locked card picks postable and the 5:40 PM board had 0 postable. The owner chat found five props at -249 or longer in the same 1:04 PM price file. The playbook only allows picks from the board, so a scheduled run may not do that on its own. Needs owner: say if scheduled runs may search the full price file when the board has fewer than 3, or fix the card rung pick at lock time (incident 15).
+
+25 update: results_reel skipped again on Dec 23. Still needs owner: build a silent builder or retire the step.
+
+22 update: Dec 23 reach summed to 16 across 2 posts (43 views) at about 9:45 PM, the Best 5 reel is about 4 hours old. Still needs owner: bio and pins, manual comments, trending sound on reels.
