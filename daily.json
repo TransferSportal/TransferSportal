@@ -191,8 +191,8 @@
    {
     "player": "Jeremiyah Love",
     "team": "ARI",
-    "status": "Questionable",
-    "note": "Right high ankle sprain. Activated from IR Thursday and limited both days. No final game status yet. DK Network Dec 25"
+    "status": "Probable",
+    "note": "Right high ankle sprain. LaFleur said he will play Sunday with his reps monitored. NFL.com Dec 25, 3:53 PM ET"
    },
    {
     "player": "Gardner Minshew",
@@ -299,20 +299,20 @@
    {
     "player": "Bijan Robinson",
     "team": "ATL",
-    "status": "Questionable",
-    "note": "Knee, did not practice Wednesday or Thursday. Improving and could still play Sunday. Brian Robinson Jr. is next up. DK Network Dec 25"
+    "status": "Out",
+    "note": "Knee. Ruled out for Sunday. Brian Robinson Jr. is next up. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Drake London",
     "team": "ATL",
-    "status": "Questionable",
-    "note": "Concussion protocol, limited Wednesday and Thursday. Still needs a full practice and clearance. Falcons report Dec 24"
+    "status": "Out",
+    "note": "Concussion. Ruled out for Sunday. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Bucky Irving",
     "team": "TB",
-    "status": "Doubtful",
-    "note": "Ankle and personal, did not practice Wednesday or Thursday. ESPN lists him Doubtful. Sean Tucker is next up. ESPN Dec 24"
+    "status": "Out",
+    "note": "Ankle and personal. Ruled out for Sunday. Sean Tucker is next up. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Amon-Ra St. Brown",
@@ -329,20 +329,14 @@
    {
     "player": "Kedon Slovis",
     "team": "ARI",
-    "status": "Questionable",
-    "note": "Abdomen, did not practice Thursday and will not start. Carson Beck starts. DK Network Dec 25"
+    "status": "Out",
+    "note": "Abdomen. Ruled out for Sunday. Carson Beck starts. DK Network Dec 25"
    },
    {
     "player": "Darren Waller",
     "team": "CAR",
-    "status": "Questionable",
-    "note": "Knee, did not practice Wednesday or Thursday after missing Week 15. DK Network Dec 25"
-   },
-   {
-    "player": "Quinshon Judkins",
-    "team": "CLE",
-    "status": "Questionable",
-    "note": "Concussion, full practice Wednesday and Thursday. Monken is hopeful he returns Sunday. DK Network Dec 25"
+    "status": "Doubtful",
+    "note": "Knee. Final status is Doubtful for Sunday. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Tre Harris",
@@ -371,8 +365,8 @@
    {
     "player": "Carnell Tate",
     "team": "TEN",
-    "status": "Questionable",
-    "note": "Low ankle sprain, did not practice Wednesday or Thursday. Saleh called him a little bit iffy. DK Network Dec 25"
+    "status": "Out",
+    "note": "Low ankle sprain. Ruled out for Sunday. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Mike Evans",
@@ -432,7 +426,7 @@
     "player": "Jalen Coker",
     "team": "CAR",
     "status": "Questionable",
-    "note": "Quadriceps, new on the report Thursday and did not practice. DK Network Dec 25"
+    "note": "Quadriceps. Final status is Questionable for Sunday. NFL.com Dec 25, 3:50 PM ET"
    },
    {
     "player": "Travis Hunter",
@@ -451,9 +445,21 @@
     "team": "SEA",
     "status": "Questionable",
     "note": "Ribs, limited Thursday. Final status is Questionable for Friday. NFL.com final report Dec 24"
+   },
+   {
+    "player": "Skyler Bell",
+    "team": "BUF",
+    "status": "Out",
+    "note": "Inactive Friday. NFL.com inactives Dec 25"
+   },
+   {
+    "player": "Dallen Bentley",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Inactive Friday. NFL.com inactives Dec 25"
    }
   ],
-  "notes": "Dropped today: Rhamondre Stevenson, because the official Thursday report lists him limited, not absent. Tank Dell, Marlin Klein, Will Shipley and Darius Cooper came off because Texans at Eagles is over. Bhayshul Tuten (ankle, foot) and Kyle Pitts (foot) were limited Wednesday and Thursday with no team doubt, so they are not flagged. Sunday teams issue final game statuses this afternoon."
+  "notes": "4 PM update. Quinshon Judkins came off: two full practices and not on the Browns final status list. Jeremiyah Love moved to Probable because his coach said he will play. Kyle Monangai (knee) was ruled out during the Bears game Friday, so he is not flagged for a game he started. Rhamondre Stevenson, Bhayshul Tuten and Kyle Pitts are not flagged: no team doubt reported. No final statuses found yet for LAC, MIA, NE, NYJ, SF, KC, JAX, DAL, LV, PIT and NO, so their tags rest on Thursday practice reports."
  },
  "nba": {
   "flags": [
@@ -461,201 +467,165 @@
     "player": "Amari Williams",
     "team": "BOS",
     "status": "Out",
-    "note": "Wisdom teeth. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Adem Bona",
-    "team": "PHI",
-    "status": "Probable",
-    "note": "Right hamstring. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Wisdom teeth. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Joel Embiid",
     "team": "PHI",
     "status": "Out",
-    "note": "Left ankle sprain and bone bruise. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left ankle sprain and bone bruise. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Ariel Hukporti",
     "team": "PHI",
     "status": "Out",
-    "note": "Right Achilles, season. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right Achilles, season. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "LeBron James",
     "team": "PHI",
     "status": "Probable",
-    "note": "Low back and sciatica management. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Low back and sciatica management. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Luka Doncic",
     "team": "LAL",
     "status": "Out",
-    "note": "Right quad contusion. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right quad contusion. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Chet Holmgren",
     "team": "OKC",
     "status": "Out",
-    "note": "Right knee. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right knee. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Ajay Mitchell",
     "team": "OKC",
     "status": "Out",
-    "note": "Left knee, torn ACL and MCL. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left knee, torn ACL and MCL. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Thomas Sorber",
     "team": "OKC",
     "status": "Out",
-    "note": "Right knee surgery. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right knee surgery. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Cason Wallace",
     "team": "OKC",
     "status": "Out",
-    "note": "Left shoulder surgery. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left shoulder surgery. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Jalen Williams",
     "team": "OKC",
     "status": "Out",
-    "note": "Left ankle surgery. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left ankle surgery. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "note": "Illness. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Illness. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Joan Beringer",
     "team": "MIN",
     "status": "Out",
-    "note": "Left knee sprain. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left knee sprain. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Donte DiVincenzo",
     "team": "MIN",
     "status": "Questionable",
-    "note": "Right Achilles repair. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right Achilles repair. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Anthony Edwards",
     "team": "MIN",
     "status": "Out",
-    "note": "Right knee arthroscopy. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right knee arthroscopy. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Bones Hyland",
     "team": "MIN",
     "status": "Out",
-    "note": "Right ankle sprain. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right ankle sprain. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Jonathan Kuminga",
     "team": "MIN",
-    "status": "Questionable",
-    "note": "Right foot and heel management. NBA official report Dec 25, 1:00 PM ET"
+    "status": "Out",
+    "note": "Right foot and heel management, downgraded from Questionable. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Terrence Shannon Jr.",
     "team": "MIN",
     "status": "Out",
-    "note": "Left wrist contusion. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left wrist contusion. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Trevon Brazile",
     "team": "DEN",
     "status": "Out",
-    "note": "Right thumb sprain. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right thumb sprain. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "DeMar DeRozan",
     "team": "DEN",
     "status": "Out",
-    "note": "Personal reasons. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Personal reasons. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Spencer Jones",
     "team": "DEN",
     "status": "Out",
-    "note": "Left thumb sprain. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left thumb sprain. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Jimmy Butler III",
     "team": "GS",
     "status": "Out",
-    "note": "Right ACL repair. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right ACL repair. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Stephen Curry",
     "team": "GS",
     "status": "Questionable",
-    "note": "Right elbow management. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Right elbow management. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Draymond Green",
     "team": "GS",
     "status": "Probable",
-    "note": "Left abdominal management. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left abdominal management. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "De'Anthony Melton",
     "team": "GS",
     "status": "Out",
-    "note": "Left knee. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left knee. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Moses Moody",
     "team": "GS",
     "status": "Out",
-    "note": "Left patellar tendon repair. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Left patellar tendon repair. NBA official report Dec 25, 4:00 PM ET"
    },
    {
     "player": "Kristaps Porzingis",
     "team": "GS",
     "status": "Out",
-    "note": "Not with team. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Not with team. NBA official report Dec 25, 4:00 PM ET"
    },
    {
-    "player": "De'Aaron Fox",
-    "team": "SA",
+    "player": "Rui Hachimura",
+    "team": "DEN",
     "status": "Out",
-    "note": "Right hamstring strain. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Keldon Johnson",
-    "team": "SA",
-    "status": "Out",
-    "note": "Right hamstring strain. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Jayden Quaintance",
-    "team": "SA",
-    "status": "Out",
-    "note": "Right knee surgery. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Mohamed Diawara",
-    "team": "NY",
-    "status": "Out",
-    "note": "Left calf strain. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Miles McBride",
-    "team": "NY",
-    "status": "Out",
-    "note": "Groin, athletic pubalgia. NBA official report Dec 25, 1:00 PM ET"
-   },
-   {
-    "player": "Landry Shamet",
-    "team": "NY",
-    "status": "Out",
-    "note": "Right calf strain. NBA official report Dec 25, 1:00 PM ET"
+    "note": "Illness. NBA official report Dec 25, 4:00 PM ET"
    }
   ],
-  "notes": "Five games today: SA at NY at noon ET (already tipped), MIA at BOS 2:30 PM, PHI at LAL 5 PM, OKC at MIN 8 PM, DEN at GS 10:30 PM. Statuses are from the 1:00 PM ET official report. Andrew Wiggins is Available for Miami. Jordan Clarkson was upgraded to Available for New York."
+  "notes": "Games still to tip at 4 PM ET: PHI at LAL 5 PM, OKC at MIN 8 PM, DEN at GS 10:30 PM. MIA at BOS tipped at 2:30 PM and SA at NY is over, so the Spurs and Knicks flags came off. Statuses are from the 4:00 PM ET official report. Adem Bona, Quentin Grimes and Adou Thiero are Available. Curry and DiVincenzo are still Questionable."
  }
 }
