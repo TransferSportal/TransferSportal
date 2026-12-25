@@ -17,7 +17,7 @@ The one list of open work. The CEO is the lead agent and is the only job that ed
 ## Open
 | # | Added | From | Owner of the job | What | Status |
 |---|---|---|---|---|---|
-| 1 | Dec 25 | owner chat | lines | DraftKings price feed failed all day Dec 24. Check it at the next run and say if it is back. | open. NBA prices are back (Dec 25, 18:04 UTC, 51 players). NFL touchdown prices still fail (18:07 UTC build), last good pull Dec 21 |
+| 1 | Dec 25 | owner chat | lines | DraftKings price feed failed all day Dec 24. Check it at the next run and say if it is back. | open. NBA prices are back (Dec 25, 18:04 UTC, 51 players). NFL touchdown prices still fail (21:07 UTC build: OddsPapi RuntimeError, no backup feed key set), last good pull Dec 21. Needs the owner |
 | 3 | Dec 25 | owner chat | nfl_results | Grade the four Dec 24 Thursday TD names: Collins no, DeVonta Smith no, Marks no, Harrison Jr. yes. | open, due Monday Dec 28. CEO confirmed all four on the ESPN final box score |
 | 4 | Dec 25 | owner chat | every job | Luka Doncic is OUT today (ESPN). Do not name him on a new post. | open until midnight ET. Also Out on the NBA official report, 9:00 AM ET |
 | 5 | Dec 25 | owner chat | owner | Decide if the CEO runs every posting job itself and the duplicate separate tasks turn off. | waiting on owner |
