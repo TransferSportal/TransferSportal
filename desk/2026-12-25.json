@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-25",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -840,
+   "priced_at": "2026-12-25 21:09 UTC",
+   "break_even": 0.894,
+   "floor_record": "94-32",
+   "pays": false,
+   "main_line": 11.5
+  },
+  {
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -630,
+   "priced_at": "2026-12-25 21:09 UTC",
+   "break_even": 0.863,
+   "floor_record": "94-32",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -299,
+   "priced_at": "2026-12-25 21:09 UTC",
+   "break_even": 0.749,
+   "floor_record": "94-32",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3112335",
+   "name": "Nikola Jokic",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -468,
+   "priced_at": "2026-12-25 21:09 UTC",
+   "break_even": 0.824,
+   "floor_record": "94-32",
+   "pays": false,
+   "main_line": 24.5
+  },
+  {
+   "pid": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "stat": "pts",
+   "line": 22.5,
+   "price": null,
+   "priced_at": "2026-12-25 21:09 UTC",
+   "break_even": null,
+   "floor_record": "94-32",
+   "pays": false,
+   "main_line": 31.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -506
+   }
+  }
+ ]
+}

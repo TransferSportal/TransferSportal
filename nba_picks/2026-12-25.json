@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-25",
+ "made_at": "2026-12-25 21:09 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4433136",
+   "name": "Walker Kessler",
+   "team": "LAL",
+   "pos": "C",
+   "opp": "PHI",
+   "home": true,
+   "tip": "2026-12-25T22:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 7.5,
+   "floor": 8,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 11.4,
+   "avg": 11.1,
+   "l5": 11.4,
+   "l10": 11.2,
+   "sd10": 4.0,
+   "z": null,
+   "score": 3.929,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.031,
+   "allow_edge": null,
+   "fav": "LAL",
+   "blowout": false,
+   "def": 1.009,
+   "teammates_out": [
+    "Luka Doncic"
+   ],
+   "opp_out": [
+    "Joel Embiid"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 8,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     19,
+     20
+    ],
+    "full_season": [
+     26,
+     28
+    ],
+    "floor10": 8,
+    "floor20": 7,
+    "cushion": 0,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "8+ rebounds. Model has him at 11.4 tonight. Cleared 8 in 9 of his last 10 and 18 of his last 20. PHI gives up 3 percent more rebounds than average to his position. Teammates out: Luka Doncic. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5175737",
+   "name": "Yaxel Lendeborg",
+   "team": "GS",
+   "pos": "F",
+   "opp": "DEN",
+   "home": true,
+   "tip": "2026-12-26T03:30Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 7.3,
+   "avg": 7.2,
+   "l5": 5.4,
+   "l10": 6.8,
+   "sd10": 2.5,
+   "z": null,
+   "score": 3.91,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.033,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": false,
+   "def": 1.01,
+   "teammates_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "DeMar DeRozan",
+    "Rui Hachimura"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     24,
+     28
+    ],
+    "floor10": 2,
+    "floor20": 2,
+    "cushion": -3,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 7.3 tonight. Cleared 5 in 8 of his last 10 and 18 of his last 20. DEN gives up 3 percent more rebounds than average to his position. Teammates out: Draymond Green, De'Anthony Melton, Moses Moody. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "team": "GS",
+   "pos": "G",
+   "opp": "DEN",
+   "home": true,
+   "tip": "2026-12-26T03:30Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 3.4,
+   "avg": 2.5,
+   "l5": 3.8,
+   "l10": 3.3,
+   "sd10": null,
+   "z": null,
+   "score": 2.721,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.985,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": false,
+   "def": 0.996,
+   "teammates_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "DeMar DeRozan",
+    "Rui Hachimura"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     22,
+     26
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "2+ threes. Model has him at 3.4 tonight. Cleared 2 in 9 of his last 10 and 17 of his last 20. DEN gives up 2 percent less threes than average to his position. Teammates out: Draymond Green, De'Anthony Melton, Moses Moody. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3112335",
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "pos": "C",
+   "opp": "GS",
+   "home": false,
+   "tip": "2026-12-26T03:30Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 17.5,
+   "floor": 18,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 23.9,
+   "avg": 24.3,
+   "l5": 20.8,
+   "l10": 21.7,
+   "sd10": 6.8,
+   "z": null,
+   "score": 0.851,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.968,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": false,
+   "def": 0.99,
+   "teammates_out": [
+    "DeMar DeRozan",
+    "Rui Hachimura"
+   ],
+   "opp_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 18,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     24,
+     28
+    ],
+    "floor10": 13,
+    "floor20": 13,
+    "cushion": -5,
+    "h2h": [
+     6,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "18+ points. Model has him at 23.9 tonight. Cleared 18 in 8 of his last 10 and 17 of his last 20. GS gives up 3 percent less points than average to his position. Teammates out: DeMar DeRozan, Rui Hachimura. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "pos": "G",
+   "opp": "MIN",
+   "home": false,
+   "tip": "2026-12-26T01:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 22.5,
+   "floor": 23,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 31.4,
+   "avg": 30.3,
+   "l5": 26.4,
+   "l10": 27.6,
+   "sd10": 5.3,
+   "z": null,
+   "score": 0.305,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.95,
+   "allow_edge": null,
+   "fav": "MIN",
+   "blowout": false,
+   "def": 0.985,
+   "teammates_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Jaylin Williams",
+    "Cason Wallace"
+   ],
+   "opp_out": [
+    "Anthony Edwards",
+    "Jonathan Kuminga",
+    "Terrence Shannon Jr.",
+    "Donte DiVincenzo",
+    "Bones Hyland"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 23,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     25,
+     29
+    ],
+    "floor10": 20,
+    "floor20": 20,
+    "cushion": -3,
+    "h2h": [
+     4,
+     5
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "23+ points. Model has him at 31.4 tonight. Cleared 23 in 8 of his last 10 and 18 of his last 20. MIN gives up 5 percent less points than average to his position. Teammates out: Chet Holmgren, Ajay Mitchell, Jaylin Williams, Cason Wallace. Close game, 4.5 points either way, so he should play to the end."
+  }
+ ]
+}
