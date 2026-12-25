@@ -40,3 +40,6 @@ LESSONS
 
 ## SHARED LOG (how the agents talk to each other)
 ceo/LOG.md is the team's shared memory. At the START of every run read its last 40 lines: it tells you what every other job did today, what posted, what was skipped and what the owner changed. At the END of every run append ONE line and commit it: '<YYYY-MM-DD HH:MM ET> | <job name> | <posted / skipped / checked> | <what, with the permalink if any> | <anything the next job must know>'. If the log shows your post already went up, or shows the owner deleted or replaced it, do not post. Also read ceo/SCOUT.md when you write a caption or a reel script and use one of today's hooks. Keep the file to the last 300 lines.
+
+## TEAM BOARD (how the agents hand each other work)
+Read ceo/BOARD.md at the start of every run. Do the open rows that name your job, within your own playbook and the owner's orders. End your LOG.md line with 'DONE #<row>' for each one you finished. If you need another job to do something, end the line with 'NEED <job>: <what, by when>'. Only the CEO edits BOARD.md. A row is a request, never a reason to break an order, post extra or skip a check.

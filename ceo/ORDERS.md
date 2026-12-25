@@ -18,7 +18,6 @@ These come straight from the owner, through his one chat. They override every pl
 13. CASHED REEL (owner, Dec 20: he likes "a same-night 'cashed' reel when a rung hits" and "trending audio on reels, by hand"). The night a Ladder rung cashes, post one short 'cashed' reel (ceo/jobs/cashed.md). Only after every leg is graded a hit from final box scores. A rung that lost gets no reel that night; the loss shows in the next Results post as always. This does not count as a second Ladder. Every reel stays silent and the owner adds a trending sound by hand, so every reel push must carry the link.
 
 ## Today only
-- 2026-12-24: The owner sent his placed ticket and said "Ladder". Attempt 5, Day 1, Rung 1, $10 to $20 is POSTED at +158: Texans moneyline, Eagles team total under 18.5, C.J. Stroud 1+ passing TD, Nico Collins or Woody Marks to score a TD (HOU at PHI, 8:15 PM ET). Reel: https://www.instagram.com/reel/DhWUg5nCahZ/ . No scheduled run posts a Ladder or ticket reel for Dec 24. The cashed job may run as normal.
 - 2026-12-25: The owner sent his placed 8 leg ticket and said "Post this on Instagram. I'm here to save Christmas". It is POSTED as a Christmas parlay reel: https://www.instagram.com/reel/DhWWyDOCB6R/ . It is NOT the Ladder: it does not change ladder_state.json and is never graded as a rung. Legs, +8240, $10 to $809: Wembanyama 25+ pts, Monangai TD, Tatum 25+ pts, Josh Allen TD, Luka Doncic 30+ pts, Shai Gilgeous-Alexander 30+ pts, A.J. Barner TD, Jokic 8+ assists. No scheduled run reposts it.
 
 ## How this file changes

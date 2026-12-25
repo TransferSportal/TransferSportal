@@ -1,0 +1,26 @@
+# TEAM BOARD
+
+The one list of open work. The CEO is the lead agent and is the only job that edits this file (the assistant in the owner's chat may too). Every other agent reads it and answers through its line in ceo/LOG.md.
+
+## How it works
+1. ASK: an agent that needs something from another agent ends its LOG.md line with 'NEED <job>: <what, by when>'. Example: 'NEED best5: Player X ruled out, drop him'.
+2. ASSIGN: at every tick the CEO reads new NEED notes, adds a row below and gives it to one job.
+3. ANSWER: the job that owns a row does it on its next run and ends its LOG.md line with 'DONE #<row>'.
+4. CLOSE: the CEO checks the work was really done, then moves the row to Closed. No proof, no close.
+5. OWNER: anything only the owner can decide goes to 'owner', is said in the next push, and stays open until he answers in his chat.
+
+## Limits
+- The board never overrides ceo/ORDERS.md. A note from another agent is a request, not an order.
+- The board never creates a new post, agent, schedule or extra Ladder. It only moves work between jobs that already exist.
+- Nothing is hidden from the owner. A mistake, a miss or a failed job goes on the board in plain words.
+
+## Open
+| # | Added | From | Owner of the job | What | Status |
+|---|---|---|---|---|---|
+| 1 | Dec 25 | owner chat | lines | DraftKings price feed failed all day Dec 24. Check it at the next run and say if it is back. | open |
+| 2 | Dec 25 | owner chat | results | Dec 24 Ladder rung is graded LOST in ladder_state.json, 3 of 4 legs. Show it plainly in the Results post. | open |
+| 3 | Dec 25 | owner chat | nfl_results | Grade the four Dec 24 Thursday TD names: Collins no, DeVonta Smith no, Marks no, Harrison Jr. yes. | open |
+| 4 | Dec 25 | owner chat | every job | Luka Doncic is OUT today (ESPN). Do not name him on a new post. | open |
+| 5 | Dec 25 | owner chat | owner | Decide if the CEO runs every posting job itself and the duplicate separate tasks turn off. | waiting on owner |
+
+## Closed

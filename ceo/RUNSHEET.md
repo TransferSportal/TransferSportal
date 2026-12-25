@@ -4,6 +4,8 @@ One scheduled task (the CEO) wakes five times a day at :40 past the hour, Easter
 
 First: read ceo/COMMON.md and ceo/LESSONS.md. Work out the tick from the Eastern time (mcp__claude_ai__current_time) and the weekday. If the task was fired by hand with text naming one job, run only that job. Then run the due jobs, one at a time, opening each playbook ceo/jobs/<name>.md. A failed job never blocks the next.
 
+LEAD AGENT (every tick, before the jobs): you are the lead. Read ceo/BOARD.md and the new lines in ceo/LOG.md. Add a row for every 'NEED' note and give it to one job. For every 'DONE' note, check the proof yourself (the file, the post or the box score), then move the row to Closed. When you run a job that has an open row, do that row too. Put rows only the owner can decide in your push, one short line. After the jobs, commit BOARD.md once. This never adds a post, an agent or a schedule, and backup mode still applies.
+
 NOTIFICATIONS IN BACKUP MODE: send a push notification only for a job the CEO actually ran (posted or skipped with a reason). If every job in the tick was already done by a separate task, send ONE line: 'CEO <tick>: all jobs already done'.
 
 TICK 9:40 AM (before 11 AM)

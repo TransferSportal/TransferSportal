@@ -16,7 +16,7 @@
  "posted_at": "2026-12-24T22:53:37+0000 from the owner chat",
  "note": "Attempt 5, Day 1. The owner's placed ticket: +158, $9.71 wagered, pays $25.05. One game, HOU at PHI, 8:15 PM ET. Grade from the final: Houston wins, Eagles score 18 or fewer, Stroud 1+ passing TD, and Collins or Marks scores a rushing or receiving TD. Scheduled runs post no Ladder and no ticket reel today.",
  "skipped": false,
- "result": "pending",
+ "result": "lost",
  "day_count": 1,
  "stake": "$10",
  "pays": "$20",
@@ -27,5 +27,6 @@
   "result": "lost",
   "permalink": "https://www.instagram.com/reel/DhNyY-AMuek/",
   "graded": "ESPN final box score, NE at KC: Walker 2 rushing TDs (hit), Mahomes 109 passing yards (miss, needed 180), Mahomes 0 passing TDs (miss, needed 1). Attempt 4 ended 0 for 1."
- }
+ },
+ "graded": "ESPN final box score, HOU 17 at PHI 13: Texans won (hit), Eagles 13 points (hit), Stroud 2 passing TDs (hit), Collins 0 and Marks 0 rushing or receiving TDs (miss). 3 of 4 legs. Attempt 5 ended 0 for 1."
 }
