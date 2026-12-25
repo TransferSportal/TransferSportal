@@ -4,8 +4,7 @@
 - Results posts copy the original wording of each line, for example '15+ points', not a reworded line.
 - Show every miss on results posts, the same as hits.
 - Reel posts: first frame must not be black, thumb_offset 1500.
-- Ladder: grade the previous rung from final box scores before building the next one.
-- Ladder: one post a day, tracked in ladder_state.json. A deleted Ladder post is never replaced unless the run text says OWNER OVERRIDE. A live climb is never restarted.
+- Ladder: one post a day, tracked in ladder_state.json. A deleted Ladder post is never replaced unless the run text says OWNER OVERRIDE. A live climb is never restarted. Grade the previous rung from final box scores before building the next one.
 - Ladder: b2b, matchup and spread in the frozen file are hard filters. On Dec 14 the file ranked Towns first against a 0.905 rebounding matchup, with back-to-back players Randle and Durant above him, and a run posted Towns after being told not to.
 - When the owner names exact legs, post exactly those. Rules in the run text are binding.
 - Read dnb_manual.json every run. Devin Booker and Donovan Mitchell are never used.
@@ -25,3 +24,4 @@
 - When Best 5 is skipped, the push must list every priced prop at -300 or longer with an 8 of 10 record, so the owner can pick well before tip.
 - Soft defenses captions name the position in the stat, such as 'most rushing yards to running backs', because nfl_dvp.json ranks yards by position, not team totals.
 - Before committing to main, check that no daily.yml run is in progress; if one is, wait for it to finish, because a commit mid-run makes its data push fail.
+- Treat Day-To-Day like Questionable: put the tag next to the name, and for a next-day game wait for the team's injury report or use another player.

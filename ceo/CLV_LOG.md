@@ -81,3 +81,8 @@
 2026-12-23 | Best | James Harden rebounds 4+ | posted -219 | market main line 4.5 at +102, 1:04 PM ET (posted rung 3.5 at -219) | close n/a
 2026-12-23 | Best | Bam Adebayo points 18+ | posted -211 | market main line 20.5 at -106, 1:04 PM ET (posted rung 17.5 at -211) | close n/a
 2026-12-23 | Best | Naz Reid rebounds 8+ | posted -164 | market main line 8.5 at +100, 1:04 PM ET (posted rung 7.5 at -164) | close n/a
+2026-12-24 | Ladder | Texans moneyline | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
+2026-12-24 | Ladder | Eagles team total under 18.5 | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
+2026-12-24 | Ladder | C.J. Stroud passing TD 1+ | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
+2026-12-24 | Ladder | Nico Collins or Woody Marks to score a TD | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
+2026-12-24 | Best | none posted today | n/a | n/a | close n/a

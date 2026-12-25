@@ -85,3 +85,17 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 25 update: results_reel skipped again on Dec 23. Still needs owner: build a silent builder or retire the step.
 
 22 update: Dec 23 reach summed to 16 across 2 posts (43 views) at about 9:45 PM, the Best 5 reel is about 4 hours old. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-24 (improve, 9:40 PM)
+
+32. [open] The Christmas parlay reel for Dec 25 (https://www.instagram.com/reel/DhWWyDOCB6R/, the owner's placed ticket, posted 6:13 PM ET) has a Luka Doncic 30+ points leg. ESPN listed him OUT for the 76ers game at 8:17 PM ET (right quad contusion). He was Day-To-Day at posting and the caption did not say so. A lesson tonight covers Day-To-Day tags on scheduled posts. The post was left alone: no scheduled run edits or replaces an owner post. Needs owner: leave it, delete it or comment, and check how DraftKings settles the leg.
+
+33. [open] The odds feed has returned no DraftKings prices since Dec 23 at 1:04 PM ET. Every build checked on Dec 24 logged an OddsPapi RuntimeError, the last at 9:42 PM ET. The cause is not confirmed: the log hides the HTTP code. The Dec 25 Ladder and Best 5 will skip if it does not clear. Needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+34. [open] The cashed reel cannot run the same night for an NFL night game. HOU at PHI kicked off at 8:15 PM ET and was at halftime at the 9:40 PM tick, which is the last tick of the day, and the 9:40 AM tick does not list the cashed job. Attempt 5 Rung 1 stays pending until the morning Results job grades it. Needs owner: approve a later cashed check on night-game days, or fire the CEO by hand with 'cashed' after the final.
+
+28 update: a Ladder went up on Dec 24 because the owner set the rung by hand at 5:53 PM ET (audit grade C, timing only; there were no NBA games and the 1:33 PM skip was correct). The question about the filters and the +100 floor is still open.
+
+25 update: results_reel skipped again on Dec 24. Still needs owner: build a silent builder or retire the step.
+
+22 update: Dec 24 reach summed to 35 across 4 posts (87 views) at about 9:41 PM, the two reels are under 4 hours old. Still needs owner: bio and pins, manual comments, trending sound on reels.
