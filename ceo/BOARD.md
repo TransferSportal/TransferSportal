@@ -18,9 +18,9 @@ The one list of open work. The CEO is the lead agent and is the only job that ed
 | # | Added | From | Owner of the job | What | Status |
 |---|---|---|---|---|---|
 | 1 | Dec 25 | owner chat | lines | DraftKings price feed failed all day Dec 24. Check it at the next run and say if it is back. | open |
-| 2 | Dec 25 | owner chat | results | Dec 24 Ladder rung is graded LOST in ladder_state.json, 3 of 4 legs. Show it plainly in the Results post. | open |
-| 3 | Dec 25 | owner chat | nfl_results | Grade the four Dec 24 Thursday TD names: Collins no, DeVonta Smith no, Marks no, Harrison Jr. yes. | open |
-| 4 | Dec 25 | owner chat | every job | Luka Doncic is OUT today (ESPN). Do not name him on a new post. | open |
+| 3 | Dec 25 | owner chat | nfl_results | Grade the four Dec 24 Thursday TD names: Collins no, DeVonta Smith no, Marks no, Harrison Jr. yes. | open, due Monday Dec 28. CEO confirmed all four on the ESPN final box score |
+| 4 | Dec 25 | owner chat | every job | Luka Doncic is OUT today (ESPN). Do not name him on a new post. | open until midnight ET. Also Out on the NBA official report, 9:00 AM ET |
 | 5 | Dec 25 | owner chat | owner | Decide if the CEO runs every posting job itself and the duplicate separate tasks turn off. | waiting on owner |
 
 ## Closed
+- #2 results, closed 2026-12-25 09:45 ET. Proof: https://www.instagram.com/p/DhX_ZoYoELj/ shows the rung as missed, 3 of 4 legs. ESPN final HOU 17, PHI 13; Stroud 2 passing TDs; Collins and Marks 0 TDs.
