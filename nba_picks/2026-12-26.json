@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-26",
+ "made_at": "2026-12-26 21:08 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5101761",
+   "name": "Mikel Brown Jr.",
+   "team": "BKN",
+   "pos": "G",
+   "opp": "NO",
+   "home": true,
+   "tip": "2026-12-26T23:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 3.3,
+   "avg": 2.6,
+   "l5": 3.6,
+   "l10": 3.5,
+   "sd10": null,
+   "z": null,
+   "score": 6.884,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.093,
+   "allow_edge": null,
+   "fav": "BKN",
+   "blowout": false,
+   "def": 1.028,
+   "teammates_out": [],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     15,
+     18
+    ],
+    "full_season": [
+     15,
+     18
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.3 tonight. Cleared 2 in 9 of his last 10 and 16 of his last 20. NO gives up 9 percent more threes than average to his position. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3064514",
+   "name": "Julius Randle",
+   "team": "BKN",
+   "pos": "F",
+   "opp": "NO",
+   "home": true,
+   "tip": "2026-12-26T23:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 7.2,
+   "avg": 6.5,
+   "l5": 8.2,
+   "l10": 7.9,
+   "sd10": 2.9,
+   "z": null,
+   "score": 5.793,
+   "spread": 1.5,
+   "model_margin": null,
+   "matchup": 1.074,
+   "allow_edge": null,
+   "fav": "BKN",
+   "blowout": false,
+   "def": 1.022,
+   "teammates_out": [],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     21,
+     27
+    ],
+    "floor10": 5,
+    "floor20": 0,
+    "cushion": 0,
+    "h2h": [
+     4,
+     5
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 7.2 tonight. Cleared 5 in 10 of his last 10 and 16 of his last 20. NO gives up 7 percent more rebounds than average to his position. Close game, 1.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4017837",
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "pos": "C",
+   "opp": "UTAH",
+   "home": false,
+   "tip": "2026-12-26T22:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 6.5,
+   "floor": 7,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 10.0,
+   "avg": 10.4,
+   "l5": 9.6,
+   "l10": 10.4,
+   "sd10": 3.4,
+   "z": null,
+   "score": 3.8,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.005,
+   "allow_edge": null,
+   "fav": "IND",
+   "blowout": false,
+   "def": 1.001,
+   "teammates_out": [
+    "Quenton Jackson",
+    "Tyrese Haliburton"
+   ],
+   "opp_out": [
+    "Darryn Peterson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 7,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     18,
+     21
+    ],
+    "floor10": 8,
+    "floor20": 3,
+    "cushion": 1,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [],
+    "verdict": "clean"
+   },
+   "why": "7+ rebounds. Model has him at 10.0 tonight. Cleared 7 in 9 of his last 10 and 16 of his last 20. UTAH gives up 0 percent more rebounds than average to his position. Teammates out: Quenton Jackson, Tyrese Haliburton. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3149673",
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "pos": "F",
+   "opp": "UTAH",
+   "home": false,
+   "tip": "2026-12-26T22:00Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 18.5,
+   "floor": 19,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 24.6,
+   "avg": 22.6,
+   "l5": 19.6,
+   "l10": 22.1,
+   "sd10": 6.3,
+   "z": null,
+   "score": 3.646,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.042,
+   "allow_edge": null,
+   "fav": "IND",
+   "blowout": false,
+   "def": 1.012,
+   "teammates_out": [
+    "Quenton Jackson",
+    "Tyrese Haliburton"
+   ],
+   "opp_out": [
+    "Darryn Peterson"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 19,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     23,
+     28
+    ],
+    "floor10": 14,
+    "floor20": 11,
+    "cushion": -5,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "19+ points. Model has him at 24.6 tonight. Cleared 19 in 8 of his last 10 and 16 of his last 20. UTAH gives up 4 percent more points than average to his position. Teammates out: Quenton Jackson, Tyrese Haliburton. Close game, 2.5 points either way, so he should play to the end."
+  }
+ ]
+}

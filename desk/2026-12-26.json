@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-26",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "5101761",
+   "name": "Mikel Brown Jr.",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -417,
+   "priced_at": "2026-12-26 21:08 UTC",
+   "break_even": 0.807,
+   "floor_record": "99-32",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3064514",
+   "name": "Julius Randle",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -599,
+   "priced_at": "2026-12-26 21:08 UTC",
+   "break_even": 0.857,
+   "floor_record": "99-32",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4017837",
+   "name": "Ivica Zubac",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -950,
+   "priced_at": "2026-12-26 21:08 UTC",
+   "break_even": 0.905,
+   "floor_record": "99-32",
+   "pays": false,
+   "main_line": 10.5
+  },
+  {
+   "pid": "3149673",
+   "name": "Pascal Siakam",
+   "stat": "pts",
+   "line": 18.5,
+   "price": null,
+   "priced_at": "2026-12-26 21:08 UTC",
+   "break_even": null,
+   "floor_record": "99-32",
+   "pays": false,
+   "main_line": 22.5,
+   "next_rung": {
+    "line": 19.5,
+    "price": -219
+   }
+  }
+ ]
+}
