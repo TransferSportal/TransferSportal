@@ -86,3 +86,5 @@
 2026-12-24 | Ladder | C.J. Stroud passing TD 1+ | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
 2026-12-24 | Ladder | Nico Collins or Woody Marks to score a TD | posted n/a (ticket price +158 combined, no leg prices shown) | market n/a, no price file for today | close n/a
 2026-12-24 | Best | none posted today | n/a | n/a | close n/a
+2026-12-25 | Ladder | none posted today | n/a | n/a | close n/a
+2026-12-25 | Best | none posted today | n/a | n/a | close n/a

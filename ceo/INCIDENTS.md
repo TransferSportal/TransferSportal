@@ -99,3 +99,15 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 25 update: results_reel skipped again on Dec 24. Still needs owner: build a silent builder or retire the step.
 
 22 update: Dec 24 reach summed to 35 across 4 posts (87 views) at about 9:41 PM, the two reels are under 4 hours old. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-25 (improve, 9:40 PM)
+
+33 update: partly cleared. NBA prices came back on Dec 25 (51 players, fetched 1:04 PM ET). NFL touchdown prices still fail in every build, last at 4:08 PM ET, last good pull Dec 21. The NFL step fails about 12 seconds in each time, which fits the rate-limit retries in oddspapi.py, but the log hides the HTTP code so it is not confirmed. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+28 update: no Ladder again on Dec 25 (audit grade F, third in four days: Dec 22, 23, 25). The board held 2 legs, Tatum 6+ reb -350 and White 10+ pts -438, short of +100. The filters worked, so no lesson. Still needs owner: set the rung by hand on short boards, or change the filters or the +100 floor.
+
+35. [open] No Best 5 on Dec 25 (audit grade F). Same root as 15 and 27: the card locked with 5 model lines and no prices, and 1 of 5 passed (Podziemski 2+ threes -299), minimum 3. The 4 PM lock also came after SA at NY and MIA at BOS had tipped, so those games could not be used. On Saturday Dec 26 POR at WSH (1:00 PM ET) and CHA at ATL (3:30 PM ET) tip before the lock too, 6 games tip after it. Needs owner: yes or no on an earlier lock on days with afternoon games.
+
+25 update: results_reel skipped again on Dec 25. Still needs owner: build a silent builder or retire the step.
+
+22 update: Dec 25 reach summed to 15 across 3 carousels (31 views) at about 9:45 PM. Still needs owner: bio and pins, manual comments, trending sound on reels.
