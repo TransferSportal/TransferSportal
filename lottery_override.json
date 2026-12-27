@@ -1,21 +1,9 @@
 {
  "week": "2026 Week 16",
- "note": "Hand-picked lottery legs. The Sunday task uses this file only when week equals data.json meta.predict_week. Each leg needs name and team exactly as in data.json.",
+ "note": "Hand-picked lottery legs. The Sunday task uses this file only when week equals data.json meta.predict_week. Each leg needs name and team exactly as in data.json. Week 16 is the owner's placed 8 leg ticket, already posted Dec 27: https://www.instagram.com/reel/DhdPMlvssFK/ . Do not post it again.",
  "legs": [
   {
-   "name": "Trey McBride",
-   "team": "ARI"
-  },
-  {
-   "name": "Brock Bowers",
-   "team": "LV"
-  },
-  {
-   "name": "Travis Etienne",
-   "team": "NO"
-  },
-  {
-   "name": "Omarion Hampton",
+   "name": "Ladd McConkey",
    "team": "LAC"
   },
   {
@@ -23,8 +11,28 @@
    "team": "JAX"
   },
   {
-   "name": "Isaiah Likely",
-   "team": "NYG"
+   "name": "Rhamondre Stevenson",
+   "team": "NE"
+  },
+  {
+   "name": "Travis Etienne",
+   "team": "NO"
+  },
+  {
+   "name": "Sean Tucker",
+   "team": "TB"
+  },
+  {
+   "name": "Josh Downs",
+   "team": "KC"
+  },
+  {
+   "name": "Tony Pollard",
+   "team": "TEN"
+  },
+  {
+   "name": "Brock Bowers",
+   "team": "LV"
   }
  ]
 }
