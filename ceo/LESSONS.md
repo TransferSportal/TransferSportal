@@ -22,6 +22,6 @@
 - Ladder and cashed reel captions open with the day count and the live streak, such as '3 for 3 so far', and end with 'Riding or fading?'. Never add a new post type.
 - Before any spread, moneyline or team total is judged or posted, confirm both starting quarterbacks (NFL) or the top two scorers on both teams (NBA) on the same-day report.
 - When Best 5 is skipped, the push must list every priced prop at -300 or longer with an 8 of 10 record, so the owner can pick well before tip.
-- Soft defenses captions name the position in the stat, such as 'most rushing yards to running backs', because nfl_dvp.json ranks yards by position, not team totals.
+- Soft defenses captions name the position in the stat, such as 'most rushing yards to running backs', because nfl_dvp.json ranks yards by position, not team totals. On Top 15 and lottery posts, ig_top15.py gives tight ends the wideout stat: if a tight end's reason says 'wideouts', drop him with the exclude list.
 - Before committing to main, check that no daily.yml run is in progress; if one is, wait for it to finish, because a commit mid-run makes its data push fail.
 - Treat Day-To-Day like Questionable: put the tag next to the name, and for a next-day game wait for the team's injury report or use another player.

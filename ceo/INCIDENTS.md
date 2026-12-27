@@ -111,3 +111,15 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 25 update: results_reel skipped again on Dec 25. Still needs owner: build a silent builder or retire the step.
 
 22 update: Dec 25 reach summed to 15 across 3 carousels (31 views) at about 9:45 PM. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-26 (improve, 9:40 PM)
+
+36. [open] WRONG STAT ON A SLIDE. The Week 16 Top 15 post (https://www.instagram.com/p/Dha1ZdTIVs1/) backs Brock Bowers with 'TEN gives up the most receiving yards to wideouts'. He is a tight end. Tennessee ranks 26th in yards allowed to tight ends (44.1 a game, nfl_dvp.json), so the matchup is not a plus for him. Cause: reason() in ig_top15.py uses the 'wr' column for every player who is not a back, and ig_lottery.py uses the same function. Lesson added tonight: drop a tight end whose reason says 'wideouts'. The post was left alone. Needs owner (code review): use the 'te' column for tight ends in ig_top15.py, and say if the post stays up.
+
+28 update: no Ladder again on Dec 26 (audit grade F, fourth in five days: Dec 22, 23, 25, 26), on an 8 game slate. The board held Siakam 18+ pts -352 and Randle 30+ pts+reb+ast -255, about -127 combined, short of +100. The filters worked, so no lesson. Still needs owner: set the rung by hand on short boards, or change the filters or the +100 floor.
+
+15, 27 and 35 update: no Best 5 on Dec 26 (audit grade F, second day in a row). The card locked with 4 model lines and no prices: Brown -417, Randle -599 and Zubac -950 are past the cap and Siakam 19+ has no exact rung. The prices were on file at 1:04 PM ET, three hours before the lock. Still needs owner: build the card from DraftKings prices, and yes or no on an earlier lock for afternoon games.
+
+33 update: NFL touchdown prices still fail, last good pull Dec 21. The Top 15 went up with no prices and the audit graded it B for that. The Sunday lottery needs real touchdown prices and will skip without them. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+22 update: Dec 26 reach was 8 on 1 carousel (24 views) at about 9:41 PM, 22 followers. The bio still says 'Day 6 (1)', which is out of date since no climb is live. Still needs owner: bio and pins, manual comments, trending sound on reels.
