@@ -24,6 +24,7 @@ The one list of open work. The CEO is the lead agent and is the only job that ed
 | 7 | Dec 25 | audit | owner | No Ladder on Dec 22, 23, 25 or 26: the board could not reach +100. Set those rungs by hand, or change the filters or the +100 floor? (incident 28) | waiting on owner |
 | 8 | Dec 26 | results | owner | The Christmas parlay reel lost: 5 legs hit (Wembanyama 41, Tatum 30, Gilgeous-Alexander 38, Barner TD, Jokic 14 assists), 2 missed (Monangai and Josh Allen, no TD), Doncic was out. ESPN finals. Nothing on the page says so. Show the loss in a Results post, yes or no? | waiting on owner |
 | 9 | Dec 26 | improve | owner | Top 15 slide gives Bowers, a tight end, the yards Tennessee allows to wideouts. Against tight ends Tennessee ranks 26th. Approve the fix in ig_top15.py, and does the post stay up? (incident 36) | waiting on owner |
+| 10 | Dec 27 | owner chat | nfl_results | Grade all 8 legs of the Dec 27 Sunday TD lottery reel (https://www.instagram.com/reel/DhdPMlvssFK/): McConkey, Tuten, Stevenson, Etienne, Tucker, Downs, Pollard, Bowers, anytime TD. | open, due Monday Dec 28 |
 
 ## Closed
 - #2 results, closed 2026-12-25 09:45 ET. Proof: https://www.instagram.com/p/DhX_ZoYoELj/ shows the rung as missed, 3 of 4 legs. ESPN final HOU 17, PHI 13; Stroud 2 passing TDs; Collins and Marks 0 TDs.
