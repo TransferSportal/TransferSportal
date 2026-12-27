@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-27",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -1280,
+   "priced_at": "2026-12-27 21:06 UTC",
+   "break_even": 0.928,
+   "floor_record": "103-32",
+   "pays": false,
+   "main_line": 3.5
+  },
+  {
+   "pid": "5142620",
+   "name": "Darius Acuff Jr.",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -358,
+   "priced_at": "2026-12-27 21:06 UTC",
+   "break_even": 0.782,
+   "floor_record": "103-32",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "4066457",
+   "name": "Austin Reaves",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -1240,
+   "priced_at": "2026-12-27 21:06 UTC",
+   "break_even": 0.925,
+   "floor_record": "103-32",
+   "pays": false,
+   "main_line": 28.5
+  },
+  {
+   "pid": "4869342",
+   "name": "Dyson Daniels",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -441,
+   "priced_at": "2026-12-27 21:06 UTC",
+   "break_even": 0.815,
+   "floor_record": "103-32",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4873138",
+   "name": "Ace Bailey",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -313,
+   "priced_at": "2026-12-27 21:06 UTC",
+   "break_even": 0.758,
+   "floor_record": "103-32",
+   "pays": true,
+   "main_line": 15.5
+  }
+ ]
+}
