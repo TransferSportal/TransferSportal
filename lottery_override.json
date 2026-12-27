@@ -1,30 +1,30 @@
 {
- "week": "2026 Week 14",
+ "week": "2026 Week 16",
  "note": "Hand-picked lottery legs. The Sunday task uses this file only when week equals data.json meta.predict_week. Each leg needs name and team exactly as in data.json.",
  "legs": [
   {
-   "name": "Josh Allen",
-   "team": "BUF"
+   "name": "Trey McBride",
+   "team": "ARI"
   },
   {
-   "name": "Jaxon Smith-Njigba",
-   "team": "SEA"
+   "name": "Brock Bowers",
+   "team": "LV"
   },
   {
-   "name": "Kenneth Walker III",
-   "team": "KC"
+   "name": "Travis Etienne",
+   "team": "NO"
   },
   {
-   "name": "Amon-Ra St. Brown",
-   "team": "DET"
+   "name": "Omarion Hampton",
+   "team": "LAC"
   },
   {
-   "name": "Anthony Richardson",
-   "team": "IND"
+   "name": "Bhayshul Tuten",
+   "team": "JAX"
   },
   {
-   "name": "Chuba Hubbard",
-   "team": "CAR"
+   "name": "Isaiah Likely",
+   "team": "NYG"
   }
  ]
 }
