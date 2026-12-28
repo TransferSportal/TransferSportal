@@ -90,3 +90,5 @@
 2026-12-25 | Best | none posted today | n/a | n/a | close n/a
 2026-12-26 | Ladder | none posted today | n/a | n/a | close n/a
 2026-12-26 | Best | none posted today | n/a | n/a | close n/a
+2026-12-27 | Ladder | none posted today | n/a | n/a | close n/a
+2026-12-27 | Best | none posted today | n/a | n/a | close n/a
