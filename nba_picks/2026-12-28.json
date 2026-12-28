@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-28",
+ "made_at": "2026-12-28 21:08 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "team": "GS",
+   "pos": "G",
+   "opp": "PHX",
+   "home": false,
+   "tip": "2026-12-29T02:00Z",
+   "b2b": true,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.85,
+   "n20": 20,
+   "proj": 3.0,
+   "avg": 2.6,
+   "l5": 4.0,
+   "l10": 3.2,
+   "sd10": null,
+   "z": null,
+   "score": -0.03,
+   "spread": 9.5,
+   "model_margin": null,
+   "matchup": 1.003,
+   "allow_edge": null,
+   "fav": "PHX",
+   "blowout": true,
+   "def": 1.001,
+   "teammates_out": [
+    "Draymond Green",
+    "De'Anthony Melton",
+    "Moses Moody"
+   ],
+   "opp_out": [
+    "Dillon Brooks",
+    "Mark Williams"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     25,
+     29
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.0 tonight. Cleared 2 in 9 of his last 10 and 17 of his last 20. PHX gives up 0 percent more threes than average to his position. Teammates out: Draymond Green, De'Anthony Melton, Moses Moody. Back to back, so watch the minutes. Spread is 9.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3934673",
+   "name": "Donte DiVincenzo",
+   "team": "MIN",
+   "pos": "G",
+   "opp": "DEN",
+   "home": false,
+   "tip": "2026-12-29T03:30Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 3.0,
+   "avg": 2.9,
+   "l5": 3.0,
+   "l10": 3.1,
+   "sd10": null,
+   "z": null,
+   "score": 2.98,
+   "spread": 5.5,
+   "model_margin": null,
+   "matchup": 0.987,
+   "allow_edge": null,
+   "fav": "DEN",
+   "blowout": false,
+   "def": 0.996,
+   "teammates_out": [
+    "Anthony Edwards",
+    "Jonathan Kuminga",
+    "Bones Hyland"
+   ],
+   "opp_out": [],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": null,
+   "thin_fill": "matchup",
+   "why": "2+ threes. Model has him at 3.0 tonight. Cleared 2 in 8 of his last 10 and 14 of his last 20. DEN gives up 1 percent less threes than average to his position. Teammates out: Anthony Edwards, Jonathan Kuminga, Bones Hyland. Close game, 5.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4395625",
+   "name": "RJ Barrett",
+   "team": "TOR",
+   "pos": "F",
+   "opp": "NO",
+   "home": true,
+   "tip": "2026-12-29T00:30Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 14.5,
+   "floor": 15,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 20.0,
+   "avg": 19.6,
+   "l5": 18.2,
+   "l10": 17.7,
+   "sd10": 5.0,
+   "z": null,
+   "score": 1.82,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.993,
+   "allow_edge": null,
+   "fav": "TOR",
+   "blowout": false,
+   "def": 0.998,
+   "teammates_out": [
+    "Kawhi Leonard",
+    "Scottie Barnes"
+   ],
+   "opp_out": [],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     17,
+     21
+    ],
+    "floor10": 9,
+    "floor20": 9,
+    "cushion": -6,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "15+ points. Model has him at 20.0 tonight. Cleared 15 in 8 of his last 10 and 16 of his last 20. NO gives up 1 percent less points than average to his position. Teammates out: Kawhi Leonard, Scottie Barnes. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4395628",
+   "name": "Zion Williamson",
+   "team": "NO",
+   "pos": "F",
+   "opp": "TOR",
+   "home": false,
+   "tip": "2026-12-29T00:30Z",
+   "b2b": false,
+   "stat": "pts",
+   "line": 15.5,
+   "floor": 16,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "n20": 20,
+   "proj": 21.4,
+   "avg": 21.3,
+   "l5": 20.4,
+   "l10": 22.7,
+   "sd10": 7.1,
+   "z": null,
+   "score": 1.104,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.966,
+   "allow_edge": null,
+   "fav": "TOR",
+   "blowout": false,
+   "def": 0.99,
+   "teammates_out": [],
+   "opp_out": [
+    "Kawhi Leonard",
+    "Scottie Barnes"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 16,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     25,
+     28
+    ],
+    "floor10": 8,
+    "floor20": 8,
+    "cushion": -8,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "16+ points. Model has him at 21.4 tonight. Cleared 16 in 9 of his last 10 and 19 of his last 20. TOR gives up 3 percent less points than average to his position. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4278104",
+   "name": "Michael Porter Jr.",
+   "team": "NO",
+   "pos": "F",
+   "opp": "TOR",
+   "home": false,
+   "tip": "2026-12-29T00:30Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 7.0,
+   "avg": 7.0,
+   "l5": 9.0,
+   "l10": 7.8,
+   "sd10": 3.2,
+   "z": null,
+   "score": 0.114,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 0.94,
+   "allow_edge": null,
+   "fav": "TOR",
+   "blowout": false,
+   "def": 0.982,
+   "teammates_out": [],
+   "opp_out": [
+    "Kawhi Leonard",
+    "Scottie Barnes"
+   ],
+   "lean": true,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     25,
+     29
+    ],
+    "floor10": 2,
+    "floor20": 2,
+    "cushion": -3,
+    "h2h": [
+     3,
+     4
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "thin_fill": "matchup",
+   "why": "5+ rebounds. Model has him at 7.0 tonight. Cleared 5 in 9 of his last 10 and 16 of his last 20. TOR gives up 6 percent less rebounds than average to his position. Close game, 4.5 points either way, so he should play to the end."
+  }
+ ]
+}

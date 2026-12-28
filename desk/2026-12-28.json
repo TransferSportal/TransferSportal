@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-28",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4709138",
+   "name": "Brandin Podziemski",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -318,
+   "priced_at": "2026-12-28 21:08 UTC",
+   "break_even": 0.761,
+   "floor_record": "108-32",
+   "pays": true,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3934673",
+   "name": "Donte DiVincenzo",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": null,
+   "priced_at": "2026-12-28 21:08 UTC",
+   "break_even": null,
+   "floor_record": "108-32",
+   "pays": false,
+   "main_line": null,
+   "next_rung": null
+  },
+  {
+   "pid": "4395625",
+   "name": "RJ Barrett",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -790,
+   "priced_at": "2026-12-28 21:08 UTC",
+   "break_even": 0.888,
+   "floor_record": "108-32",
+   "pays": false,
+   "main_line": 22.5
+  },
+  {
+   "pid": "4395628",
+   "name": "Zion Williamson",
+   "stat": "pts",
+   "line": 15.5,
+   "price": null,
+   "priced_at": "2026-12-28 21:08 UTC",
+   "break_even": null,
+   "floor_record": "108-32",
+   "pays": false,
+   "main_line": 22.5,
+   "next_rung": {
+    "line": 17.5,
+    "price": -328
+   }
+  },
+  {
+   "pid": "4278104",
+   "name": "Michael Porter Jr.",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -371,
+   "priced_at": "2026-12-28 21:08 UTC",
+   "break_even": 0.788,
+   "floor_record": "108-32",
+   "pays": false,
+   "main_line": 6.5
+  }
+ ]
+}
