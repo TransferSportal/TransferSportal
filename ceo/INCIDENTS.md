@@ -123,3 +123,17 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 33 update: NFL touchdown prices still fail, last good pull Dec 21. The Top 15 went up with no prices and the audit graded it B for that. The Sunday lottery needs real touchdown prices and will skip without them. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
 
 22 update: Dec 26 reach was 8 on 1 carousel (24 views) at about 9:41 PM, 22 followers. The bio still says 'Day 6 (1)', which is out of date since no climb is live. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-27 (improve, 9:40 PM)
+
+37. [open] prop_finder.py does not match names ending in Jr. or III to the price feed. On Dec 27 seven priced players showed as having no price: Acuff Jr., Murphy III, Jabari Smith Jr., Wendell Carter Jr., Mikel Brown Jr., Oubre Jr. and Derrick Jones Jr. The CEO tested a fix on a copy: it added one prop, Acuff Jr. 3+ reb -213, which failed the Ladder filters, so the Dec 27 skips stand. Lesson added tonight: look those names up in ceo/PRICES.md. Board #11. Needs owner (code review): approve the one line name fix.
+
+38. [closed 2026-12-27: the disclaimer rule in COMMON.md already covers it] The Sunday TD lottery reel (https://www.instagram.com/reel/DhdPMlvssFK/, the owner's placed ticket, posted 10:21 AM ET from the owner chat) ends with 'Lottery ticket, not a lock' instead of 'Model's read, not a lock'. The audit graded the slot C. It also noted that $5 at +37788 would pay about $1,894, while the posted $1,841 matches a $4.86 stake. The post was left alone.
+
+28 update: no Ladder on Dec 27 (audit grade F, third day in a row and fifth in six days), on a 12 game slate. The second look dropped two of four props and left Eason 4+ reb -356 and Cameron Johnson 3+ reb -361, about -157 combined, short of +100. The filters worked, so no lesson. Still needs owner: set the rung by hand on short boards, or change the filters or the +100 floor.
+
+15, 27 and 35 update: no Best 5 on Dec 27 (audit grade F, third day in a row). The card locked with 5 model lines, all shorter than -300 on DraftKings: Bane -1280, Acuff Jr. -358, Reaves -1240, Daniels -441, Bailey -313. New: Bane, Daniels and Bailey were on a back-to-back, so the lock does not check ORDERS 6 either. Still needs owner: build the card from DraftKings prices and drop back-to-back players before the lock.
+
+33 update: NFL touchdown prices still fail, last good pull Dec 21. The 10:05 AM scheduled lottery run skipped for it and the owner posted his own ticket. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+22 update: 17 posts from Dec 21 to Dec 27 reached 184 summed, against 1,213 for 30 posts the week before. Followers are flat at 22. The bio still says 'Day 6 (1)' and no climb is live. Still needs owner: bio and pins, manual comments, trending sound on reels.
