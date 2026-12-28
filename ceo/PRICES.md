@@ -1,20 +1,20 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-28 18:06 UTC (date 2026-12-28). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-28 13:16 ET, 53 players, 1454 alt prices, 4 of today's 4 games. Injury tags from nba_all.json generated 2026-12-28 18:09 UTC.
+Fetched: 2026-12-28 18:06 UTC (date 2026-12-28). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-28 16:16 ET, 53 players, 1454 alt prices, 4 of today's 4 games. Injury tags from nba_all.json generated 2026-12-28 21:07 UTC.
 
 A player or rung not on this sheet has NO real alt price. Prices are from the one 1 PM ET pull and have not been refreshed since.
 
 Coverage: New Orleans Pelicans at Toronto Raptors: 14, Cleveland Cavaliers at Boston Celtics: 16, Golden State Warriors at Phoenix Suns: 14, Minnesota Timberwolves at Denver Nuggets: 9. No game is without prices.
 
-Missing (28+ minutes over his last 10, not listed Out, NO line on file): Jonathan Kuminga (MIN), Day-To-Day, left Sunday's game with a right shoulder injury.
+Missing (28+ minutes over his last 10, not listed Out, NO line on file): none. Jonathan Kuminga (MIN) is now ruled Out (shoulder).
 
 Tip times (ET): New Orleans Pelicans at Toronto Raptors 7:30 PM, Cleveland Cavaliers at Boston Celtics 8:00 PM, Golden State Warriors at Phoenix Suns 9:00 PM, Minnesota Timberwolves at Denver Nuggets 10:30 PM.
 
-Priced but ruled OUT tonight: none listed. Priced, Day-To-Day: Rui Hachimura (DEN, illness, was out Sunday), recheck before use. Priced but on the do-not-bet list: Donovan Mitchell, Devin Booker. Teams on the second night of a back-to-back (no picks from them): CLE, DEN, GS, MIN. Priced but not in nba_all.json (no team label, no injury or minutes check): Ja'Kobe Walter, Allen Graves, Yves Missi, Jordan Walsh, Mitchell Robinson, Dejounte Murray, Will Richard, Oso Ighodaro, Ryan Dunn. Stat coverage: pts 53, reb 51, 3s 40, pra 42 of 53 players.
+Priced but ruled OUT tonight: none listed. Priced, Day-To-Day: Rui Hachimura (DEN, illness), now DOUBTFUL, do not use unless he is cleared. Priced but on the do-not-bet list: Donovan Mitchell, Devin Booker. Teams on the second night of a back-to-back (no picks from them): CLE, DEN, GS, MIN. Priced but not in nba_all.json (no team label, no injury or minutes check): Ja'Kobe Walter, Allen Graves, Yves Missi, Jordan Walsh, Mitchell Robinson, Dejounte Murray, Will Richard, Oso Ighodaro, Ryan Dunn. Stat coverage: pts 53, reb 51, 3s 40, pra 42 of 53 players.
 
 Ladder pool: ladder_picks/2026-12-28.json, 22 of 22 legs carry a real DraftKings price, all match this sheet's feed, shortest -448. 5 of the 22 legs are players on a back-to-back.
 
-Best card (nba_picks.json): not locked yet, so no Best prices to check.
+Best card (nba_picks.json): locked 2026-12-28 21:08 UTC, 5 picks, NO prices on the card (all model lines). Feed prices: Brandin Podziemski 2+ threes -318 (back-to-back); Donte DiVincenzo 2+ threes no price, he is not in the feed; RJ Barrett 15+ pts -790; Zion Williamson 16+ pts no exact rung (15+ is -710, 18+ is -328); Michael Porter Jr. 5+ reb -371. 0 of 5 have a real price of -300 or longer.
 
 ## New Orleans Pelicans at Toronto Raptors
 RJ Barrett (TOR) | pts: 15+ -790, 18+ -340, 20+ -211, 23+ -108, 25+ +139, 30+ +374, 35+ +960, 40+ +2300 | reb: 3+ -2100, 4+ -650, 5+ -279, 6+ -141, 7+ +130, 8+ +232, 9+ +406, 10+ +720, 11+ +1200, 12+ +1940, 13+ +2800 | 3s: 1+ -650, 2+ -139, 3+ +213, 4+ +568, 5+ +1340, 6+ +2700 | pra: 20+ -3300, 25+ -640, 30+ -217, 33+ -121, 35+ +119, 40+ +283, 45+ +670, 50+ +1500
