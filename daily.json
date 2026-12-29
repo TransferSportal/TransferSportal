@@ -496,412 +496,424 @@
    {
     "player": "Nic Claxton",
     "team": "CHI",
-    "status": "Questionable",
-    "note": "Left Midfoot Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "status": "Probable",
+    "note": "Left Midfoot Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jalen Smith",
     "team": "CHI",
     "status": "Out",
-    "note": "Left Calf Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Calf Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Mouhamed Gueye",
     "team": "ATL",
     "status": "Out",
-    "note": "Left Foot Fracture. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Foot Fracture. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jalen Johnson",
     "team": "ATL",
     "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Corey Kispert",
     "team": "ATL",
     "status": "Questionable",
-    "note": "Personal Reasons. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Personal Reasons. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "CJ McCollum",
     "team": "ATL",
-    "status": "Questionable",
-    "note": "Left Calf Strain. NBA official report Dec 29, 9:00 AM ET"
+    "status": "Probable",
+    "note": "Left Calf Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Asa Newell",
     "team": "ATL",
     "status": "Out",
-    "note": "Left Great Toe Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Great Toe Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Henri Veesaar",
     "team": "ATL",
     "status": "Out",
-    "note": "Right ACL Repair / Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right ACL Repair / Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Aaron Wiggins",
     "team": "ATL",
     "status": "Out",
-    "note": "Left Achilles Tendinitis / Tendinopathy. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Achilles Tendinitis / Tendinopathy. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Bradley Beal",
     "team": "LAC",
     "status": "Out",
-    "note": "Right Knee Injury Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee Injury Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Darius Garland",
     "team": "LAC",
-    "status": "Questionable",
-    "note": "Left Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "status": "Doubtful",
+    "note": "Left Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Isaiah Jackson",
     "team": "LAC",
-    "status": "Questionable",
-    "note": "Illness. NBA official report Dec 29, 9:00 AM ET"
+    "status": "Probable",
+    "note": "Illness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Baba Miller",
     "team": "LAC",
-    "status": "Questionable",
-    "note": "Right Foot Inflammation / Soreness. NBA official report Dec 29, 9:00 AM ET"
+    "status": "Probable",
+    "note": "Right Foot Inflammation / Soreness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jordan Miller",
     "team": "LAC",
     "status": "Out",
-    "note": "Left Rotator Cuff Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Rotator Cuff Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Tyrese Haliburton",
     "team": "IND",
     "status": "Out",
-    "note": "Left Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Quenton Jackson",
     "team": "IND",
     "status": "Out",
-    "note": "Left 5th Metatarsal Fracture (Jones Fracture). NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left 5th Metatarsal Fracture (Jones Fracture). NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Ben Sheppard",
     "team": "IND",
     "status": "Out",
-    "note": "Left Meniscus Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Meniscus Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Pascal Siakam",
     "team": "IND",
     "status": "Questionable",
-    "note": "Personal Reasons. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Personal Reasons. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jarace Walker",
     "team": "IND",
     "status": "Questionable",
-    "note": "Illness. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Illness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Paolo Banchero",
     "team": "ORL",
     "status": "Out",
-    "note": "Right High Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right High Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Goga Bitadze",
     "team": "ORL",
     "status": "Out",
-    "note": "Left Ruptured pectoral tendon. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ruptured pectoral tendon. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jonathan Isaac",
     "team": "ORL",
     "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Knee Injury Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Izaiyah Nelson",
     "team": "ORL",
     "status": "Out",
-    "note": "Left Ankle injury recovery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle injury recovery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Noah Penda",
     "team": "ORL",
     "status": "Out",
-    "note": "Right Partially torn hamstring. NBA official report Dec 29, 9:00 AM ET"
-   },
-   {
-    "player": "Jase Richardson",
-    "team": "ORL",
-    "status": "Questionable",
-    "note": "Concussion Protocol. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Partially torn hamstring. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Franz Wagner",
     "team": "ORL",
     "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Moussa Diabate",
     "team": "CHA",
     "status": "Probable",
-    "note": "Concussion-like symptoms. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Concussion-like symptoms. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Kon Knueppel",
     "team": "CHA",
     "status": "Out",
-    "note": "Left Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Naz Reid",
     "team": "CHA",
     "status": "Probable",
-    "note": "Right Patellar Tendinopathy. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Patellar Tendinopathy. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Coby White",
     "team": "CHA",
     "status": "Out",
-    "note": "Left Groin Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Groin Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jett Howard",
     "team": "DAL",
     "status": "Out",
-    "note": "Right Knee Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Knee Injury Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Tobi Lawal",
     "team": "DAL",
     "status": "Out",
-    "note": "Right Ankle Impingement. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Ankle Impingement. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Dereck Lively II",
     "team": "DAL",
     "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Foot Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "P.J. Washington",
     "team": "DAL",
     "status": "Out",
-    "note": "Left Fourth Finger Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Fourth Finger Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jaime Jaquez Jr.",
     "team": "MIL",
     "status": "Out",
-    "note": "Left Ankle Synovitis. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Synovitis. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Kyle Kuzma",
     "team": "MIL",
     "status": "Out",
-    "note": "Right External Oblique Muscle Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right External Oblique Muscle Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Myles Turner",
     "team": "MIL",
     "status": "Out",
-    "note": "Right MCL Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right MCL Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Chet Holmgren",
     "team": "OKC",
     "status": "Out",
-    "note": "Right Knee/ Injury Recovery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee/ Injury Recovery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Ajay Mitchell",
     "team": "OKC",
     "status": "Out",
-    "note": "Left Knee/ Torn ACL-MCL. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Knee/ Torn ACL-MCL. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Thomas Sorber",
     "team": "OKC",
     "status": "Out",
-    "note": "Right Knee Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Cason Wallace",
     "team": "OKC",
     "status": "Out",
-    "note": "Left Shoulder Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Shoulder Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jalen Williams",
     "team": "OKC",
     "status": "Out",
-    "note": "Left Ankle Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jaylin Williams",
     "team": "OKC",
     "status": "Out",
-    "note": "Illness. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Illness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "De'Aaron Fox",
     "team": "SA",
     "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Keldon Johnson",
     "team": "SA",
     "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jordan McLaughlin",
     "team": "SA",
     "status": "Questionable",
-    "note": "Illness. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Illness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Jayden Quaintance",
     "team": "SA",
     "status": "Out",
-    "note": "Right Knee Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Victor Wembanyama",
     "team": "SA",
     "status": "Questionable",
-    "note": "Left Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "GG Jackson",
     "team": "MEM",
     "status": "Out",
-    "note": "Left 5th Metatarsal Fracture. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left 5th Metatarsal Fracture. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Ty Jerome",
     "team": "MEM",
     "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Karim Lopez",
     "team": "MEM",
     "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Kris Murray",
     "team": "MEM",
     "status": "Questionable",
-    "note": "Low Back Soreness. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Low Back Soreness. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Quinten Post",
     "team": "MEM",
     "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Richie Saunders",
     "team": "MEM",
     "status": "Out",
-    "note": "Right Knee Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Knee Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Nolan Traore",
     "team": "BKN",
     "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hamstring Strain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Donovan Clingan",
     "team": "POR",
     "status": "Questionable",
-    "note": "Right Ankle Sprain. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Ankle Sprain. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Vit Krejci",
     "team": "POR",
     "status": "Out",
-    "note": "Left Ankle Fracture. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Fracture. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Damian Lillard",
     "team": "POR",
     "status": "Questionable",
-    "note": "Right Calf Injury Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Calf Injury Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Shaedon Sharpe",
     "team": "POR",
     "status": "Out",
-    "note": "Right Meniscus Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Meniscus Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Joel Embiid",
     "team": "PHI",
     "status": "Questionable",
-    "note": "Left Ankle Sprain/Bone Bruise Injury Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Sprain/Bone Bruise Injury Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Ariel Hukporti",
     "team": "PHI",
     "status": "Out",
-    "note": "Right Achilles Tendon Rupture / Tear. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Achilles Tendon Rupture / Tear. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "LeBron James",
     "team": "PHI",
     "status": "Questionable",
-    "note": "Low Back/Sciatica Management. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Low Back/Sciatica Management. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Leaky Black",
     "team": "SAC",
     "status": "Out",
-    "note": "Left Plantar Fasciitis. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Plantar Fasciitis. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Keegan Murray",
     "team": "SAC",
     "status": "Out",
-    "note": "Left Ankle Injury. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Left Ankle Injury. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Ben Simmons",
     "team": "SAC",
     "status": "Out",
-    "note": "Right Achilles Tendon Repair / Surgery. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Achilles Tendon Repair / Surgery. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Cameron Carr",
     "team": "LAL",
     "status": "Out",
-    "note": "Right Hip Contusion. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Hip Contusion. NBA official report Dec 29, 1:00 PM ET"
    },
    {
     "player": "Luka Doncic",
     "team": "LAL",
     "status": "Questionable",
-    "note": "Right Quadriceps Contusion. NBA official report Dec 29, 9:00 AM ET"
+    "note": "Right Quadriceps Contusion. NBA official report Dec 29, 1:00 PM ET"
+   },
+   {
+    "player": "Ryan Rollins",
+    "team": "MIL",
+    "status": "Out",
+    "note": "Lumbar Spine Spasm. NBA official report Dec 29, 1:00 PM ET"
+   },
+   {
+    "player": "Zach Collins",
+    "team": "CHI",
+    "status": "Questionable",
+    "note": "Illness. NBA official report Dec 29, 1:00 PM ET"
+   },
+   {
+    "player": "Jaylen Brown",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Left Hamstring Injury Management. NBA official report Dec 29, 1:00 PM ET"
    }
   ],
-  "notes": "All 18 teams have filed on the 9:00 AM ET official report. Nine games tonight. Wembanyama, Doncic, Embiid, LeBron James, Siakam, Garland, Lillard and Clingan are the Questionable names that matter most. The 4 PM run refreshes this before the card locks."
+  "notes": ""
  }
 }
