@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-29",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "5041939",
+   "name": "Cooper Flagg",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -559,
+   "priced_at": "2026-12-29 21:08 UTC",
+   "break_even": 0.848,
+   "floor_record": "111-34",
+   "pays": false,
+   "main_line": 7.5
+  },
+  {
+   "pid": "4845367",
+   "name": "Stephon Castle",
+   "stat": "pts",
+   "line": 13.5,
+   "price": null,
+   "priced_at": "2026-12-29 21:08 UTC",
+   "break_even": null,
+   "floor_record": "111-34",
+   "pays": false,
+   "main_line": 17.5,
+   "next_rung": {
+    "line": 14.5,
+    "price": -210
+   }
+  },
+  {
+   "pid": "4871144",
+   "name": "Alperen Sengun",
+   "stat": "pts",
+   "line": 16.5,
+   "price": null,
+   "priced_at": "2026-12-29 21:08 UTC",
+   "break_even": null,
+   "floor_record": "111-34",
+   "pays": false,
+   "main_line": 21.5,
+   "next_rung": {
+    "line": 17.5,
+    "price": -273
+   }
+  },
+  {
+   "pid": "4431680",
+   "name": "Onyeka Okongwu",
+   "stat": "pra",
+   "line": 23.5,
+   "price": null,
+   "priced_at": "2026-12-29 21:08 UTC",
+   "break_even": null,
+   "floor_record": "111-34",
+   "pays": false,
+   "main_line": 27.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -208
+   }
+  },
+  {
+   "pid": "4711294",
+   "name": "Matas Buzelis",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -184,
+   "priced_at": "2026-12-29 21:08 UTC",
+   "break_even": 0.648,
+   "floor_record": "111-34",
+   "pays": true,
+   "main_line": 1.5
+  }
+ ]
+}
