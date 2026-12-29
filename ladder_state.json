@@ -1,32 +1,30 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-29",
  "posted": true,
  "rung": 1,
- "attempt": 5,
- "sport": "NFL",
+ "attempt": 6,
+ "sport": "NBA",
  "legs": [
-  "Texans moneyline",
-  "Eagles team total under 18.5",
-  "C.J. Stroud 1+ passing TD",
-  "Nico Collins or Woody Marks to score a TD"
+  "Cooper Flagg over 5.5 rebounds (-286)",
+  "Julian Champagnie over 3.5 rebounds (-392)",
+  "Julius Randle over 4.5 rebounds (-427)"
  ],
- "combined": "+158",
- "permalink": "https://www.instagram.com/reel/DhWUg5nCahZ/",
- "media_id": "18144667144650006",
- "posted_at": "2026-12-24T22:53:37+0000 from the owner chat",
- "note": "Attempt 5, Day 1. The owner's placed ticket: +158, $9.71 wagered, pays $25.05. One game, HOU at PHI, 8:15 PM ET. Grade from the final: Houston wins, Eagles score 18 or fewer, Stroud 1+ passing TD, and Collins or Marks scores a rushing or receiving TD. Scheduled runs post no Ladder and no ticket reel today.",
+ "combined": "+109",
+ "permalink": "https://www.instagram.com/p/Dhiu7-DCR8q/",
+ "media_id": "17923475748469740",
+ "posted_at": "2026-12-29 1:35 PM ET",
+ "note": "Attempt 6, Day 1. MIA at DAL 8:00 PM ET, SA at MEM 8:00 PM ET, BKN at POR 10:00 PM ET. Grade from final box scores: Flagg 6+ reb, Champagnie 4+ reb, Randle 5+ reb.",
  "skipped": false,
- "result": "lost",
+ "result": null,
  "day_count": 1,
  "stake": "$10",
  "pays": "$20",
  "previous": {
   "rung": 1,
-  "attempt": 4,
-  "date": "2026-12-21",
+  "attempt": 5,
+  "date": "2026-12-24",
   "result": "lost",
-  "permalink": "https://www.instagram.com/reel/DhNyY-AMuek/",
-  "graded": "ESPN final box score, NE at KC: Walker 2 rushing TDs (hit), Mahomes 109 passing yards (miss, needed 180), Mahomes 0 passing TDs (miss, needed 1). Attempt 4 ended 0 for 1."
- },
- "graded": "ESPN final box score, HOU 17 at PHI 13: Texans won (hit), Eagles 13 points (hit), Stroud 2 passing TDs (hit), Collins 0 and Marks 0 rushing or receiving TDs (miss). 3 of 4 legs. Attempt 5 ended 0 for 1."
+  "permalink": "https://www.instagram.com/reel/DhWUg5nCahZ/",
+  "graded": "ESPN final box score, HOU 17 at PHI 13: Texans won (hit), Eagles 13 points (hit), Stroud 2 passing TDs (hit), Collins 0 and Marks 0 rushing or receiving TDs (miss). 3 of 4 legs. Attempt 5 ended 0 for 1."
+ }
 }
