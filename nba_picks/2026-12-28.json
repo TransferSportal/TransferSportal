@@ -51,8 +51,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 3.0,
    "depth": {
     "need": 2,
     "full10": [
@@ -127,8 +127,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 2.0,
    "depth": null,
    "thin_fill": "matchup",
    "why": "2+ threes. Model has him at 3.0 tonight. Cleared 2 in 8 of his last 10 and 14 of his last 20. DEN gives up 1 percent less threes than average to his position. Teammates out: Anthony Edwards, Jonathan Kuminga, Bones Hyland. Close game, 5.5 points either way, so he should play to the end."
@@ -178,8 +178,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "win",
+   "actual": 27.0,
    "depth": {
     "need": 15,
     "full10": [
@@ -254,8 +254,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 12.0,
    "depth": {
     "need": 16,
     "full10": [
@@ -330,8 +330,8 @@
    "p_hat": null,
    "breakeven": null,
    "edge": null,
-   "result": null,
-   "actual": null,
+   "result": "loss",
+   "actual": 0.0,
    "depth": {
     "need": 5,
     "full10": [
