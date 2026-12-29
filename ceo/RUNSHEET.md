@@ -28,14 +28,16 @@ TICK 2:40 PM (2 PM to 3:59 PM)
 1. ladder_data (daily). Skip if ladder_picks/<today>.json already exists on main.
 2. ladder (daily). Dedupe 'Rung'.
 3. host_reel (daily). Dedupe 'Host:'. Needs today's Ladder post.
+4. best5 (daily, MAIN RUN since Dec 28: prices are in by about 1:10 PM, so afternoon games count too). Dedupe 'Best '. Needs nba_lines.json dated today.
 
 TICK 5:40 PM (4 PM to 7:59 PM)
 0. lines (daily, ALWAYS runs, posts nothing). The DraftKings line desk.
 1. lock_data (daily). Skip if nba_picks.json on main has today's date and at least 3 picks.
-2. best5 (daily). Dedupe 'Best '. If no Best 5 post is possible after the games have tipped, skip.
+2. best5 (daily, second try if the 2:40 PM run posted nothing). Dedupe 'Best '. A skip by another run does not count as done. If no Best 5 post is possible after the games have tipped, skip.
 3. thursday_td (Thursday only). Dedupe 'Thursday TD picks'. Skip if the kickoff is less than 45 minutes away.
 4. cheat_sheet (Friday only). Dedupe: caption contains 'cheat sheet'.
 5. cashed (daily, standing order 13). The cashed reel if today's rung is graded a full hit. Dedupe 'Cashed'. Quiet skip while games are live.
+6. daily_floor (daily, ALWAYS checked, last). If nothing at all was posted today, it posts one real item. Standing order 14.
 
 TICK 9:40 PM (8 PM or later)
 1. audit (daily). Skip if the Notion Agent Log already has rows dated today from the audit.

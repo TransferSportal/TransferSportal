@@ -25,8 +25,9 @@ The one list of open work. The CEO is the lead agent and is the only job that ed
 | 8 | Dec 26 | results | owner | The Christmas parlay reel lost: 5 legs hit (Wembanyama 41, Tatum 30, Gilgeous-Alexander 38, Barner TD, Jokic 14 assists), 2 missed (Monangai and Josh Allen, no TD), Doncic was out. ESPN finals. Nothing on the page says so. Show the loss in a Results post, yes or no? | waiting on owner |
 | 9 | Dec 26 | improve | owner | Top 15 slide gives Bowers, a tight end, the yards Tennessee allows to wideouts. Against tight ends Tennessee ranks 26th. Approve the fix in ig_top15.py, and does the post stay up? (incident 36) | waiting on owner |
 | 10 | Dec 27 | owner chat | nfl_results | Grade all 8 legs of the Dec 27 Sunday TD lottery reel (https://www.instagram.com/reel/DhdPMlvssFK/): McConkey, Tuten, Stevenson, Etienne, Tucker, Downs, Pollard, Bowers, anytime TD. | open, moved to Tuesday Dec 29, waiting for NYG at DET (Monday 8:15 PM ET, Gibbs is on the Top 15) |
-| 11 | Dec 27 | ceo | owner | prop_finder.py misses the DraftKings price of any player whose name ends in Jr. or III (7 players on Dec 27), so those props never reach the Ladder or Best 5 board. Approve a one line name fix, yes or no? It is outside what the fixer may change. No effect on the Dec 27 Ladder skip. | waiting on owner. improve logged it Dec 27 (incident 37, plus a lesson) |
+| 12 | Dec 28 | owner chat | nfl_results | Grade the four Monday TD names in the Week 16 results post: Gibbs, Likely, St. Brown, Jameson Williams (https://www.instagram.com/reel/Dhg0s7vx3dv/). | open |
 
 ## Closed
+- #11 owner, closed 2026-12-28 from the owner chat. Proof: prop_finder.py now matches names ending in Jr., Sr., II, III and IV.
 - #2 results, closed 2026-12-25 09:45 ET. Proof: https://www.instagram.com/p/DhX_ZoYoELj/ shows the rung as missed, 3 of 4 legs. ESPN final HOU 17, PHI 13; Stroud 2 passing TDs; Collins and Marks 0 TDs.
 - #4 every job, closed 2026-12-26 09:45 ET. Expired at midnight ET. Proof: the three posts dated Dec 25 (Results, Weather, cheat sheet) do not name him in the caption.

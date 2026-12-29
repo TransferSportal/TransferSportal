@@ -14,7 +14,7 @@ import sys, json, re, itertools, datetime as dt
 a = sys.argv[1:]
 def opt(k, d=''): return a[a.index(k) + 1] if k in a else d
 ALL, LINES, DNB, OUT = a[0], a[1], a[2], a[3]
-norm = lambda s: re.sub(r'[^a-z ]', '', s.lower().replace('-', ' ')).strip()
+norm = lambda s: re.sub(r'\s+(jr|sr|ii|iii|iv)$', '', re.sub(r'[^a-z ]', '', s.lower().replace('-', ' ')).strip()).strip()
 ex_teams = {t.strip().upper() for t in opt('--exclude-teams').split(',') if t.strip()}
 ex_players = {norm(t) for t in opt('--exclude-players').split(',') if t.strip()}
 try: ex_players |= {norm(d['name']) for d in json.load(open(DNB))}

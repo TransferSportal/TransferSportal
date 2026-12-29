@@ -1,3 +1,14 @@
+# DAILY CARD (owner, Dec 28: read this first, it replaces the way picks are chosen below)
+
+The old way locked a card first and checked prices after, so it skipped day after day. Now prices come first.
+1. Orders and dedupe as always: if a post starting 'Best ' went up today, stop. A skip by an earlier run today does NOT count as done.
+2. Download daily_card.py, nba_depth.py, nba_all.json (LARGE FILES method), nba_lines.json, dnb_manual.json and nba_depth.json from main. nba_lines.json must be dated today.
+3. Run: python3 daily_card.py nba_all.json nba_lines.json dnb_manual.json nba_depth.json card.json
+4. Use 'picks' exactly as listed: the pick and the real DraftKings price. The filters and the second look are already inside it. Do not run nba_picks.json, prop_finder.py or research_depth.py for this post. Do not swap or add picks.
+5. Recheck each player on the ESPN injury report right before posting. Drop anyone Out, Doubtful, Questionable or Day-To-Day.
+6. 3 or more left: post them with the reel FORMAT below, titled 'Best 5', 'Best 4' or 'Best 3'. The data line is '<hit10> of his last 10. <hit20> of his last 20.' Fewer than 3: no Best post, log it, and the daily_floor job covers the day.
+This picker makes sure real, priced props get posted. It has not shown a profit in testing, so never claim an edge or a winning record for it.
+
 # SECOND LOOK (owner's order, Dec 15): every pick passes this before it posts
 
 After prop_finder.py builds board.json, run the second look on it. Download research_depth.py and nba_defense_depth.json from the repo, then
