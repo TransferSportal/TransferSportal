@@ -1,6 +1,6 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-29 18:06 UTC (date 2026-12-29). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-29 13:17 ET, 110 players, 3078 alt prices, 9 of today's 9 games. Injury tags from nba_all.json generated 2026-12-29 18:09 UTC.
+Fetched: 2026-12-29 18:06 UTC (date 2026-12-29). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-29 16:16 ET, 110 players, 3078 alt prices, 9 of today's 9 games. Injury tags from nba_all.json generated 2026-12-29 21:07 UTC.
 
 A player or rung not on this sheet has NO real alt price. Prices are from the one 1 PM ET pull and have not been refreshed since.
 
@@ -10,11 +10,11 @@ Missing (28+ minutes over his last 10, not listed Out, NO line on file): Jrue Ho
 
 Tip times (ET): Chicago Bulls at Atlanta Hawks 7:00 PM, Los Angeles Clippers at Indiana Pacers 7:00 PM, Orlando Magic at Charlotte Hornets 7:00 PM, Miami Heat at Dallas Mavericks 8:00 PM, Milwaukee Bucks at Oklahoma City Thunder 8:00 PM, San Antonio Spurs at Memphis Grizzlies 8:00 PM, Brooklyn Nets at Portland Trail Blazers 10:00 PM, Philadelphia 76ers at Sacramento Kings 10:00 PM, Houston Rockets at Los Angeles Lakers 10:30 PM.
 
-Priced but listed OUT: CJ McCollum (ATL, calf) and Moussa Diabate (CHA, concussion symptoms), but both comments say probable, recheck before use. Priced, Day-To-Day: Pascal Siakam (IND, personal), Victor Wembanyama (SA, ankle), LeBron James (PHI, back), Donovan Clingan (POR, ankle), Luka Doncic (LAL, quadriceps) are questionable; Naz Reid (CHA, knee) and Nicolas Claxton (CHI, foot) are probable. Priced but on the do-not-bet list: none. Teams on the second night of a back-to-back: none. Priced but not in nba_all.json (no team label, no injury or minutes check): Baba Miller, Caleb Wilson, Zuby Ejiofor, Grant Williams, Kevin Porter Jr., Ryan Kalkbrenner, Alex Caruso, Ousmane Dieng, Cameron Boozer, Joel Embiid, Damian Lillard, Ja Morant, Matisse Thybulle. Stat coverage: pts 109, reb 102, 3s 93, pra 87 of 110 players.
+Priced but listed OUT: CJ McCollum (ATL, calf) and Moussa Diabate (CHA, concussion symptoms), but both comments say probable, recheck before use. Priced, Day-To-Day: Pascal Siakam (IND, personal), Victor Wembanyama (SA, ankle), Jaylen Brown (PHI, hamstring), LeBron James (PHI, back), Donovan Clingan (POR, ankle), Luka Doncic (LAL, quadriceps) and Tari Eason (HOU, thigh) are questionable; Naz Reid (CHA, knee) and Nicolas Claxton (CHI, foot) are probable. Priced but on the do-not-bet list: none. Teams on the second night of a back-to-back: none. Priced but not in nba_all.json (no team label, no injury or minutes check): Baba Miller, Caleb Wilson, Zuby Ejiofor, Grant Williams, Kevin Porter Jr., Ryan Kalkbrenner, Alex Caruso, Ousmane Dieng, Cameron Boozer, Joel Embiid, Damian Lillard, Ja Morant, Matisse Thybulle. Stat coverage: pts 109, reb 102, 3s 93, pra 87 of 110 players.
 
-Ladder pool: ladder_picks/2026-12-29.json, 77 of 77 legs carry a real DraftKings price, all match this sheet's feed, shortest -446. None is on a back-to-back.
+Ladder pool: ladder_picks/2026-12-29.json, 77 of 77 legs carry a real DraftKings price, all match this sheet's feed, shortest -446. None is on a back-to-back. Today's Ladder is already posted, and its three legs match this sheet.
 
-Best card (nba_picks.json): not locked yet (card is null), so there are no Best prices to check.
+Best card (nba_picks.json): locked 21:08 UTC with 5 picks and NO prices (all line_src model, price null). At feed prices: Cooper Flagg 5+ reb -559 (too short); Stephon Castle 14+ pts no exact rung (12+ is -459, 15+ is -210); Alperen Sengun 17+ pts no exact rung (15+ is -562, 18+ is -273); Onyeka Okongwu 24+ pra no exact rung (20+ is -670, 25+ is -208); Matas Buzelis 2+ threes -184. Only 1 of 5 has a real price inside the -300 limit as locked. Today's Best 5 already went up at the 2:40 PM tick from real prices, so this card is not needed.
 
 ## Chicago Bulls at Atlanta Hawks
 Nickeil Alexander-Walker (ATL) | pts: 12+ -1780, 15+ -630, 18+ -292, 20+ -186, 22+ -121, 25+ +152, 30+ +390, 35+ +970, 40+ +2100 | reb: 3+ -212, 4+ +113, 5+ +248, 6+ +510, 7+ +980, 8+ +1840, 9+ +2900 | 3s: 1+ -3400, 2+ -477, 3+ -153, 4+ +158, 5+ +350, 6+ +740, 7+ +1440, 8+ +2500 | pra: 20+ -850, 25+ -256, 29+ -117, 30+ +103, 35+ +250, 40+ +600, 45+ +1320, 50+ +2400
