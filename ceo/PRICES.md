@@ -1,6 +1,6 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-30 18:06 UTC (date 2026-12-30). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-30 13:16 ET, 74 players, 2028 alt prices, 6 of today's 6 games. Injury tags from nba_all.json generated 2026-12-30 18:09 UTC.
+Fetched: 2026-12-30 18:06 UTC (date 2026-12-30). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-30 16:16 ET, 74 players, 2028 alt prices, 6 of today's 6 games. Injury tags from nba_all.json generated 2026-12-30 18:09 UTC.
 
 A player or rung not on this sheet has NO real alt price. Prices are from the one 1 PM ET pull and have not been refreshed since.
 
@@ -14,7 +14,7 @@ Priced but listed OUT: Jalen Duren (DET, hamstring), but the comment says questi
 
 Ladder pool: ladder_picks/2026-12-30.json, 36 of 36 legs carry a real DraftKings price, all match this sheet's feed, shortest -450. 5 of them are on back-to-back teams (HOU, PHI) and cannot be used.
 
-Best card (nba_picks.json): not locked yet, so no Best prices to check.
+Best card (nba_picks.json): not locked yet, so no Best prices to check. The usual 4:06 PM ET data build has not run yet, so injury tags here are still from 1:09 PM ET: recheck injuries before using any price. The three Best picks posted at 2:44 PM ET all have real prices in this feed.
 
 ## New Orleans Pelicans at Detroit Pistons
 Zion Williamson (NO) | pts: 15+ -690, 18+ -319, 20+ -201, 23+ -107, 25+ +141, 30+ +376, 35+ +960, 40+ +2200 | reb: 3+ -1320, 4+ -499, 5+ -224, 6+ -116, 7+ +155, 8+ +271, 9+ +467, 10+ +790, 11+ +1300, 12+ +2000, 13+ +2900 | pra: 20+ -1360, 25+ -393, 30+ -153, 32+ -106, 35+ +160, 40+ +384, 45+ +870, 50+ +1780
