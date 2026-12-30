@@ -94,3 +94,11 @@
 2026-12-27 | Best | none posted today | n/a | n/a | close n/a
 2026-12-28 | Ladder | none posted today | n/a | n/a | close n/a
 2026-12-28 | Best | none posted today | n/a | n/a | close n/a
+2026-12-29 | Ladder | Cooper Flagg over 5.5 rebounds | posted -286 | market 7.5 at +105, 1:06 PM ET | close n/a
+2026-12-29 | Ladder | Julian Champagnie over 3.5 rebounds | posted -392 | market 5.5 at +107, 1:06 PM ET | close n/a
+2026-12-29 | Ladder | Julius Randle over 4.5 rebounds | posted -427 | market 6.5 at -123, 1:06 PM ET | close n/a
+2026-12-29 | Best | Cooper Flagg 6+ rebounds | posted -286 | market 7.5 at +105, 1:06 PM ET | close n/a
+2026-12-29 | Best | Alperen Sengun 18+ points | posted -273 | market 21.5 at -116, 1:06 PM ET | close n/a
+2026-12-29 | Best | Devin Vassell 2+ threes | posted -171 | market 1.5 at -171, 1:06 PM ET | close n/a
+2026-12-29 | Best | Isaiah Hartenstein 11+ rebounds | posted -152 | market 11.5 at -103, 1:06 PM ET | close n/a
+2026-12-29 | Best | Matas Buzelis 2+ threes | posted -178 | market 1.5 at -178, 1:06 PM ET | close n/a

@@ -1,8 +1,7 @@
 # Lessons (the audit adds to this every night; every job reads it)
 
 - Best 5 posts must show real DraftKings lines and prices, never 'model line'. Drop any pick with no DraftKings market or priced -300 or shorter. Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
-- Results posts copy the original wording of each line, for example '15+ points', not a reworded line.
-- Show every miss on results posts, the same as hits.
+- Results posts copy the original wording of each line, for example '15+ points', not a reworded line. Show every miss, the same as hits.
 - Reel posts: first frame must not be black, thumb_offset 1500.
 - Ladder: one post a day, tracked in ladder_state.json. A deleted Ladder post is never replaced unless the run text says OWNER OVERRIDE. A live climb is never restarted. Grade the previous rung from final box scores before building the next one.
 - Ladder: b2b, matchup and spread in the frozen file are hard filters. On Dec 14 the file ranked Towns first against a 0.905 rebounding matchup, with back-to-back players Randle and Durant above him, and a run posted Towns after being told not to.
@@ -25,3 +24,4 @@
 - Before committing to main, check that no daily.yml run is in progress; if one is, wait for it to finish, because a commit mid-run makes its data push fail.
 - prop_finder.py loses the price of any player whose name ends in Jr. or III, so look him up in ceo/PRICES.md before calling his prop unpriced. Fixed in the code on Dec 28; if a priced player still shows no price, check ceo/PRICES.md.
 - Before any NBA post, drop every player whose games_this_season in nba_all.json is under 10: his last 10 is mostly last season.
+- When a Ladder posts, write result 'pending', stake, pays and day_count in ladder_state.json, never a null result: the cashed job only runs on 'pending', so null hides a win.

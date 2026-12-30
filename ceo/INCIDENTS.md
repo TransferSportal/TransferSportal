@@ -147,3 +147,23 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 28 update: no Ladder on Dec 28 (audit grade F, fourth day in a row and sixth in seven days), on a 4 game slate. The board held 1 leg, Poeltl 8+ pts -387. The filters worked, so no lesson. Still needs owner: set the rung by hand on short boards, or change the filters or the +100 floor.
 
 33 update: NFL touchdown prices still fail in all three Dec 28 builds. data.json is on Week 17 and holds no touchdown prices, so Thursday TD, Top 15 and the lottery have none this week. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+## 2026-12-29 (improve, 9:40 PM)
+
+41. [closed 2026-12-29: lesson added tonight, and board #13 covers this rung] The Dec 29 Ladder run wrote result null in ladder_state.json. ceo/jobs/cashed.md only continues on 'pending', so a rung that hit would get no cashed reel. The cause is step 5 of ceo/jobs/ladder.md, which does not list a result field. No win was missed. Needs owner (optional): add result 'pending' to that step.
+
+42. [open] The Dec 29 Soft defenses caption (https://www.instagram.com/p/DhijBTTlBF7/) says Dallas 'allows the most rushing yards per game' under 'Backs'. The file ranks yards allowed to running backs, not team totals. Same wording as incident 30, and the lesson from Dec 22 was not followed. The post was left alone. Board #14 gives the wording to the Jan 5 run. Needs owner (optional): put the wording in step 5 of ceo/jobs/soft_defenses.md.
+
+34 update: same gap tonight for the NBA. BKN at POR, the last Ladder leg, tips at 10:00 PM ET, after the last tick of the day, so no cashed reel can go up tonight even if Rung 1 hits. The Wednesday morning Results job grades it. Still needs owner: approve a later cashed check on late-game nights, or fire the CEO by hand with 'cashed' after the final.
+
+28 update: a Ladder posted from the scheduled run on Dec 29 at +109, no filter changed (audit grade A). Four missed days in a row ended. The question for short boards is still open.
+
+15, 27 and 35 update: the first live daily_card.py run posted a Best 5 at 2:42 PM ET with five real DraftKings prices, -152 to -286 (audit grade B, one minor miss for being a reel and not a carousel). They stay closed.
+
+13 update: the audit still marks a Best 5 reel down for not being a carousel. Needs owner: say if the reel is the format now.
+
+25 update: results_reel had no Results post to work from on Dec 29. Still needs owner: build a silent builder or retire the step.
+
+33 update: NFL touchdown prices still fail, 0 of 630 players priced after the 21:07 UTC build. Thursday TD picks are due Dec 31. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+22 update: Dec 29 reach summed to 24 across 5 posts (44 views) at about 9:45 PM. Followers 21, down from 22. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
