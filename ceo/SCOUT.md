@@ -1,29 +1,29 @@
-# Scout, 2026-12-29 (replaced every day)
+# Scout, 2026-12-30 (replaced every day)
 
 ## Today's hooks
-1. Nine NBA games tonight. Who gets your $10?
-2. Which run defense would you pick on?
-3. Same player, same line, every night. Riding again?
-4. Rockets at Lakers, 10:30. Staying up?
-5. One of these streaks ends tonight. Which one?
+1. One rung down. Riding or fading the next one?
+2. Curry out, Davis not here yet. Who scores tonight?
+3. Three teams played last night. Would you touch them?
+4. Whose role changed most before Week 17?
+5. Six games tonight. Which prop are you circling?
 
-(Hooks 1 and 4: nine NBA games, first tips 7:00 PM ET, HOU at LAL 10:30 PM ET. Hook 2 fits today's Weekly: Soft defenses post. Hooks 3 and 5 only fit a post that shows real hit streaks. Check every player's status before naming him.)
+(Hook 1 only fits a Rung 2 Ladder post, if one goes up. Hook 2: HOU at GS tips 10:00 PM ET; Curry (knee) and Davis (trade) are both Out on the 9:00 AM ET NBA report. Hook 3: CHI, HOU and PHI are on a back-to-back. Hook 4 fits today's Weekly: Role watch. Check every player's status before naming him.)
 
 ## Formats working today
-- Swipe carousel of props that hit in five straight games: codybrownpicks' Monday night version has 1,037 likes, against 133 on his photo from Sunday. He posted a Tuesday NBA version at 9:34 AM ET today, too new to judge.
-- One odd streak plus a question: barstoolgambling's carousel on a quarterback's record in Michigan has 2,048 likes, level with its two reels (2,590 and 1,974).
-- One blunt opinion in a short reel: vipsportslv's 44 second reel on prediction markets is still its best of three, 8,012 likes and 325K plays, against 5,637 and 3,628 likes.
+- News that changes how you bet, told as a swipe carousel: codybrownpicks' post on player bonuses before Week 17 has 9,077 likes and 172 comments, against 675 and 381 on his two pick posts from the same day.
+- Countdown lists in a short reel: barstoolgambling's two 'No. 3 moment of 2026' reels (52 and 62 seconds) have 1,234 and 1,211 likes, about double its trade photo (593).
+- One blunt opinion under 15 seconds: vipsportslv's reel on win rate claims has 3,629 likes and 76K plays. Its bowl season reel shows 5,572 likes on only 8K plays, which does not look natural, so do not learn from that one.
 
 ## Do less of
-- Captions that list every leg or name, like the Sunday lottery and Top 15. None of the 18 posts scraped today does that. The best ones say one thing and leave the names on the slides.
+- Pick post after pick post with nothing else around it. The best post of the 18 scraped today is news with no pick in it.
 
-## Comment targets (by hand, no follow or promo lines; ages as of 9:45 AM ET)
-2 of the 18 posts were under 12 hours old. The other 3 are older and marked.
-1. https://www.instagram.com/p/DhiTbrYJH6g/ (codybrownpicks, carousel, about 10 minutes): "Nine games tonight. Which one of these has the toughest matchup?"
-2. https://www.instagram.com/p/DhhKnAvv_eF/ (barstoolgambling, reel, about 11 hours): "Knicks champions only gets No. 4? Tough list."
-3. https://www.instagram.com/p/DhgnRUPm6YJ/ (barstoolgambling, carousel, older, about 16 hours): "Lions 17, Giants 10. So much for that streak."
-4. https://www.instagram.com/p/DhgOzc3xxB0/ (barstoolgambling, reel, older, about 19 hours): "What moment beats this one for No. 1?"
-5. https://www.instagram.com/p/DhgF17JpAi2/ (codybrownpicks, carousel, older, about 21 hours): "Likely had 7 catches, 96 yards and a touchdown. Was he on here?"
+## Comment targets (by hand, no follow or promo lines; ages as of 9:50 AM ET)
+3 of the 18 posts were under 12 hours old. The other 2 are older and marked.
+1. https://www.instagram.com/p/Dhkz5eJpTrl/ (bettingprosnfl, NBA meme photo, about 55 minutes; the scraper cannot read the picture, so look before you paste): "Which fan base needed this one today?"
+2. https://www.instagram.com/p/Dhk0xP-RCmV/ (vipsportslv, reel, about 45 minutes): "Same amount every game is the hard part. Most people double up after a loss."
+3. https://www.instagram.com/p/DhjoPUrBL98/ (barstoolgambling, reel, just under 12 hours): "If this is only No. 3, what are the top two?"
+4. https://www.instagram.com/p/DhjAFwbJDMF/ (codybrownpicks, carousel, older, about 18 hours): "Do teams really feed a guy chasing a bonus, or is that overrated?"
+5. https://www.instagram.com/p/DhivfLeSGK5/ (barstoolgambling, photo, older, about 20 hours): "Curry and Davis are both out tonight. When do we see them together?"
 
 ## Test next
-- When a day needs a floor post, lead with a real hit streak on the title slide and one question in the caption. Same post type we already have, no new one.
+- Player bonuses for Week 17: add one confirmed bonus fact to a Week 17 post we already make (Top 15 or the cheat sheet). Only with a same-week report for the number, and never a new post type.

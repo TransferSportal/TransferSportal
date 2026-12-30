@@ -45,7 +45,12 @@
 ["2026-12-23", "Camara 4+ rebounds", -237, "hit"],
 ["2026-12-23", "Harden 4+ rebounds", -219, "miss"],
 ["2026-12-23", "Adebayo 18+ points", -211, "miss"],
-["2026-12-23", "Reid 8+ rebounds", -164, "hit"]],
+["2026-12-23", "Reid 8+ rebounds", -164, "hit"],
+["2026-12-29", "Flagg 6+ rebounds", -286, "hit"],
+["2026-12-29", "Sengun 18+ points", -273, "hit"],
+["2026-12-29", "Vassell 2+ threes", -171, "miss"],
+["2026-12-29", "Hartenstein 11+ rebounds", -152, "miss"],
+["2026-12-29", "Buzelis 2+ threes", -178, "miss"]],
 "ladder":[
 [1, 1, "cashed"],
 [1, 2, "cashed"],
@@ -59,4 +64,5 @@
 [3, 2, "cashed"],
 [3, 3, "cashed"],
 [3, 4, "missed"],
-[4, 1, "missed"], [5, 1, "missed"]]}
+[4, 1, "missed"], [5, 1, "missed"],
+[6, 1, "cashed"]]}
