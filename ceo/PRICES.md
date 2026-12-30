@@ -14,7 +14,7 @@ Priced but listed OUT: Jalen Duren (DET, hamstring), but the comment says questi
 
 Ladder pool: ladder_picks/2026-12-30.json, 36 of 36 legs carry a real DraftKings price, all match this sheet's feed, shortest -450. 5 of them are on back-to-back teams (HOU, PHI) and cannot be used.
 
-Best card (nba_picks.json): not locked yet, so no Best prices to check. The usual 4:06 PM ET data build has not run yet, so injury tags here are still from 1:09 PM ET: recheck injuries before using any price. The three Best picks posted at 2:44 PM ET all have real prices in this feed.
+Best card (nba_picks.json): not locked yet, so no Best prices to check. The 4:16 PM ET data build failed to save (its push was rejected because the line desk committed while it was running), so injury tags here are still from 1:09 PM ET: recheck injuries before using any price. The three Best picks posted at 2:44 PM ET all have real prices in this feed.
 
 ## New Orleans Pelicans at Detroit Pistons
 Zion Williamson (NO) | pts: 15+ -690, 18+ -319, 20+ -201, 23+ -107, 25+ +141, 30+ +376, 35+ +960, 40+ +2200 | reb: 3+ -1320, 4+ -499, 5+ -224, 6+ -116, 7+ +155, 8+ +271, 9+ +467, 10+ +790, 11+ +1300, 12+ +2000, 13+ +2900 | pra: 20+ -1360, 25+ -393, 30+ -153, 32+ -106, 35+ +160, 40+ +384, 45+ +870, 50+ +1780
