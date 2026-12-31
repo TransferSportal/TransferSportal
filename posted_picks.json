@@ -50,7 +50,10 @@
 ["2026-12-29", "Sengun 18+ points", -273, "hit"],
 ["2026-12-29", "Vassell 2+ threes", -171, "miss"],
 ["2026-12-29", "Hartenstein 11+ rebounds", -152, "miss"],
-["2026-12-29", "Buzelis 2+ threes", -178, "miss"]],
+["2026-12-29", "Buzelis 2+ threes", -178, "miss"],
+["2026-12-30", "Shamet 2+ threes", -163, "miss"],
+["2026-12-30", "Podziemski 2+ threes", -290, "hit"],
+["2026-12-30", "Ausar Thompson 7+ rebounds", -242, "miss"]],
 "ladder":[
 [1, 1, "cashed"],
 [1, 2, "cashed"],
