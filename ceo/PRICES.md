@@ -1,20 +1,20 @@
 # DraftKings price sheet
 
-Fetched: 2026-12-31 18:04 UTC (date 2026-12-31). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-31 13:16 ET, 102 players, 2790 alt prices, 8 of today's 9 games. Injury tags from nba_all.json generated 2026-12-31 18:10 UTC.
+Fetched: 2026-12-31 18:04 UTC (date 2026-12-31). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2026-12-31 16:16 ET, 102 players, 2790 alt prices, 8 of today's 9 games. Injury tags from nba_all.json generated 2026-12-31 21:08 UTC.
 
 A player or rung not on this sheet has NO real alt price. Prices are from the one 1 PM ET pull and have not been refreshed since.
 
 Coverage: Milwaukee Bucks at Atlanta Hawks: 14, Los Angeles Clippers at Cleveland Cavaliers: 12, Orlando Magic at Indiana Pacers: 14, Denver Nuggets at Minnesota Timberwolves: 14, Brooklyn Nets at Sacramento Kings: 12, Miami Heat at Oklahoma City Thunder: 14, Los Angeles Lakers at New Orleans Pelicans: 11, New York Knicks at Phoenix Suns: 11. WITHOUT PRICES: San Antonio Spurs at Charlotte Hornets, tip time 1:00 PM ET, before the 1:04 PM ET pull. No picks from that game.
 
-Missing (28+ minutes over his last 10, not listed Out, NO line on file): Precious Achiuwa (SAC), no injury listed; Russell Westbrook (SAC), no games this season; Landry Shamet (NY), no injury listed, on a back-to-back. Every SA and CHA player is also without a price.
+ALREADY TIPPED at this check: Milwaukee Bucks at Atlanta Hawks, Los Angeles Clippers at Cleveland Cavaliers and Orlando Magic at Indiana Pacers (3:00 PM ET), Denver Nuggets at Minnesota Timberwolves (4:00 PM ET). Do not use their prices for a new pick. STILL TO COME: Brooklyn Nets at Sacramento Kings 6:00 PM, Miami Heat at Oklahoma City Thunder 8:00 PM, Los Angeles Lakers at New Orleans Pelicans 8:00 PM, New York Knicks at Phoenix Suns 9:00 PM. Check the tip before posting.
 
-Tip times (ET): Milwaukee Bucks at Atlanta Hawks 3:00 PM, Los Angeles Clippers at Cleveland Cavaliers 3:00 PM, Orlando Magic at Indiana Pacers 3:00 PM, Denver Nuggets at Minnesota Timberwolves 4:00 PM, Brooklyn Nets at Sacramento Kings 6:00 PM, Miami Heat at Oklahoma City Thunder 8:00 PM, Los Angeles Lakers at New Orleans Pelicans 8:00 PM, New York Knicks at Phoenix Suns 9:00 PM. Check the tip before posting.
+Missing (28+ minutes over his last 10, not listed Out, NO line on file): Precious Achiuwa (SAC), no injury listed; Russell Westbrook (SAC), no games this season. Every SA and CHA player is also without a price.
 
-Priced but listed OUT: Darius Garland (LAC, ankle), but the comment says questionable, recheck before use. Priced, Day-To-Day: De'Andre Hunter (SAC, hip) is questionable; Michael Porter Jr. (NO, illness) sat out Wednesday, status for today not stated. Priced but on the do-not-bet list: Donovan Mitchell, Devin Booker. Teams on the second night of a back-to-back: NO, NY, PHX. Priced but not in nba_all.json (no team label, no injury or minutes check): Alex Caruso, Baba Miller, Cody Williams, Craig Porter Jr., Dejounte Murray, Julian Strawther, Kasparas Jakucionis, Keegan Murray, Kevin Porter Jr., Matisse Thybulle, Ousmane Dieng, Ryan Dunn, T.J. McConnell, Zuby Ejiofor. Stat coverage: pts 102, reb 94, 3s 78, pra 84 of 102 players.
+Priced but listed OUT: Zion Williamson (NO, back), OG Anunoby (NY, toe), De'Andre Hunter (SAC, hip). Do not use. Priced, Day-To-Day, all questionable: Walker Kessler (LAL, illness), Jalen Brunson (NY, neck), Michael Porter Jr. (NO, illness). Priced but on the do-not-bet list: Donovan Mitchell, Devin Booker. Teams on the second night of a back-to-back: NO, NY, PHX. Priced but not in nba_all.json (no team label, no injury or minutes check): Alex Caruso, Baba Miller, Cody Williams, Craig Porter Jr., Dejounte Murray, Julian Strawther, Kasparas Jakucionis, Keegan Murray, Kevin Porter Jr., Matisse Thybulle, Ousmane Dieng, Ryan Dunn, T.J. McConnell, Zuby Ejiofor. Stat coverage: pts 102, reb 94, 3s 78, pra 84 of 102 players.
 
-Ladder pool: ladder_picks/2026-12-31.json, 66 of 66 legs carry a real DraftKings price, all match this sheet's feed, shortest -448. 14 of them are on a back-to-back team (NY) and cannot be used.
+Ladder pool: ladder_picks/2026-12-31.json, 66 of 66 legs carry a real DraftKings price, all match this sheet's feed, shortest -448. 14 of them are on a back-to-back team (NY) and cannot be used. 29 are in games still to come and not on a back-to-back or injury list. No Ladder was posted today.
 
-Best card (nba_picks.json): not locked yet, so no Best prices to check.
+Best card (nba_picks.json): locked 2026-12-31 21:08 UTC with 4 picks and NO prices (all model lines, price null). Feed prices for the exact rungs: Jared McCain 2+ threes -396, Mikel Brown Jr. 2+ threes -435, Giannis Antetokounmpo 8+ reb -1200, Day'Ron Sharpe 6+ reb -640. All four are shorter than -300, so 0 of 4 fit the Best 5 limit as locked.
 
 ## Milwaukee Bucks at Atlanta Hawks
 AJ Green (MIL) | pts: 6+ -489, 8+ -231, 10+ -115, 12+ +121, 15+ +247, 18+ +480, 20+ +710, 25+ +1980 | reb: 3+ -115, 4+ +205, 5+ +459, 6+ +950, 7+ +1800, 8+ +2800 | 3s: 1+ -2400, 2+ -428, 3+ -156, 4+ +140, 5+ +286, 6+ +570, 7+ +1040, 8+ +1960, 9+ +2900 | pra: 10+ -485, 15+ -126, 20+ +233, 25+ +610, 30+ +1480
