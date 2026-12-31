@@ -21,7 +21,7 @@
 - Before any spread, moneyline or team total is judged or posted, confirm both starting quarterbacks (NFL) or the top two scorers on both teams (NBA) on the same-day report.
 - When Best 5 is skipped, the push must list every priced prop at -300 or longer with an 8 of 10 record, so the owner can pick well before tip.
 - Soft defenses captions name the position in the stat, such as 'most rushing yards to running backs', because nfl_dvp.json ranks yards by position, not team totals. On Top 15 and lottery posts, ig_top15.py gives tight ends the wideout stat: if a tight end's reason says 'wideouts', drop him with the exclude list.
-- Before committing to main, check that no daily.yml run is in progress; if one is, wait for it to finish, because a commit mid-run makes its data push fail.
+- Before every commit to main, check that no daily.yml run is in progress; if one is, wait for it to finish, because a commit mid-run makes its data push fail. From 4:00 to 4:25 PM ET, wait for the 4 PM card build to finish first.
 - prop_finder.py loses the price of any player whose name ends in Jr. or III, so look him up in ceo/PRICES.md before calling his prop unpriced. Fixed in the code on Dec 28; if a priced player still shows no price, check ceo/PRICES.md.
 - Before any NBA post, drop every player whose games_this_season in nba_all.json is under 10: his last 10 is mostly last season.
 - When a Ladder posts, write result 'pending', stake, pays and day_count in ladder_state.json, never a null result: the cashed job only runs on 'pending', so null hides a win.

@@ -167,3 +167,19 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 33 update: NFL touchdown prices still fail, 0 of 630 players priced after the 21:07 UTC build. Thursday TD picks are due Dec 31. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
 
 22 update: Dec 29 reach summed to 24 across 5 posts (44 views) at about 9:45 PM. Followers 21, down from 22. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+## 2026-12-30 (improve, 9:40 PM)
+
+43. [open] The Dec 30 NBA card on the site never locked. The 4 PM build (run 52841652650) started at 4:16:29 PM ET, the line desk committed to main 9 seconds later, and the build's save was rejected. A lesson already said to check for a running build, but the two started almost together, so tonight's lesson adds a 4:00 to 4:25 PM ET hold on commits. Instagram was not affected. Needs owner: add git pull --rebase before the push in daily.yml, and allow one retry when only the save step fails (board #15).
+
+28 update: no Ladder on Dec 30 (audit grade F). Rung 2 had one prop on the board, Shamet 2+ threes -163, and could not reach +100. The filters worked, so no lesson. The climb is alive at Rung 2. Still needs owner: what to do on short boards.
+
+13 update: the audit marked the Dec 30 Best 3 reel down (B) for not being a carousel, same as Dec 29. Still needs owner: say if the reel is the format now.
+
+25 update: results_reel skipped on Dec 30, no silent builder exists. Still needs owner: build one or retire the step.
+
+33 update: NFL touchdown prices still fail, 0 of 630 players priced on main. Thursday TD picks are due Dec 31 at 5:40 PM ET. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+34 update: Rung 1 cashed on Dec 29 after the last tick, so it got no cashed reel. The Dec 30 Results post shows it. Still needs owner: approve a late cashed check.
+
+22 update: Dec 30 reach summed to 12 across 2 posts (46 views) at about 9:42 PM. Followers 23, up from 21. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.

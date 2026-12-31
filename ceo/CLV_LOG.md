@@ -102,3 +102,6 @@
 2026-12-29 | Best | Devin Vassell 2+ threes | posted -171 | market 1.5 at -171, 1:06 PM ET | close n/a
 2026-12-29 | Best | Isaiah Hartenstein 11+ rebounds | posted -152 | market 11.5 at -103, 1:06 PM ET | close n/a
 2026-12-29 | Best | Matas Buzelis 2+ threes | posted -178 | market 1.5 at -178, 1:06 PM ET | close n/a
+2026-12-30 | Best | Landry Shamet 2+ threes | posted -163 | market 1.5 at -163, 1:06 PM ET | close n/a
+2026-12-30 | Best | Brandin Podziemski 2+ threes | posted -290 | market 2.5 at +100, 1:06 PM ET | close n/a
+2026-12-30 | Best | Ausar Thompson 7+ rebounds | posted -242 | market 8.5 at +107, 1:06 PM ET | close n/a
