@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-31",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "4683778",
+   "name": "Jared McCain",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -396,
+   "priced_at": "2026-12-31 21:08 UTC",
+   "break_even": 0.798,
+   "floor_record": "114-36",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "5101761",
+   "name": "Mikel Brown Jr.",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -435,
+   "priced_at": "2026-12-31 21:08 UTC",
+   "break_even": 0.813,
+   "floor_record": "114-36",
+   "pays": false,
+   "main_line": 2.5
+  },
+  {
+   "pid": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "stat": "reb",
+   "line": 7.5,
+   "price": -1200,
+   "priced_at": "2026-12-31 21:08 UTC",
+   "break_even": 0.923,
+   "floor_record": "114-36",
+   "pays": false,
+   "main_line": 12.5
+  },
+  {
+   "pid": "4432194",
+   "name": "Day'Ron Sharpe",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -640,
+   "priced_at": "2026-12-31 21:08 UTC",
+   "break_even": 0.865,
+   "floor_record": "114-36",
+   "pays": false,
+   "main_line": 8.5
+  }
+ ]
+}

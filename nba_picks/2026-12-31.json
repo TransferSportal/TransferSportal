@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-31",
+ "made_at": "2026-12-31 21:08 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4683778",
+   "name": "Jared McCain",
+   "team": "OKC",
+   "pos": "G",
+   "opp": "MIA",
+   "home": true,
+   "tip": "2027-01-01T01:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 3.4,
+   "avg": 2.3,
+   "l5": 3.8,
+   "l10": 3.6,
+   "sd10": null,
+   "z": null,
+   "score": 8.711,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.131,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.039,
+   "teammates_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Cason Wallace"
+   ],
+   "opp_out": [],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     21,
+     29
+    ],
+    "floor10": 2,
+    "floor20": 1,
+    "cushion": 0,
+    "h2h": [
+     2,
+     2
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.4 tonight. Cleared 2 in 10 of his last 10 and 16 of his last 20. MIA gives up 13 percent more threes than average to his position. Teammates out: Chet Holmgren, Ajay Mitchell, Cason Wallace. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5101761",
+   "name": "Mikel Brown Jr.",
+   "team": "BKN",
+   "pos": "G",
+   "opp": "SAC",
+   "home": false,
+   "tip": "2026-12-31T23:00Z",
+   "b2b": false,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 3.0,
+   "avg": 2.7,
+   "l5": 3.0,
+   "l10": 3.6,
+   "sd10": null,
+   "z": null,
+   "score": 7.07,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.108,
+   "allow_edge": null,
+   "fav": "BKN",
+   "blowout": false,
+   "def": 1.032,
+   "teammates_out": [],
+   "opp_out": [
+    "De'Andre Hunter"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     17,
+     21
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 3.0 tonight. Cleared 2 in 9 of his last 10 and 15 of his last 20. SAC gives up 11 percent more threes than average to his position. Close game, 4.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3032977",
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "pos": "F",
+   "opp": "OKC",
+   "home": false,
+   "tip": "2027-01-01T01:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 7.5,
+   "floor": 8,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 11.5,
+   "avg": 10.7,
+   "l5": 8.8,
+   "l10": 11.8,
+   "sd10": 4.1,
+   "z": null,
+   "score": 6.206,
+   "spread": 2.5,
+   "model_margin": null,
+   "matchup": 1.087,
+   "allow_edge": null,
+   "fav": "OKC",
+   "blowout": false,
+   "def": 1.026,
+   "teammates_out": [],
+   "opp_out": [
+    "Chet Holmgren",
+    "Ajay Mitchell",
+    "Cason Wallace"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 8,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     27,
+     31
+    ],
+    "floor10": 7,
+    "floor20": 4,
+    "cushion": -1,
+    "h2h": [
+     1,
+     1
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "8+ rebounds. Model has him at 11.5 tonight. Cleared 8 in 9 of his last 10 and 18 of his last 20. OKC gives up 9 percent more rebounds than average to his position. Close game, 2.5 points either way, so he should play to the end."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4432194",
+   "name": "Day'Ron Sharpe",
+   "team": "BKN",
+   "pos": "C",
+   "opp": "SAC",
+   "home": false,
+   "tip": "2026-12-31T23:00Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 5.5,
+   "floor": 6,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.75,
+   "n20": 20,
+   "proj": 8.3,
+   "avg": 7.8,
+   "l5": 7.4,
+   "l10": 9.1,
+   "sd10": 2.6,
+   "z": null,
+   "score": 5.973,
+   "spread": 4.5,
+   "model_margin": null,
+   "matchup": 1.089,
+   "allow_edge": null,
+   "fav": "BKN",
+   "blowout": false,
+   "def": 1.027,
+   "teammates_out": [],
+   "opp_out": [
+    "De'Andre Hunter"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 6,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     22,
+     27
+    ],
+    "floor10": 5,
+    "floor20": 3,
+    "cushion": -1,
+    "h2h": [
+     0,
+     0
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "6+ rebounds. Model has him at 8.3 tonight. Cleared 6 in 9 of his last 10 and 15 of his last 20. SAC gives up 9 percent more rebounds than average to his position. Close game, 4.5 points either way, so he should play to the end."
+  }
+ ]
+}
