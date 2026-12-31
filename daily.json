@@ -1,282 +1,282 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "nfl": {
   "flags": [
    {
     "player": "Tucker Kraft",
     "team": "GB",
     "status": "Out",
-    "note": "IR, knee, back in the offseason program. ESPN feed Dec 30"
+    "note": "IR, knee, back in the offseason program. ESPN feed Dec 31"
    },
    {
     "player": "Jayden Reed",
     "team": "GB",
     "status": "Out",
-    "note": "IR, neck, season-ending. ESPN feed Dec 30"
+    "note": "IR, neck, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Jalen Hurts",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, season over. ESPN feed Dec 30"
+    "note": "IR, season over. ESPN feed Dec 31"
    },
    {
     "player": "De'Von Achane",
     "team": "MIA",
     "status": "Out",
-    "note": "IR, knee ACL, season-ending. ESPN feed Dec 30"
+    "note": "IR, knee ACL, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Malik Washington",
     "team": "MIA",
     "status": "Out",
-    "note": "IR, knee ACL, season-ending. ESPN feed Dec 30"
+    "note": "IR, knee ACL, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Terry McLaurin",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, patellar tendon, season-ending. ESPN feed Dec 30"
+    "note": "IR, patellar tendon, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Dyami Brown",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, knee. ESPN feed Dec 30"
+    "note": "IR, knee. ESPN feed Dec 31"
    },
    {
     "player": "Luke McCaffrey",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, neck stinger, eligible Week 18. ESPN feed Dec 30"
+    "note": "IR, neck stinger, eligible Week 18. ESPN feed Dec 31"
    },
    {
     "player": "Jaxson Dart",
     "team": "NYG",
     "status": "Out",
-    "note": "IR, knee, season over. ESPN feed Dec 30"
+    "note": "IR, knee, season over. ESPN feed Dec 31"
    },
    {
     "player": "Deshaun Watson",
     "team": "CLE",
     "status": "Out",
-    "note": "IR, left knee, season-ending. ESPN feed Dec 30"
+    "note": "IR, left knee, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Puka Nacua",
     "team": "LA",
     "status": "Out",
-    "note": "IR, knee. ESPN feed Dec 30"
+    "note": "IR, knee. ESPN feed Dec 31"
    },
    {
     "player": "Terrance Ferguson",
     "team": "LA",
     "status": "Out",
-    "note": "IR, ankle, will not be activated this season. ESPN feed Dec 30"
+    "note": "IR, ankle, will not be activated this season. ESPN feed Dec 31"
    },
    {
     "player": "Davis Allen",
     "team": "LA",
     "status": "Out",
-    "note": "IR, ankle. ESPN feed Dec 30"
+    "note": "IR, ankle. ESPN feed Dec 31"
    },
    {
     "player": "A.J. Brown",
     "team": "NE",
     "status": "Out",
-    "note": "IR, hamstring, playoffs at the earliest. ESPN feed Dec 30"
+    "note": "IR, hamstring, playoffs at the earliest. ESPN feed Dec 31"
    },
    {
     "player": "Drake Maye",
     "team": "NE",
     "status": "Out",
-    "note": "Fibula. Will not practice this week per Vrabel, Dec 28. Tommy DeVito is next up. ESPN feed Dec 30"
+    "note": "Fibula. Will not practice this week per Vrabel, Dec 28. Tommy DeVito is next up. ESPN feed Dec 31"
    },
    {
     "player": "TreVeyon Henderson",
     "team": "NE",
     "status": "Out",
-    "note": "IR, illness. Has a chance to practice this week per Vrabel, Dec 28. ESPN feed Dec 30"
+    "note": "IR, illness, did not practice Wednesday per Vrabel. ESPN Dec 30"
    },
    {
     "player": "Michael Penix Jr.",
     "team": "ATL",
     "status": "Out",
-    "note": "IR, shoulder, not expected to start again this season. Daniel Jones starts. ESPN feed Dec 30"
+    "note": "IR, shoulder, not expected to start again this season. Daniel Jones starts. ESPN feed Dec 31"
    },
    {
     "player": "Kenny Gainwell",
     "team": "TB",
     "status": "Out",
-    "note": "IR, shoulder, not expected back this season per Bowles, Dec 28. ESPN feed Dec 30"
+    "note": "IR, shoulder, not expected back this season per Bowles, Dec 28. ESPN feed Dec 31"
    },
    {
     "player": "Jadarian Price",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, torn ACL, season-ending. ESPN feed Dec 30"
+    "note": "IR, torn ACL, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "George Holani",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, knee. ESPN feed Dec 30"
+    "note": "IR, knee. Practiced in full Wednesday but not activated yet. ESPN Dec 30"
    },
    {
     "player": "Drew Lock",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, elbow, season over. ESPN feed Dec 30"
+    "note": "IR, elbow, season over. ESPN feed Dec 31"
    },
    {
     "player": "David Montgomery",
     "team": "HOU",
     "status": "Out",
-    "note": "IR, foot, season-ending. Woody Marks leads the backfield. ESPN feed Dec 30"
+    "note": "IR, foot, season-ending. Woody Marks leads the backfield. ESPN feed Dec 31"
    },
    {
     "player": "Jaylin Noel",
     "team": "HOU",
     "status": "Out",
-    "note": "IR, toe surgery, season over. ESPN feed Dec 30"
+    "note": "IR, toe surgery, season over. ESPN feed Dec 31"
    },
    {
     "player": "Alec Pierce",
     "team": "IND",
     "status": "Out",
-    "note": "IR, heel. ESPN feed Dec 30"
+    "note": "IR, heel. ESPN feed Dec 31"
    },
    {
     "player": "Wan'Dale Robinson",
     "team": "TEN",
     "status": "Out",
-    "note": "IR, ankle, season over. ESPN feed Dec 30"
+    "note": "IR, ankle, season over. ESPN feed Dec 31"
    },
    {
     "player": "Tyjae Spears",
     "team": "TEN",
     "status": "Out",
-    "note": "IR, knee. ESPN feed Dec 30"
+    "note": "IR, knee. ESPN feed Dec 31"
    },
    {
     "player": "Lamar Jackson",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, thumb. Will not play in the final two games, reported Dec 28. Jacoby Brissett starts. ESPN feed Dec 30"
+    "note": "IR, thumb. Will not play in the final two games, reported Dec 28. Jacoby Brissett starts. ESPN feed Dec 31"
    },
    {
     "player": "Tyler Huntley",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, toe, season over. ESPN feed Dec 30"
+    "note": "IR, toe, season over. ESPN feed Dec 31"
    },
    {
     "player": "Devontez Walker",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, knee. ESPN feed Dec 30"
+    "note": "IR, knee. ESPN feed Dec 31"
    },
    {
     "player": "Rashod Bateman",
     "team": "BAL",
     "status": "Out",
-    "note": "Commissioner Exempt List. ESPN feed Dec 30"
+    "note": "Commissioner Exempt List. ESPN feed Dec 31"
    },
    {
     "player": "Michael Wilson",
     "team": "ARI",
     "status": "Out",
-    "note": "IR, neck, season-ending. ESPN feed Dec 30"
+    "note": "IR, neck, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Gardner Minshew",
     "team": "ARI",
     "status": "Out",
-    "note": "IR, elbow, season-ending. ESPN feed Dec 30"
+    "note": "IR, elbow, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Cole Kmet",
     "team": "CHI",
     "status": "Out",
-    "note": "IR, knee, season-ending. ESPN feed Dec 30"
+    "note": "IR, knee, season-ending. ESPN feed Dec 31"
    },
    {
     "player": "Josh Palmer",
     "team": "BUF",
     "status": "Out",
-    "note": "IR, hamstring. Listed on IR by NBC Sports Dec 29, not on the ESPN feed Dec 30"
+    "note": "IR, hamstring. Will not be designated to return this week per Brady. CBS Sports Dec 30"
    },
    {
     "player": "Xavier Legette",
     "team": "CAR",
     "status": "Out",
-    "note": "IR, knee, cannot return in the regular season. ESPN feed Dec 30"
+    "note": "IR, knee, cannot return in the regular season. ESPN feed Dec 31"
    },
    {
     "player": "Tyquan Thornton",
     "team": "KC",
     "status": "Out",
-    "note": "IR, ankle. ESPN feed Dec 30"
+    "note": "IR, ankle. ESPN feed Dec 31"
    },
    {
     "player": "Jalen Royals",
     "team": "KC",
     "status": "Out",
-    "note": "IR, ankle, can be activated this week. ESPN feed Dec 30"
+    "note": "IR, ankle, can be activated this week. ESPN feed Dec 31"
    },
    {
     "player": "Barion Brown",
     "team": "NO",
-    "status": "Doubtful",
-    "note": "Knee. Missed Week 16. ESPN feed Dec 30"
+    "status": "Questionable",
+    "note": "Knee, limited Wednesday. Missed Week 16. NFL.com report Dec 30"
    },
    {
     "player": "Tyler Shough",
     "team": "NO",
     "status": "Out",
-    "note": "Right shoulder. Ruled out for Sunday per Moore, Dec 28. Spencer Rattler starts. ESPN feed Dec 30"
+    "note": "Right shoulder, going on IR. Spencer Rattler starts. ESPN Dec 30"
    },
    {
     "player": "Mason Rudolph",
     "team": "PIT",
     "status": "Out",
-    "note": "Hamstring. ESPN lists him Out. Drew Allar starts Sunday. ESPN feed Dec 30"
+    "note": "Hamstring, did not practice Wednesday. Drew Allar starts Sunday. steelers.com Dec 30"
    },
    {
     "player": "Joe Milton III",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, ankle, season over. Tanner McKee is the starter. ESPN feed Dec 30"
+    "note": "IR, ankle, season over. Tanner McKee is the starter. ESPN feed Dec 31"
    },
    {
     "player": "Treylon Burks",
     "team": "WAS",
     "status": "Questionable",
-    "note": "Quadriceps, did not practice Tuesday. NFL.com report Dec 29"
+    "note": "Quadriceps, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Saquon Barkley",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, neck, season over. ESPN feed Dec 30"
+    "note": "IR, neck, season over. ESPN feed Dec 31"
    },
    {
     "player": "Zach Charbonnet",
     "team": "SEA",
     "status": "Questionable",
-    "note": "Concussion. Macdonald is optimistic he plays Sunday, Dec 28. ESPN feed Dec 30"
+    "note": "Concussion, full practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Davante Adams",
     "team": "LA",
     "status": "Out",
-    "note": "IR, hamstring. Less likely than likely to play Sunday per McVay, Dec 28. ESPN feed Dec 30"
+    "note": "IR, hamstring. Will not practice this week per McVay. ESPN Dec 30"
    },
    {
     "player": "Drake London",
     "team": "ATL",
     "status": "Questionable",
-    "note": "Concussion protocol, limited Wednesday. Needs a full practice to be cleared. atlantafalcons.com Dec 30"
+    "note": "Concussion protocol, limited Wednesday, trending the right way per Stefanski. ESPN Dec 30"
    },
    {
     "player": "Bucky Irving",
@@ -285,82 +285,70 @@
     "note": "Ankle and personal. ESPN lists him Out, posted that he will not play for Tampa Bay again. Sean Tucker is next up. Yahoo Dec 29"
    },
    {
-    "player": "Isiah Pacheco",
-    "team": "DET",
-    "status": "Questionable",
-    "note": "Ankle. Inactive Monday night. ESPN feed Dec 30"
-   },
-   {
     "player": "Kedon Slovis",
     "team": "ARI",
     "status": "Questionable",
-    "note": "Abdomen. Missed Week 16. ESPN feed Dec 30"
+    "note": "Chest, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Darren Waller",
     "team": "CAR",
     "status": "Questionable",
-    "note": "Knee. ESPN feed Dec 30"
+    "note": "Knee, limited Wednesday after missing two weeks. panthers.com Dec 30"
    },
    {
     "player": "Tre Harris",
     "team": "LAC",
     "status": "Questionable",
-    "note": "Back, limited Tuesday. NFL.com report Dec 29"
+    "note": "Back, limited Wednesday. ESPN Dec 30"
    },
    {
     "player": "Jalen Reagor",
     "team": "MIA",
     "status": "Questionable",
-    "note": "Groin. Missed Week 16. ESPN feed Dec 30"
+    "note": "Groin, limited Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "Carnell Tate",
     "team": "TEN",
     "status": "Questionable",
-    "note": "Ankle. Missed Week 16. ESPN feed Dec 30"
+    "note": "Ankle, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Mike Evans",
     "team": "SF",
     "status": "Questionable",
-    "note": "Achilles. Shanahan would not rule him out for Sunday, Dec 28. ESPN feed Dec 30"
+    "note": "Achilles, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Deebo Samuel Sr.",
     "team": "SF",
     "status": "Questionable",
-    "note": "Shoulder. Shanahan would not rule him out for Sunday, Dec 28. ESPN feed Dec 30"
+    "note": "Shoulder, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "LeQuint Allen Jr.",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Shoulder, limited in Tuesday walkthrough. NFL.com report Dec 29"
+    "note": "Shoulder, limited Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "Jake Ferguson",
     "team": "DAL",
     "status": "Out",
-    "note": "IR, knee, season over. ESPN feed Dec 30"
-   },
-   {
-    "player": "Darnell Mooney",
-    "team": "NYG",
-    "status": "Questionable",
-    "note": "Knee. Missed Week 16. ESPN feed Dec 30"
+    "note": "IR, knee, season over. ESPN feed Dec 31"
    },
    {
     "player": "Kameron Johnson",
     "team": "TB",
     "status": "Out",
-    "note": "IR, ankle. ESPN feed Dec 30"
+    "note": "IR, ankle. ESPN feed Dec 31"
    },
    {
     "player": "Pat Freiermuth",
     "team": "PIT",
     "status": "Questionable",
-    "note": "Knee and hamstring. Missed Week 16. ESPN feed Dec 30"
+    "note": "Knee and hamstring, limited Wednesday. ESPN Dec 30"
    },
    {
     "player": "Michael Mayer",
@@ -372,37 +360,25 @@
     "player": "Travis Hunter",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Thumb, limited in Tuesday walkthrough. NFL.com report Dec 29"
+    "note": "Thumb, limited Wednesday, day to day per Coen. ESPN Dec 30"
    },
    {
     "player": "Josh Oliver",
     "team": "MIN",
     "status": "Out",
-    "note": "IR, biceps. ESPN feed Dec 30"
+    "note": "IR, biceps. Full practice Wednesday but not activated yet. ESPN Dec 30"
    },
    {
     "player": "Camden Brown",
     "team": "DAL",
     "status": "Out",
-    "note": "IR, collarbone. ESPN feed Dec 30"
-   },
-   {
-    "player": "Isaac Guerendo",
-    "team": "SF",
-    "status": "Out",
-    "note": "Pectoral. ESPN lists him Out. ESPN feed Dec 30"
-   },
-   {
-    "player": "Jahmyr Gibbs",
-    "team": "DET",
-    "status": "Questionable",
-    "note": "Hip bone bruise. Says he plans to play Sunday. Lions have not practiced yet. ESPN Dec 29"
+    "note": "IR, collarbone. ESPN feed Dec 31"
    },
    {
     "player": "CeeDee Lamb",
     "team": "DAL",
     "status": "Questionable",
-    "note": "Concussion, in the protocol. ESPN Dec 28. Still listed on ESPN Dec 30"
+    "note": "Concussion protocol, did not take part in Wednesday's walkthrough. ESPN Dec 30"
    },
    {
     "player": "Kyle Monangai",
@@ -414,85 +390,79 @@
     "player": "Brian Thomas Jr.",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Hamstring, did not practice Tuesday. NFL.com report Dec 29"
+    "note": "Hamstring, did not practice Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "Josh Cameron",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Neck, limited in Tuesday walkthrough. NFL.com report Dec 29"
+    "note": "Neck, limited Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "Mike Washington Jr.",
     "team": "LV",
     "status": "Questionable",
-    "note": "Concussion, left Sunday. ESPN feed Dec 30"
+    "note": "Concussion protocol, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Ian Thomas",
     "team": "LV",
     "status": "Questionable",
-    "note": "Head, left Sunday. ESPN feed Dec 30"
+    "note": "Concussion protocol, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Colby Parkinson",
     "team": "LA",
     "status": "Questionable",
-    "note": "Hip. ESPN Dec 28. Still listed on ESPN Dec 30"
+    "note": "Hip, limited Wednesday. ESPN Dec 30"
    },
    {
     "player": "J.J. McCarthy",
     "team": "NYG",
     "status": "Out",
-    "note": "Fractured right thumb. Jameis Winston starts Sunday vs DAL per Harbaugh. giants.com Dec 29. Still listed on ESPN Dec 30"
+    "note": "Fractured right thumb. Jameis Winston starts Sunday vs DAL per Harbaugh. giants.com Dec 29. Still listed on ESPN Dec 31"
    },
    {
     "player": "Geno Smith",
     "team": "NYJ",
     "status": "Questionable",
-    "note": "Low-grade MCL sprain, status decided later this week. Cade Klubnik is next up. ESPN Dec 28. Still listed on ESPN Dec 30"
+    "note": "Knee, limited Wednesday. Cade Klubnik is next up. ESPN Dec 30"
    },
    {
     "player": "Malik Willis",
     "team": "MIA",
     "status": "Out",
-    "note": "IR as of Dec 29. Core muscle surgery, season over. Kyle McCord is next up. Yahoo Dec 29. Still listed on ESPN Dec 30"
+    "note": "IR as of Dec 29. Core muscle surgery, season over. Kyle McCord is next up. Yahoo Dec 29. Still listed on ESPN Dec 31"
    },
    {
     "player": "Luke Schoonmaker",
     "team": "DAL",
     "status": "Out",
-    "note": "High ankle sprain, expected to miss the last two games. ESPN Dec 28. Still listed on ESPN Dec 30"
+    "note": "High ankle sprain, expected to miss the last two games. ESPN Dec 28. Still listed on ESPN Dec 31"
    },
    {
     "player": "Dalton Kincaid",
     "team": "BUF",
     "status": "Questionable",
-    "note": "Hip, good news on the evaluation. ESPN Dec 28. Still listed on ESPN Dec 30"
+    "note": "Hip, limited Wednesday. ESPN Dec 30"
    },
    {
     "player": "DJ Moore",
     "team": "BUF",
     "status": "Questionable",
-    "note": "Knee, good news on the evaluation. ESPN Dec 28. Still listed on ESPN Dec 30"
-   },
-   {
-    "player": "Chris Rodriguez Jr.",
-    "team": "JAX",
-    "status": "Questionable",
-    "note": "Neck, limited in Tuesday walkthrough. NFL.com report Dec 29"
+    "note": "Knee, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Xavier Worthy",
     "team": "KC",
     "status": "Questionable",
-    "note": "Left shoulder, did not practice Tuesday and will not practice Wednesday per Reid. ESPN Dec 29"
+    "note": "Shoulder, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Stefon Diggs",
     "team": "WAS",
     "status": "Questionable",
-    "note": "Illness, did not practice Tuesday. NFL.com report Dec 29"
+    "note": "Illness, did not practice Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "David Martin-Robinson",
@@ -504,302 +474,452 @@
     "player": "Keleki Latu",
     "team": "BUF",
     "status": "Questionable",
-    "note": "ESPN lists him Questionable, no detail. Out with a thumb injury in Week 16. ESPN feed Dec 30"
+    "note": "Did not practice Wednesday. NFL.com report Dec 30"
    },
    {
     "player": "Marlin Klein",
     "team": "HOU",
     "status": "Questionable",
-    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 30"
+    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 31"
    },
    {
     "player": "Tank Dell",
     "team": "HOU",
     "status": "Questionable",
-    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 30"
+    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 31"
    },
    {
     "player": "Will Shipley",
     "team": "PHI",
     "status": "Questionable",
-    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 30"
+    "note": "Abdomen, did not practice Wednesday. ESPN Dec 30"
    },
    {
     "player": "Darius Cooper",
     "team": "PHI",
     "status": "Questionable",
-    "note": "ESPN lists him Questionable, no detail. ESPN feed Dec 30"
+    "note": "Knee, did not practice Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Trey McBride",
+    "team": "ARI",
+    "status": "Questionable",
+    "note": "Knee, limited Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Kyle Pitts",
+    "team": "ATL",
+    "status": "Questionable",
+    "note": "Foot, limited Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "DeVonta Smith",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Calf, did not practice Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Emanuel Wilson",
+    "team": "SEA",
+    "status": "Questionable",
+    "note": "Shoulder, limited Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Audric Estime",
+    "team": "NO",
+    "status": "Questionable",
+    "note": "Illness, did not practice Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Ollie Gordon II",
+    "team": "MIA",
+    "status": "Questionable",
+    "note": "Ankle, limited Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Tyler Goodson",
+    "team": "DAL",
+    "status": "Questionable",
+    "note": "Knee, limited Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Dawson Knox",
+    "team": "BUF",
+    "status": "Questionable",
+    "note": "Ankle, did not practice Wednesday. ESPN Dec 30"
+   },
+   {
+    "player": "Jonathan Mingo",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Ankle, tendon surgery expected next week. ESPN Dec 30"
    }
   ],
-  "notes": "Update 4 PM Dec 30: Bijan Robinson (knee) practiced in full Wednesday, so his flag is off. Samaje Perine is off the Bengals report, so his flag is off. Drake London stays Questionable, limited in the concussion protocol. No current card pick is flagged. Jahmyr Gibbs (hip) says he plans to play but is Questionable until the Lions practice. CeeDee Lamb is in the concussion protocol. Michael Mayer went on IR, so Brock Bowers should see more snaps. Chris Rodriguez Jr. (neck) was limited, which helps Bhayshul Tuten. Six teams have filed a Week 17 practice report so far."
+  "notes": "Morning check Dec 31. Jahmyr Gibbs (hip) went through Wednesday's walkthrough in full and is off the Lions report, so his flag is off. Isiah Pacheco, Chris Rodriguez Jr., Darnell Mooney and Isaac Guerendo also practiced in full Wednesday and come off. Christian McCaffrey, Chuba Hubbard and Jaxon Smith-Njigba sat out Wednesday for rest only, so no flag. Chase Brown and Joe Burrow have no game status for tonight's BAL at CIN game. New this morning: DeVonta Smith, Trey McBride, Kyle Pitts and Emanuel Wilson are Questionable. Houston and Green Bay play Monday and have not filed a practice report."
  },
  "nba": {
   "flags": [
    {
+    "player": "De'Aaron Fox",
+    "team": "SA",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Keldon Johnson",
+    "team": "SA",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jayden Quaintance",
+    "team": "SA",
+    "status": "Out",
+    "note": "Right Knee Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Kon Knueppel",
+    "team": "CHA",
+    "status": "Out",
+    "note": "Left Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Coby White",
+    "team": "CHA",
+    "status": "Out",
+    "note": "Left Groin Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Bradley Beal",
+    "team": "LAC",
+    "status": "Out",
+    "note": "Right Knee Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Darius Garland",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Left Ankle Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Baba Miller",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Right Foot Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jordan Miller",
+    "team": "LAC",
+    "status": "Out",
+    "note": "Left Rotator Cuff Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Keaton Wagler",
+    "team": "LAC",
+    "status": "Questionable",
+    "note": "Left Shoulder Soreness. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "status": "Out",
+    "note": "Low Back Stress Reaction. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jaylon Tyson",
+    "team": "CLE",
+    "status": "Out",
+    "note": "Right Ankle Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Out",
+    "note": "Left Ankle Synovitis. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Kyle Kuzma",
+    "team": "MIL",
+    "status": "Out",
+    "note": "Right Oblique Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Ryan Rollins",
+    "team": "MIL",
+    "status": "Out",
+    "note": "Lumbar Spine Spasm. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Myles Turner",
+    "team": "MIL",
+    "status": "Out",
+    "note": "Right MCL Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Foot Fracture. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jalen Johnson",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Ankle Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Asa Newell",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Great Toe Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Henri Veesaar",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Right ACL Repair / Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Aaron Wiggins",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Achilles Tendinitis. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Paolo Banchero",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Right High Ankle Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Goga Bitadze",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Left Pectoral Tendon Rupture. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Left Knee Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Left Ankle Injury Recovery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Noah Penda",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Right Hamstring, partial tear. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Franz Wagner",
+    "team": "ORL",
+    "status": "Out",
+    "note": "Left Ankle Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Quenton Jackson",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left 5th Metatarsal Fracture. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "T.J. McConnell",
+    "team": "IND",
+    "status": "Questionable",
+    "note": "Left Hamstring Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Ben Sheppard",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left Meniscus Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Trevon Brazile",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Right Thumb Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Illness. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Derrick Jones Jr.",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Right Adductor Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Left Thumb Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Joan Beringer",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Left Knee Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Anthony Edwards",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Knee Arthroscopy. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Bones Hyland",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Ankle Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Shoulder Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Left Wrist Contusion. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Nolan Traore",
+    "team": "BKN",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Leaky Black",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Left Plantar Fasciitis. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "De'Andre Hunter",
+    "team": "SAC",
+    "status": "Questionable",
+    "note": "Right Hip Soreness. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Keegan Murray",
+    "team": "SAC",
+    "status": "Questionable",
+    "note": "Left Ankle Injury Management. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Ben Simmons",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Right Achilles Tendon Repair / Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Gabe Vincent",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Right MCL Sprain. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Cameron Carr",
+    "team": "LAL",
+    "status": "Probable",
+    "note": "Right Hip Contusion. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Chet Holmgren",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Right Knee Injury Recovery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Ajay Mitchell",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Knee, torn ACL and MCL. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Thomas Sorber",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Right Knee Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Cason Wallace",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Shoulder Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
+    "player": "Jalen Williams",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Ankle Surgery. NBA official report Dec 31, 9:00 AM ET"
+   },
+   {
     "player": "Saddiq Bey",
     "team": "NO",
-    "status": "Out",
-    "note": "Illness. NBA official report Dec 30, 4:15 PM ET"
+    "status": "Questionable",
+    "note": "Illness, sat out Wednesday. Team has not filed for tonight. ESPN feed Dec 31"
    },
    {
     "player": "Michael Porter Jr.",
     "team": "NO",
     "status": "Questionable",
-    "note": "Illness. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "John Collins",
-    "team": "DET",
-    "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Tendinopathy. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jalen Duren",
-    "team": "DET",
-    "status": "Questionable",
-    "note": "Right Hamstring Injury Management. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Taurean Prince",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Arthroscopy. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Tolu Smith",
-    "team": "DET",
-    "status": "Questionable",
-    "note": "Right Knee Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Justin Champagnie",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Anthony Davis",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Not With Team, trade to Golden State agreed Dec 29. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Kyshawn George",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Right Groin Strain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Will Riley",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Migraine. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Tristan Vukcevic",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Left Hip Impingement. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jamir Watkins",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Left ACL Repair / Surgery. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Right Knee Strain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Nate Bittle",
-    "team": "TOR",
-    "status": "Questionable",
-    "note": "Right Shin / Tibia Inflammation. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Trayce Jackson-Davis",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Left Knee Surgery. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Immanuel Quickley",
-    "team": "TOR",
-    "status": "Questionable",
-    "note": "Right Finger Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Devin Carter",
-    "team": "BOS",
-    "status": "Out",
-    "note": "Right Wrist Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Mohamed Diawara",
-    "team": "NY",
-    "status": "Out",
-    "note": "Left Calf Strain. NBA official report Dec 30, 4:15 PM ET"
+    "note": "Illness, sat out Wednesday. Team has not filed for tonight. ESPN feed Dec 31"
    },
    {
     "player": "Miles McBride",
     "team": "NY",
     "status": "Out",
-    "note": "Left Athletic Pubalgia. NBA official report Dec 30, 4:15 PM ET"
+    "note": "Groin, not on the road trip. Team has not filed for tonight. ESPN feed Dec 31"
    },
    {
-    "player": "Josh Green",
-    "team": "UTAH",
+    "player": "Mohamed Diawara",
+    "team": "NY",
     "status": "Out",
-    "note": "Right Ankle Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jusuf Nurkic",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Foot / Heel Injury Management. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Darryn Peterson",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Adductor Strain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Dillon Brooks",
-    "team": "PHX",
-    "status": "Out",
-    "note": "Left Knee Tendon Strain. NBA official report Dec 30, 4:15 PM ET"
+    "note": "Calf, sat out Wednesday, return listed as Jan 6. Team has not filed for tonight. ESPN feed Dec 31"
    },
    {
     "player": "Koa Peat",
     "team": "PHX",
     "status": "Out",
-    "note": "Left Ankle Boney Edema. NBA official report Dec 30, 4:15 PM ET"
+    "note": "Ankle, sat out Wednesday, return listed as Jan 7. Team has not filed for tonight. ESPN feed Dec 31"
+   },
+   {
+    "player": "Dillon Brooks",
+    "team": "PHX",
+    "status": "Out",
+    "note": "Knee, sat out Wednesday, return listed as Jan 8. Team has not filed for tonight. ESPN feed Dec 31"
    },
    {
     "player": "Mark Williams",
     "team": "PHX",
     "status": "Out",
-    "note": "Left Shoulder Surgery. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jimmy Butler III",
-    "team": "GS",
-    "status": "Out",
-    "note": "Right ACL Repair / Surgery. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Stephen Curry",
-    "team": "GS",
-    "status": "Out",
-    "note": "Right Knee Contusion / Bone Bruise. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Draymond Green",
-    "team": "GS",
-    "status": "Out",
-    "note": "Not With Team, trade to Washington agreed Dec 29. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "De'Anthony Melton",
-    "team": "GS",
-    "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Moses Moody",
-    "team": "GS",
-    "status": "Out",
-    "note": "Not With Team, trade to Washington agreed Dec 29. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Kristaps Porzingis",
-    "team": "GS",
-    "status": "Out",
-    "note": "Not With Team, trade to Washington agreed Dec 29. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Will Richard",
-    "team": "GS",
-    "status": "Questionable",
-    "note": "Left Low Back Soreness. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jalen Smith",
-    "team": "CHI",
-    "status": "Out",
-    "note": "Left Calf Strain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Ariel Hukporti",
-    "team": "PHI",
-    "status": "Out",
-    "note": "Right Achilles Tendon Rupture. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "LeBron James",
-    "team": "PHI",
-    "status": "Out",
-    "note": "Low Back/Sciatica Management. NBA official report Dec 30, 4:15 PM ET, and Sixers Wire Dec 30"
-   },
-   {
-    "player": "Joel Embiid",
-    "team": "PHI",
-    "status": "Out",
-    "note": "Left Ankle Sprain/Bone Bruise Injury Management. NBA official report Dec 30, 4:15 PM ET, and PhillyVoice Dec 30"
-   },
-   {
-    "player": "Gary Payton II",
-    "team": "GS",
-    "status": "Questionable",
-    "note": "Left Knee Effusion / Swelling. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Jaxson Hayes",
-    "team": "UTAH",
-    "status": "Questionable",
-    "note": "Left Knee Tendinitis. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Kevin Durant",
-    "team": "HOU",
-    "status": "Out",
-    "note": "Listed Out, back to back. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Fred VanVleet",
-    "team": "HOU",
-    "status": "Out",
-    "note": "Right Knee Injury Management. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Alperen Sengun",
-    "team": "HOU",
-    "status": "Questionable",
-    "note": "Right Hand Sprain. NBA official report Dec 30, 4:15 PM ET"
-   },
-   {
-    "player": "Tari Eason",
-    "team": "HOU",
-    "status": "Questionable",
-    "note": "Left IT Band Tightness. NBA official report Dec 30, 4:15 PM ET"
+    "note": "Left shoulder surgery. Team has not filed for tonight. ESPN feed Dec 31"
    }
   ],
-  "notes": "6 games tonight. Tags are from the 4:15 PM ET official report, the first one with Houston on it. All 12 teams have filed. Jaylen Brown (hamstring) sat Dec 29 and is not on tonight's report. Nic Claxton and Zach Collins (CHI) are Probable. Anthony Davis was traded to Golden State for Draymond Green, Kristaps Porzingis and Moses Moody, and none of them play tonight."
+  "notes": "9 games today, 5 of them tip by 4:00 PM ET, starting with San Antonio at Charlotte at 1:00 PM ET. Tags are from the 9:00 AM ET official report. New Orleans, New York and Phoenix played last night and have not filed, so their tags come from ESPN. Victor Wembanyama and Luka Doncic are not on the report."
  }
 }
