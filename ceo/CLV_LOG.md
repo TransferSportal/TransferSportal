@@ -105,3 +105,5 @@
 2026-12-30 | Best | Landry Shamet 2+ threes | posted -163 | market 1.5 at -163, 1:06 PM ET | close n/a
 2026-12-30 | Best | Brandin Podziemski 2+ threes | posted -290 | market 2.5 at +100, 1:06 PM ET | close n/a
 2026-12-30 | Best | Ausar Thompson 7+ rebounds | posted -242 | market 8.5 at +107, 1:06 PM ET | close n/a
+2026-12-31 | Ladder | none posted today | n/a | n/a | close n/a
+2026-12-31 | Best | none posted today | n/a | n/a | close n/a
