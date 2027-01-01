@@ -1,6 +1,6 @@
 # DraftKings price sheet
 
-Fetched: 2027-01-01 18:05 UTC (date 2027-01-01). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2027-01-01 13:16 ET, 62 players, 1710 alt prices, 6 of today's 6 games. Injury tags from nba_all.json generated 2027-01-01 18:09 UTC.
+Fetched: 2027-01-01 18:05 UTC (date 2027-01-01). Rewritten by the lines job each run. Prices are N+ (Over N minus 0.5). Last checked 2027-01-01 16:16 ET, 62 players, 1710 alt prices, 6 of today's 6 games. Injury tags from nba_all.json generated 2027-01-01 21:08 UTC.
 
 A player or rung not on this sheet has NO real alt price. Prices are from the one 1 PM ET pull and have not been refreshed since.
 
@@ -10,11 +10,11 @@ Tips (ET): San Antonio Spurs at Washington Wizards 5:00 PM, Orlando Magic at Det
 
 Missing (28+ minutes over his last 10, not listed Out, NO line on file): Brandon Ingram (LAC) and Brayden Burries (MIL), no injury listed, both on a back-to-back; Cooper Flagg (DAL, arm) and Daniel Gafford (DAL, knee), both doubtful. Anthony Davis is still labeled WSH in nba_all.json with no line, but the Dec 30 log has him traded to GS, so he is not counted as a gap.
 
-Priced, Day-To-Day, all questionable: Jayson Tatum (BOS, rest), Immanuel Quickley (TOR, finger), Jakob Poeltl (TOR, ribs), VJ Edgecombe (PHI, back), Alexandre Sarr (WSH, thumb), Will Riley (WSH, head), Tari Eason (HOU, thigh). Priced but listed Out: none. Priced but on the do-not-bet list: Duncan Robinson. Teams on the second night of a back-to-back: SA, ORL, LAC, MIL. Priced but not in nba_all.json (no team label, no injury or minutes check): Bilal Coulibaly, Sergio De Larrea, Joel Embiid, Kentavious Caldwell-Pope, Isaiah Joe, Kevin Porter Jr., Cameron Thomas, Jaren Jackson Jr., Josh Okogie, Lauri Markkanen, Ja'Kobe Walter. Stat coverage: pts 62, reb 60, 3s 47, pra 47 of 62 players.
+Priced but listed OUT, do not use: Jayson Tatum (BOS, rest). Priced, Day-To-Day, all questionable: Immanuel Quickley (TOR, finger), Jakob Poeltl (TOR, ribs), VJ Edgecombe (PHI, back), Alexandre Sarr (WSH, thumb), Will Riley (WSH, head), Tari Eason (HOU, thigh). Priced but on the do-not-bet list: Duncan Robinson. Teams on the second night of a back-to-back: SA, ORL, LAC, MIL. Priced but not in nba_all.json (no team label, no injury or minutes check): Bilal Coulibaly, Isaiah Joe, Kevin Porter Jr., Ja'Kobe Walter, Joel Embiid, Kentavious Caldwell-Pope, Sergio De Larrea, Cameron Thomas, Jaren Jackson Jr., Josh Okogie, Lauri Markkanen.
 
-Ladder pool: ladder_picks/2027-01-01.json, 20 of 20 legs carry a real DraftKings price, all match this sheet's feed, shortest -387. 8 of them are on a back-to-back team (ORL) and cannot be used.
+Ladder pool: ladder_picks/2027-01-01.json, 20 of 20 legs carry a real DraftKings price, all match this sheet's feed, shortest -387. 8 of them are on a back-to-back team (ORL) and cannot be used. No Ladder posted today.
 
-Best card (nba_picks.json): null, not locked yet, so no Best prices to check.
+Best card (nba_picks.json): locked 2027-01-01 21:09 UTC with 4 picks and NO prices (all model lines, price null). Feed prices for the exact rungs: Collin Murray-Boyles 5+ reb -519, Derrick White 21+ pra no exact rung (20+ is -650, 25+ is -193), Nikola Vucevic 5+ reb -532, Tristan da Silva 2+ threes -365. 0 of 4 fit the Best 5 limit of -300 as locked, and Vucevic and da Silva (ORL) are on a back-to-back.
 
 ## San Antonio Spurs at Washington Wizards
 AJ Dybantsa (WSH) | pts: 10+ -1260, 12+ -593, 15+ -248, 18+ -118, 20+ +135, 25+ +394, 30+ +1080, 35+ +2500 | reb: 3+ -3600, 4+ -980, 5+ -410, 6+ -205, 7+ -114, 8+ +150, 9+ +249, 10+ +401, 11+ +660, 12+ +1080, 13+ +1640, 14+ +2400 | 3s: 1+ -265, 2+ +166, 3+ +540, 4+ +1420, 5+ +2800 | pra: 15+ -4700, 20+ -720, 25+ -224, 28+ -123, 30+ +119, 35+ +290, 40+ +700, 45+ +1560
