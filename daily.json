@@ -279,12 +279,6 @@
     "note": "IR, ankle, can be activated this week. ESPN list Jan 1"
    },
    {
-    "player": "Barion Brown",
-    "team": "NO",
-    "status": "Questionable",
-    "note": "Knee, limited Wednesday and Thursday. NFL.com report Dec 31"
-   },
-   {
     "player": "Tyler Shough",
     "team": "NO",
     "status": "Out",
@@ -325,12 +319,6 @@
     "team": "LA",
     "status": "Out",
     "note": "IR, hamstring, did not practice Thursday. NFL.com report Dec 31"
-   },
-   {
-    "player": "Drake London",
-    "team": "ATL",
-    "status": "Questionable",
-    "note": "Concussion, full practice Thursday, no game status yet. ESPN Dec 31"
    },
    {
     "player": "Bucky Irving",
@@ -537,12 +525,6 @@
     "note": "Knee, limited Wednesday and Thursday. NFL.com report Dec 31"
    },
    {
-    "player": "Kyle Pitts",
-    "team": "ATL",
-    "status": "Questionable",
-    "note": "Foot, limited Wednesday and Thursday. NFL.com report Dec 31"
-   },
-   {
     "player": "DeVonta Smith",
     "team": "PHI",
     "status": "Questionable",
@@ -552,7 +534,7 @@
     "player": "Audric Estime",
     "team": "NO",
     "status": "Questionable",
-    "note": "Illness, listed questionable for Sunday. ESPN Jan 1"
+    "note": "Illness, back at practice Friday and officially questionable for Sunday. NOLA.com Jan 1"
    },
    {
     "player": "Tyler Goodson",
@@ -591,7 +573,7 @@
     "note": "Kidney, will not play Sunday and is expected to go on IR. NFL.com and ESPN Jan 1"
    }
   ],
-  "notes": "4 PM check Jan 1. Ruled out for Sunday today: DJ Moore, Dawson Knox, Carnell Tate, Mike Washington Jr., Ian Thomas, Sam Roush. CeeDee Lamb is Doubtful. Jahmyr Gibbs practiced Friday and is Questionable. Christian McCaffrey was not seen at Friday practice and stays Doubtful. Colby Parkinson, Pat Freiermuth and Denzel Boston have no designation, so their flags are off. Trey McBride practiced in full Friday but has no final status yet."
+  "notes": "4 PM check Jan 1. Ruled out for Sunday today: DJ Moore, Dawson Knox, Carnell Tate, Mike Washington Jr., Ian Thomas, Sam Roush. CeeDee Lamb is Doubtful. Jahmyr Gibbs practiced Friday and is Questionable. Christian McCaffrey was not seen at Friday practice and stays Doubtful. Colby Parkinson, Pat Freiermuth and Denzel Boston have no designation, so their flags are off. Trey McBride practiced in full Friday but has no final status yet. Drake London, Kyle Pitts and Barion Brown have no designation on the final ATL and NO reports, so their flags are off."
  },
  "nba": {
   "flags": [
