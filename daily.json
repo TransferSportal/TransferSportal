@@ -617,309 +617,345 @@
     "player": "Justin Champagnie",
     "team": "WSH",
     "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Right Foot Surgery. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Kyshawn George",
     "team": "WSH",
     "status": "Out",
-    "note": "Right Groin Strain. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Right Groin Strain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Tristan Vukcevic",
     "team": "WSH",
     "status": "Out",
-    "note": "Left Hip Impingement. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Left Hip Impingement. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Jamir Watkins",
     "team": "WSH",
     "status": "Out",
-    "note": "Left ACL Surgery. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Left ACL Surgery. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Anthony Davis",
     "team": "WSH",
     "status": "Out",
-    "note": "Not with team, trade. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Traded to Golden State, so he does not play for Washington tonight. ESPN list Jan 1. No longer on the Washington report"
    },
    {
     "player": "Will Riley",
     "team": "WSH",
     "status": "Questionable",
-    "note": "Migraine. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Migraine. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Alex Sarr",
     "team": "WSH",
     "status": "Questionable",
-    "note": "Right Thumb Sprain. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Right Thumb Sprain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
-    "player": "Scottie Barnes",
-    "team": "TOR",
+    "player": "Anthony Gill",
+    "team": "WSH",
     "status": "Out",
-    "note": "Right Knee Strain. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Not with team. NBA official report Jan 1, 1:00 PM ET"
    },
    {
-    "player": "Trayce Jackson-Davis",
-    "team": "TOR",
+    "player": "Draymond Green",
+    "team": "WSH",
     "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Trade pending. NBA official report Jan 1, 1:00 PM ET"
    },
    {
-    "player": "Kawhi Leonard",
-    "team": "TOR",
+    "player": "Moses Moody",
+    "team": "WSH",
     "status": "Out",
-    "note": "Left Knee Surgery. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Trade pending. NBA official report Jan 1, 1:00 PM ET"
    },
    {
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "status": "Questionable",
-    "note": "Right Rib Contusion. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Immanuel Quickley",
-    "team": "TOR",
-    "status": "Questionable",
-    "note": "Right Finger Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "John Collins",
-    "team": "DET",
+    "player": "Kristaps Porzingis",
+    "team": "WSH",
     "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Tendinopathy. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Taurean Prince",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Arthroscopy. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Kentavious Caldwell-Pope",
-    "team": "PHI",
-    "status": "Questionable",
-    "note": "Left Toe Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "VJ Edgecombe",
-    "team": "PHI",
-    "status": "Questionable",
-    "note": "Lumbar Spine Contusion. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Ariel Hukporti",
-    "team": "PHI",
-    "status": "Out",
-    "note": "Right Achilles Tear. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Cooper Flagg",
-    "team": "DAL",
-    "status": "Doubtful",
-    "note": "Right Arm Contusion. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Daniel Gafford",
-    "team": "DAL",
-    "status": "Doubtful",
-    "note": "Left Knee Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Jett Howard",
-    "team": "DAL",
-    "status": "Out",
-    "note": "Right Knee Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Tobi Lawal",
-    "team": "DAL",
-    "status": "Out",
-    "note": "Right Ankle Impingement. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Dereck Lively II",
-    "team": "DAL",
-    "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Caleb Martin",
-    "team": "DAL",
-    "status": "Doubtful",
-    "note": "Left Ankle Contusion. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "P.J. Washington",
-    "team": "DAL",
-    "status": "Out",
-    "note": "Left Fourth Finger Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Tari Eason",
-    "team": "HOU",
-    "status": "Questionable",
-    "note": "Left IT Band Strain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Devin Carter",
-    "team": "BOS",
-    "status": "Doubtful",
-    "note": "Right Wrist Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Questionable",
-    "note": "Rest. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Jayson Tatum",
-    "team": "BOS",
-    "status": "Questionable",
-    "note": "Rest. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Ace Bailey",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Hip Soreness. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Josh Green",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Ankle Sprain. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Jaxson Hayes",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Left Knee Tendinitis. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Jusuf Nurkic",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Foot Injury Management. NBA official report Jan 1, 9:00 AM ET"
-   },
-   {
-    "player": "Darryn Peterson",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Right Adductor Strain. NBA official report Jan 1, 9:00 AM ET"
+    "note": "Trade pending. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "De'Aaron Fox",
     "team": "SA",
     "status": "Out",
-    "note": "Right hamstring strain, out several weeks. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Hamstring Strain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Keldon Johnson",
     "team": "SA",
     "status": "Out",
-    "note": "Hamstring, missed Thursday. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Hamstring Strain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Jayden Quaintance",
     "team": "SA",
     "status": "Out",
-    "note": "Knee. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Knee Surgery. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Stephon Castle",
+    "team": "SA",
+    "status": "Out",
+    "note": "Rest. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Julian Champagnie",
+    "team": "SA",
+    "status": "Out",
+    "note": "Rest. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Scottie Barnes",
+    "team": "TOR",
+    "status": "Out",
+    "note": "Right Knee Strain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "status": "Out",
+    "note": "Left Ankle Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "Out",
+    "note": "Left Knee Surgery. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Jakob Poeltl",
+    "team": "TOR",
+    "status": "Questionable",
+    "note": "Right Rib Contusion. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "status": "Questionable",
+    "note": "Right Finger Sprain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Bradley Beal",
     "team": "LAC",
     "status": "Out",
-    "note": "Knee. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Knee Injury Management. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Jordan Miller",
     "team": "LAC",
     "status": "Out",
-    "note": "Left rotator cuff surgery. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left Rotator Cuff Surgery. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Baba Miller",
     "team": "LAC",
-    "status": "Questionable",
-    "note": "Right foot, missed Thursday. ESPN list Jan 1, team has not filed with the NBA yet"
+    "status": "Out",
+    "note": "Illness. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Darius Garland",
+    "team": "LAC",
+    "status": "Out",
+    "note": "Left Ankle Injury Management. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "John Collins",
+    "team": "DET",
+    "status": "Out",
+    "note": "Left Ankle Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "note": "Right Knee Tendinopathy. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Taurean Prince",
+    "team": "DET",
+    "status": "Out",
+    "note": "Right Knee Arthroscopy. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Franz Wagner",
     "team": "ORL",
     "status": "Out",
-    "note": "Ankle. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left Ankle Sprain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Noah Penda",
     "team": "ORL",
     "status": "Out",
-    "note": "Hamstring. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Hamstring Tear. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Jonathan Isaac",
     "team": "ORL",
     "status": "Out",
-    "note": "Knee. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left Knee Injury Management. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Paolo Banchero",
     "team": "ORL",
     "status": "Out",
-    "note": "Ankle. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right High Ankle Sprain. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Goga Bitadze",
     "team": "ORL",
     "status": "Out",
-    "note": "Pectoral tendon, out for the season. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left Pectoral Tendon Rupture. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Izaiyah Nelson",
     "team": "ORL",
     "status": "Out",
-    "note": "Ankle surgery. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left Ankle Injury Recovery. NBA official report Jan 1, 1:00 PM ET"
    },
    {
-    "player": "Kyle Kuzma",
-    "team": "MIL",
+    "player": "Kentavious Caldwell-Pope",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Left Toe Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "VJ Edgecombe",
+    "team": "PHI",
+    "status": "Questionable",
+    "note": "Lumbar Spine Contusion. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Ariel Hukporti",
+    "team": "PHI",
     "status": "Out",
-    "note": "Oblique strain. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right Achilles Tear. NBA official report Jan 1, 1:00 PM ET"
    },
    {
     "player": "Jaime Jaquez Jr.",
     "team": "MIL",
     "status": "Out",
-    "note": "Ankle. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Ankle, estimated return Jan 5. ESPN list Jan 1, team has not filed with the NBA yet"
    },
    {
     "player": "Myles Turner",
     "team": "MIL",
     "status": "Out",
-    "note": "Right MCL sprain. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Right MCL sprain, re-evaluation due mid January. ESPN list Jan 1, team has not filed with the NBA yet"
    },
    {
-    "player": "Ryan Rollins",
-    "team": "MIL",
+    "player": "Cooper Flagg",
+    "team": "DAL",
+    "status": "Doubtful",
+    "note": "Right Arm Contusion. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Daniel Gafford",
+    "team": "DAL",
+    "status": "Doubtful",
+    "note": "Left Knee Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Jett Howard",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Right Knee Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Kyrie Irving",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Left Knee Injury Management. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Right Ankle Impingement. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Right Foot Surgery. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Caleb Martin",
+    "team": "DAL",
+    "status": "Doubtful",
+    "note": "Left Ankle Contusion. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "P.J. Washington",
+    "team": "DAL",
+    "status": "Out",
+    "note": "Left Fourth Finger Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Tari Eason",
+    "team": "HOU",
     "status": "Questionable",
-    "note": "Lumbar spine spasm, missed Thursday. ESPN list Jan 1, team has not filed with the NBA yet"
+    "note": "Left IT Band Strain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Marcus Smart",
+    "team": "HOU",
+    "status": "Questionable",
+    "note": "Illness. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Devin Carter",
+    "team": "BOS",
+    "status": "Doubtful",
+    "note": "Right Wrist Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Mitchell Robinson",
+    "team": "BOS",
+    "status": "Questionable",
+    "note": "Rest. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Jayson Tatum",
+    "team": "BOS",
+    "status": "Questionable",
+    "note": "Rest. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Ace Bailey",
+    "team": "UTAH",
+    "status": "Out",
+    "note": "Right Hip Soreness. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Josh Green",
+    "team": "UTAH",
+    "status": "Out",
+    "note": "Right Ankle Sprain. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Jaxson Hayes",
+    "team": "UTAH",
+    "status": "Out",
+    "note": "Left Knee Tendinitis. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "team": "UTAH",
+    "status": "Out",
+    "note": "Right Foot Injury Management. NBA official report Jan 1, 1:00 PM ET"
+   },
+   {
+    "player": "Darryn Peterson",
+    "team": "UTAH",
+    "status": "Out",
+    "note": "Right Adductor Strain. NBA official report Jan 1, 1:00 PM ET"
    }
   ],
-  "notes": "6 games tonight, first tip 5:00 PM ET. SA, LAC, ORL and MIL played Thursday and had not filed with the NBA at 9:00 AM ET, so their tags come from ESPN. The 4 PM run rechecks everything before the Best 5 locks."
+  "notes": "6 games tonight, first tip 5:00 PM ET. Checked against the 1:00 PM ET NBA report. MIL had not filed yet. Kyle Kuzma and Ryan Rollins missed Thursday but have no confirmed status for tonight, so they are not flagged. The 4 PM run rechecks everything before the Best 5 locks."
  }
 }
