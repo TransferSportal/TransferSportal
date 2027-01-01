@@ -2,13 +2,12 @@
 
 - Best 5 posts must show real DraftKings lines and prices, never 'model line'. Drop any pick with no DraftKings market or priced -300 or shorter. Best prices come from nba_lines.json alts or ceo/PRICES.md, not SGPLab. An SGPLab quota error never blocks pricing; only a missing rung or a price shorter than -300 does.
 - Results posts copy the original wording of each line, for example '15+ points', not a reworded line. Show every miss, the same as hits.
-- Reel posts: first frame must not be black, thumb_offset 1500.
 - Ladder: one post a day, tracked in ladder_state.json. A deleted Ladder post is never replaced unless the run text says OWNER OVERRIDE. A live climb is never restarted. Grade the previous rung from final box scores before building the next one.
 - Ladder: b2b, matchup and spread in the frozen file are hard filters. On Dec 14 the file ranked Towns first against a 0.905 rebounding matchup, with back-to-back players Randle and Durant above him, and a run posted Towns after being told not to.
 - When the owner names exact legs, post exactly those. Rules in the run text are binding.
 - Read dnb_manual.json every run. Devin Booker and Donovan Mitchell are never used.
 - Before any post, read the Today only section of ceo/ORDERS.md. If a line names your job or says no scheduled run posts it, stop and log one line. Check again right before publishing. Re-read the run text at the same time and drop every named player, team or leg either one bans for today.
-- Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
+- Every reel: first frame must not be black, thumb_offset 1500 unless its playbook says otherwise. Any reel besides the ticket reel runs 8 to 12 seconds, opens with a hook, has no narration, and is skipped if it would feel robotic.
 - Find today's Ladder post by ladder_state.json or a 'Rung N' line in the caption, not by a caption starting with 'Rung'. Ticket reels start with 'Day N'.
 - Before any render, run playwright install chromium and install-deps chromium in a Popen subprocess and check the browser starts. A workbench 403 on the first cell is transient, so retry after 45 seconds. A missing browser delayed the Dec 14 Results post. If the browser render fails, do not skip the post: draw the slides with PIL (see the Dec 18 Results post from the owner chat), then post.
 - If Weekly: Weather was skipped for a technical reason on Friday, retry it at the 5:40 PM tick. It is still useful until Saturday kickoff. Check the 'Weekly: Weather' dedupe first.
@@ -25,3 +24,4 @@
 - prop_finder.py loses the price of any player whose name ends in Jr. or III, so look him up in ceo/PRICES.md before calling his prop unpriced. Fixed in the code on Dec 28; if a priced player still shows no price, check ceo/PRICES.md.
 - Before any NBA post, drop every player whose games_this_season in nba_all.json is under 10: his last 10 is mostly last season.
 - When a Ladder posts, write result 'pending', stake, pays and day_count in ladder_state.json, never a null result: the cashed job only runs on 'pending', so null hides a win.
+- Any title slide with the word THURSDAY uses size 165, not 190: it runs off the edge at 190 and ig_render.py does not flag it, so look at the slide.

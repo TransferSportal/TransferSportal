@@ -183,3 +183,13 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 34 update: Rung 1 cashed on Dec 29 after the last tick, so it got no cashed reel. The Dec 30 Results post shows it. Still needs owner: approve a late cashed check.
 
 22 update: Dec 30 reach summed to 12 across 2 posts (46 views) at about 9:42 PM. Followers 23, up from 21. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+28 update: no Ladder on Dec 31 (audit grade F, second day in a row), on a 9 game slate. Only Carter Jr. 6+ reb -331 and da Silva 3+ reb -380 cleared every filter, and they were the same game. The filters worked, so no lesson. The climb is alive at Rung 2. Still needs owner: set the rung by hand, change the filters, or change the +100 floor.
+
+15, 27 and 35 update: no Best 5 on Dec 31 (audit grade F). Five of nine games tipped by 4:00 PM ET, Kessler was listed questionable, and the 2:40 PM run was left with 2 picks, minimum 3. The 4 PM card locked 4 picks, all shorter than -300 on DraftKings. Dropping Kessler followed the rules, so no lesson.
+
+25 update: results_reel skipped again on Dec 31, no silent builder exists. Still needs owner: build one or retire the step.
+
+33 update: NFL touchdown prices still fail, 0 of 630 players priced after the 21:07 UTC build. The Thursday TD post went up at 4:52 PM ET with DraftKings prices read by hand off the Covers odds board; the audit confirmed two, saw a small move on Gesicki and could not confirm Higgins -110. Top 15 is due Saturday and the lottery Sunday. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+
+22 update: Dec 31 reach summed to 11 across 2 carousels (34 views) at about 9:45 PM. Followers 23, no change. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
