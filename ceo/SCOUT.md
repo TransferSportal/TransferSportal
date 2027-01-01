@@ -1,29 +1,29 @@
-# Scout, 2026-12-31 (replaced every day)
+# Scout, 2027-01-01 (replaced every day)
 
 ## Today's hooks
-1. Day 2. $20 to $40. Riding or fading?
-2. Ravens at Bengals tonight. Who scores first?
-3. Nine games today. Which one are you watching first?
-4. Which player has the most to play for Sunday?
-5. Last picks of 2026. Which one are you riding?
+1. Rung 2. Can $20 turn into $40?
+2. First picks of 2027. Riding or fading?
+3. Six NBA games tonight. Which one are you on?
+4. Week 17 cheat sheet. Who makes your card?
+5. New year, same rule. We post the misses too.
 
-(Hook 1 only fits the Rung 2 Ladder post, if one goes up. Hook 2: BAL at CIN kicks at 8:15 PM ET; Lamar Jackson is on IR, so never name him. Hook 3: 9 NBA games, the first tips at 1:00 PM ET. Hook 5 only works today. Check every player's status before naming him.)
+(Hook 1 only fits the Rung 2 Ladder post, if one goes up. Hook 2 only works today. Hook 3: 6 NBA games, first tip SA at WSH 5:00 PM ET. Hook 4 is for the Friday cheat sheet. Check every player's status before naming him.)
 
 ## Formats working today
-- Player bonuses before Week 17: codybrownpicks' swipe carousel is now at 16,907 likes (9,077 yesterday morning), against 626 on his NBA props carousel. His 52 second reel on the same topic has 89K plays and 1,084 likes.
-- A one line headline right after a big game: barstoolgambling's Utah over Miami playoff carousel has 7,913 likes in about 10 hours, against 1,683 and 705 on its two reels.
-- One blunt opinion: vipsportslv's reel on betting the same amount every game has 145K plays and 4,348 likes. Its bowl season reel shows 5,580 likes on 9K plays, which does not look natural, so do not learn from that one.
+- A one line joke right after a big game: barstoolgambling's Ravens carousel has 7,941 likes in about 10 hours, against 4,619 and 546 on its two reels.
+- Player bonuses before Week 17: codybrownpicks' 52 second reel is at 128,692 plays and 1,508 likes, against 469 likes on his free plays carousel and 827 on his New Year photo.
+- One blunt opinion to camera: vipsportslv's 45 second reel on treating betting like a business has 230,825 plays and 3,750 likes. His 54 second money management reel has 154,432 plays and 3,951 likes.
 
 ## Do less of
 - Prop lists with no story around them. None of the 18 captions scraped today is a graded results recap either. Ours stay up (owner's order), so keep them short.
 
 ## Comment targets (by hand, no follow or promo lines; ages as of 9:45 AM ET)
-4 of the 18 posts were under 12 hours old. The last one is older and marked.
-1. https://www.instagram.com/p/DhncRmIB8ve/ (bettingprosnfl, NFL meme reel, about 15 minutes; the scraper cannot watch the video, so look before you paste): "Honestly, I would have done the same thing."
-2. https://www.instagram.com/p/DhnZaaqg9CT/ (vipsportslv, reel, about 40 minutes): "Writing down every bet, losses too, is the part most people skip."
-3. https://www.instagram.com/p/DhmV1M2m0N9/ (barstoolgambling, carousel, about 10.5 hours): "Who do you trust to beat Utah in the semifinal?"
-4. https://www.instagram.com/p/DhmTrn9hG0E/ (barstoolgambling, reel, about 11 hours): "I would have fallen off that treadmill at the first goal."
-5. https://www.instagram.com/p/DhmFhubBwCI/ (codybrownpicks, reel, older, about 13 hours): "Which one still gets the ball if his team is up big in the fourth?"
+All 5 are under 12 hours old.
+1. https://www.instagram.com/p/Dhp-vNPqLzo/ (vipsportslv, reel on Vegas teams and high roller tickets, about 35 minutes): "Do all those high roller seats ever make it feel like a road game for the Raiders?"
+2. https://www.instagram.com/p/Dhp5KEjAQm3/ (bettingprosnfl, NFL meme reel, about 1.5 hours; the scraper cannot watch the video, so look before you paste): "Depends who they have to get through first."
+3. https://www.instagram.com/p/DhpAr_vsoi3/ (codybrownpicks, New Year photo, about 9.5 hours): "What's the first game you're looking at in 2027?"
+4. https://www.instagram.com/p/Dho_hGUDeJC/ (dpattofficial, New Year carousel, about 10 hours): "Happy New Year. NFL or NBA for the first play of 2027?"
+5. https://www.instagram.com/p/Dho_AVCG0Pk/ (barstoolgambling, Ravens carousel, about 10 hours): "Up 24-23 going into the fourth and it still got away in overtime. Rough one."
 
 ## Test next
-- Player bonuses, second day running as the top post: add one confirmed bonus fact to the Week 17 cheat sheet (Friday) or Top 15 (Saturday). Only with a same-week report for the number, and never a new post type.
+- Player bonuses, third day running near the top: add one confirmed bonus fact to the Week 17 cheat sheet (today) or Top 15 (Saturday). Only with a same-week report for the number, and never a new post type.
