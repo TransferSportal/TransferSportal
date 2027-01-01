@@ -1,0 +1,58 @@
+{
+ "date": "2027-01-01",
+ "book": "DraftKings",
+ "picks": [
+  {
+   "pid": "5093267",
+   "name": "Collin Murray-Boyles",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -519,
+   "priced_at": "2027-01-01 21:09 UTC",
+   "break_even": 0.838,
+   "floor_record": "118-36",
+   "pays": false,
+   "main_line": 6.5
+  },
+  {
+   "pid": "3078576",
+   "name": "Derrick White",
+   "stat": "pra",
+   "line": 20.5,
+   "price": null,
+   "priced_at": "2027-01-01 21:09 UTC",
+   "break_even": null,
+   "floor_record": "118-36",
+   "pays": false,
+   "main_line": 27.5,
+   "next_rung": {
+    "line": 24.5,
+    "price": -193
+   }
+  },
+  {
+   "pid": "6478",
+   "name": "Nikola Vucevic",
+   "stat": "reb",
+   "line": 4.5,
+   "price": -532,
+   "priced_at": "2027-01-01 21:09 UTC",
+   "break_even": 0.842,
+   "floor_record": "118-36",
+   "pays": false,
+   "main_line": 6.5
+  },
+  {
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -365,
+   "priced_at": "2027-01-01 21:09 UTC",
+   "break_even": 0.785,
+   "floor_record": "118-36",
+   "pays": false,
+   "main_line": 2.5
+  }
+ ]
+}

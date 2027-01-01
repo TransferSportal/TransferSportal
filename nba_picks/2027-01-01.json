@@ -1,0 +1,316 @@
+{
+ "date": "2027-01-01",
+ "made_at": "2027-01-01 21:09 UTC",
+ "picks": [
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "5093267",
+   "name": "Collin Murray-Boyles",
+   "team": "TOR",
+   "pos": "F",
+   "opp": "LAC",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "b2b": false,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 7.0,
+   "avg": 6.1,
+   "l5": 9.2,
+   "l10": 7.5,
+   "sd10": 2.8,
+   "z": null,
+   "score": 1.174,
+   "spread": 9.5,
+   "model_margin": null,
+   "matchup": 1.044,
+   "allow_edge": null,
+   "fav": "TOR",
+   "blowout": true,
+   "def": 1.013,
+   "teammates_out": [
+    "Kawhi Leonard",
+    "Scottie Barnes"
+   ],
+   "opp_out": [
+    "Darius Garland",
+    "Jordan Miller"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     16,
+     19
+    ],
+    "full_season": [
+     16,
+     19
+    ],
+    "floor10": 5,
+    "floor20": 0,
+    "cushion": 0,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "no cushion: landed exactly on the line in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 7.0 tonight. Cleared 5 in 9 of his last 10 and 14 of his last 20. LAC gives up 4 percent more rebounds than average to his position. Teammates out: Kawhi Leonard, Scottie Barnes. Spread is 9.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "3078576",
+   "name": "Derrick White",
+   "team": "BOS",
+   "pos": "G",
+   "opp": "UTAH",
+   "home": false,
+   "tip": "2027-01-02T02:30Z",
+   "b2b": false,
+   "stat": "pra",
+   "line": 20.5,
+   "floor": 21,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.8,
+   "n20": 20,
+   "proj": 25.7,
+   "avg": 23.2,
+   "l5": 23.8,
+   "l10": 25.0,
+   "sd10": 6.6,
+   "z": null,
+   "score": 0.831,
+   "spread": 8.5,
+   "model_margin": null,
+   "matchup": 1.048,
+   "allow_edge": null,
+   "fav": "BOS",
+   "blowout": true,
+   "def": 1.016,
+   "teammates_out": [
+    "Jayson Tatum"
+   ],
+   "opp_out": [
+    "Darryn Peterson",
+    "Ace Bailey",
+    "Jaxson Hayes"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 21,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     20,
+     28
+    ],
+    "floor10": 11,
+    "floor20": 11,
+    "cushion": -10,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "21+ pts+reb+ast. Model has him at 25.7 tonight. Cleared 21 in 9 of his last 10 and 16 of his last 20. UTAH gives up 5 percent more pts+reb+ast than average to his position. Teammates out: Jayson Tatum. Spread is 8.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "6478",
+   "name": "Nikola Vucevic",
+   "team": "ORL",
+   "pos": "C",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "b2b": true,
+   "stat": "reb",
+   "line": 4.5,
+   "floor": 5,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 1.0,
+   "hit20": 0.7,
+   "n20": 20,
+   "proj": 7.1,
+   "avg": 6.4,
+   "l5": 8.6,
+   "l10": 8.1,
+   "sd10": 2.2,
+   "z": null,
+   "score": -0.125,
+   "spread": 6.5,
+   "model_margin": null,
+   "matchup": 1.005,
+   "allow_edge": null,
+   "fav": "DET",
+   "blowout": true,
+   "def": 1.002,
+   "teammates_out": [
+    "Paolo Banchero"
+   ],
+   "opp_out": [
+    "Cade Cunningham",
+    "John Collins"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 5,
+    "full10": [
+     10,
+     10
+    ],
+    "full20": [
+     10,
+     10
+    ],
+    "full_season": [
+     10,
+     10
+    ],
+    "floor10": 7,
+    "floor20": 7,
+    "cushion": 2,
+    "h2h": [
+     4,
+     4
+    ],
+    "flags": [
+     "minutes risk: 2+ short games in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "5+ rebounds. Model has him at 7.1 tonight. Cleared 5 in 10 of his last 10 and 14 of his last 20. DET gives up 0 percent more rebounds than average to his position. Teammates out: Paolo Banchero. Back to back, so watch the minutes. Spread is 6.5, so some blowout risk."
+  },
+  {
+   "mkt_p25": null,
+   "mkt_med": null,
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "pos": "F",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "b2b": true,
+   "stat": "fg3",
+   "line": 1.5,
+   "floor": 2,
+   "side": "over",
+   "line_src": "model",
+   "floor_mode": true,
+   "book": null,
+   "price": null,
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "n20": 20,
+   "proj": 2.7,
+   "avg": 2.5,
+   "l5": 2.4,
+   "l10": 2.5,
+   "sd10": null,
+   "z": null,
+   "score": -0.384,
+   "spread": 6.5,
+   "model_margin": null,
+   "matchup": 1.004,
+   "allow_edge": null,
+   "fav": "DET",
+   "blowout": true,
+   "def": 1.001,
+   "teammates_out": [
+    "Paolo Banchero"
+   ],
+   "opp_out": [
+    "Cade Cunningham",
+    "John Collins"
+   ],
+   "lean": false,
+   "p_hat": null,
+   "breakeven": null,
+   "edge": null,
+   "result": null,
+   "actual": null,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     26,
+     29
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   },
+   "why": "2+ threes. Model has him at 2.7 tonight. Cleared 2 in 9 of his last 10 and 18 of his last 20. DET gives up 0 percent more threes than average to his position. Teammates out: Paolo Banchero. Back to back, so watch the minutes. Spread is 6.5, so some blowout risk."
+  }
+ ]
+}
