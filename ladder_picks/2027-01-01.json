@@ -1,0 +1,801 @@
+{
+ "date": "2027-01-01",
+ "made_at": "2027-01-01 18:09 UTC",
+ "rec": 0.766,
+ "rec_n": 154,
+ "book": "DraftKings",
+ "legs": [
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -261,
+   "book": "DraftKings",
+   "hit10": 1.0,
+   "hit20": 1.0,
+   "p": 0.842,
+   "edge": 0.119,
+   "matchup": 0.988,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 9.6,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4702382",
+   "name": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -365,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "p": 0.803,
+   "edge": 0.018,
+   "matchup": 1.004,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 2.7,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     26,
+     29
+    ],
+    "floor10": 1,
+    "floor20": 1,
+    "cushion": -1,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -387,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.9,
+   "p": 0.799,
+   "edge": 0.004,
+   "matchup": 0.946,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 28.1,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     9,
+     10
+    ],
+    "full20": [
+     18,
+     20
+    ],
+    "full_season": [
+     29,
+     32
+    ],
+    "floor10": 7,
+    "floor20": 7,
+    "cushion": -13,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "3078576",
+   "name": "Derrick White",
+   "team": "BOS",
+   "opp": "UTAH",
+   "home": false,
+   "tip": "2027-01-02T02:30Z",
+   "stat": "fg3",
+   "line": 1.5,
+   "price": -338,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.757,
+   "edge": -0.015,
+   "matchup": 1.072,
+   "spread": 8.5,
+   "b2b": false,
+   "proj": 2.3,
+   "in_card": false,
+   "depth": {
+    "need": 2,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     19,
+     28
+    ],
+    "floor10": 1,
+    "floor20": 0,
+    "cushion": -1,
+    "h2h": [
+     3,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -334,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.748,
+   "edge": -0.022,
+   "matchup": 0.93,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 25.9,
+   "in_card": false,
+   "depth": {
+    "need": 20,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     25,
+     30
+    ],
+    "floor10": 17,
+    "floor20": 17,
+    "cushion": -3,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -291,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.746,
+   "edge": 0.002,
+   "matchup": 1.001,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 21.2,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     27,
+     32
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -12,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pra",
+   "line": 19.5,
+   "price": -150,
+   "book": "DraftKings",
+   "hit10": 0.9,
+   "hit20": 0.95,
+   "p": 0.745,
+   "edge": 0.145,
+   "matchup": 0.982,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 31.5,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -337,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.742,
+   "edge": -0.029,
+   "matchup": 0.969,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 7.8,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     16,
+     20
+    ],
+    "full_season": [
+     25,
+     30
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4277847",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 5.5,
+   "price": -271,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.74,
+   "edge": 0.01,
+   "matchup": 1.005,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 7.7,
+   "in_card": false,
+   "depth": {
+    "need": 6,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     17,
+     20
+    ],
+    "full_season": [
+     29,
+     32
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -3,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433627",
+   "name": "Keyonte George",
+   "team": "UTAH",
+   "opp": "BOS",
+   "home": true,
+   "tip": "2027-01-02T02:30Z",
+   "stat": "pts",
+   "line": 14.5,
+   "price": -320,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.8,
+   "p": 0.722,
+   "edge": -0.04,
+   "matchup": 0.869,
+   "spread": 8.5,
+   "b2b": false,
+   "proj": 22.0,
+   "in_card": false,
+   "depth": {
+    "need": 15,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     24,
+     31
+    ],
+    "floor10": 9,
+    "floor20": 9,
+    "cushion": -6,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433627",
+   "name": "Keyonte George",
+   "team": "UTAH",
+   "opp": "BOS",
+   "home": true,
+   "tip": "2027-01-02T02:30Z",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -383,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.706,
+   "edge": -0.087,
+   "matchup": 0.915,
+   "spread": 8.5,
+   "b2b": false,
+   "proj": 34.2,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     25,
+     31
+    ],
+    "floor10": 15,
+    "floor20": 15,
+    "cushion": -10,
+    "h2h": [
+     2,
+     3
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -148,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.694,
+   "edge": 0.097,
+   "matchup": 0.988,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 9.6,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pra",
+   "line": 20.5,
+   "price": -120,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.9,
+   "p": 0.681,
+   "edge": 0.136,
+   "matchup": 0.982,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 31.5,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pts",
+   "line": 11.5,
+   "price": -121,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.85,
+   "p": 0.659,
+   "edge": 0.111,
+   "matchup": 0.911,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 18.5,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pts",
+   "line": 17.5,
+   "price": -140,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.75,
+   "p": 0.645,
+   "edge": 0.062,
+   "matchup": 1.001,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 21.2,
+   "in_card": false,
+   "depth": {
+    "need": 18,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     23,
+     32
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -15,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4277847",
+   "name": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -151,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.75,
+   "p": 0.629,
+   "edge": 0.027,
+   "matchup": 1.005,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 7.7,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     15,
+     20
+    ],
+    "full_season": [
+     27,
+     32
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4684742",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 6.5,
+   "price": -184,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.65,
+   "p": 0.621,
+   "edge": -0.027,
+   "matchup": 0.969,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 7.8,
+   "in_card": false,
+   "depth": {
+    "need": 7,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     13,
+     20
+    ],
+    "full_season": [
+     20,
+     30
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -4,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pra",
+   "line": 24.5,
+   "price": -129,
+   "book": "DraftKings",
+   "hit10": 0.8,
+   "hit20": 0.7,
+   "p": 0.614,
+   "edge": 0.051,
+   "matchup": 0.946,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 28.1,
+   "in_card": false,
+   "depth": {
+    "need": 25,
+    "full10": [
+     8,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     22,
+     32
+    ],
+    "floor10": 7,
+    "floor20": 7,
+    "cushion": -18,
+    "h2h": [
+     5,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  },
+  {
+   "pid": "4433621",
+   "name": "Jalen Duren",
+   "team": "DET",
+   "opp": "ORL",
+   "home": true,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "reb",
+   "line": 7.5,
+   "price": 113,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.8,
+   "p": 0.596,
+   "edge": 0.127,
+   "matchup": 0.988,
+   "spread": 6.5,
+   "b2b": false,
+   "proj": 9.6,
+   "in_card": false,
+   "depth": null
+  },
+  {
+   "pid": "4066320",
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "tip": "2027-01-02T00:30Z",
+   "stat": "pts",
+   "line": 18.5,
+   "price": -113,
+   "book": "DraftKings",
+   "hit10": 0.7,
+   "hit20": 0.7,
+   "p": 0.582,
+   "edge": 0.051,
+   "matchup": 1.001,
+   "spread": 6.5,
+   "b2b": true,
+   "proj": 21.2,
+   "in_card": false,
+   "depth": {
+    "need": 19,
+    "full10": [
+     7,
+     10
+    ],
+    "full20": [
+     14,
+     20
+    ],
+    "full_season": [
+     21,
+     32
+    ],
+    "floor10": 3,
+    "floor20": 3,
+    "cushion": -16,
+    "h2h": [
+     4,
+     6
+    ],
+    "flags": [
+     "missed in a full-minutes game in his last 10"
+    ],
+    "verdict": "caution"
+   }
+  }
+ ],
+ "note": null,
+ "locked": true
+}
