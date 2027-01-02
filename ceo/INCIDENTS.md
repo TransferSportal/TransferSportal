@@ -90,7 +90,7 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 
 32. [open] The Christmas parlay reel for Dec 25 (https://www.instagram.com/reel/DhWWyDOCB6R/, the owner's placed ticket, posted 6:13 PM ET) has a Luka Doncic 30+ points leg. ESPN listed him OUT for the 76ers game at 8:17 PM ET (right quad contusion). He was Day-To-Day at posting and the caption did not say so. A lesson tonight covers Day-To-Day tags on scheduled posts. The post was left alone: no scheduled run edits or replaces an owner post. Needs owner: leave it, delete it or comment, and check how DraftKings settles the leg.
 
-33. [open] The odds feed has returned no DraftKings prices since Dec 23 at 1:04 PM ET. Every build checked on Dec 24 logged an OddsPapi RuntimeError, the last at 9:42 PM ET. The cause is not confirmed: the log hides the HTTP code. The Dec 25 Ladder and Best 5 will skip if it does not clear. Needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
+33. [closed 2027-01-01: the feed is back, 366 of 630 players priced in the 14:11 UTC build and 370 of 630 in the 21:07 UTC build; reopen if a later build returns none] The odds feed has returned no DraftKings prices since Dec 23 at 1:04 PM ET. Every build checked on Dec 24 logged an OddsPapi RuntimeError, the last at 9:42 PM ET. The cause is not confirmed: the log hides the HTTP code. The Dec 25 Ladder and Best 5 will skip if it does not clear. Needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
 
 34. [open] The cashed reel cannot run the same night for an NFL night game. HOU at PHI kicked off at 8:15 PM ET and was at halftime at the 9:40 PM tick, which is the last tick of the day, and the 9:40 AM tick does not list the cashed job. Attempt 5 Rung 1 stays pending until the morning Results job grades it. Needs owner: approve a later cashed check on night-game days, or fire the CEO by hand with 'cashed' after the final.
 
@@ -193,3 +193,13 @@ Owner update, 10:30 AM ET Dec 20, on incident 22: he approved two of the five ('
 33 update: NFL touchdown prices still fail, 0 of 630 players priced after the 21:07 UTC build. The Thursday TD post went up at 4:52 PM ET with DraftKings prices read by hand off the Covers odds board; the audit confirmed two, saw a small move on Gesicki and could not confirm Higgins -110. Top 15 is due Saturday and the lottery Sunday. Still needs owner: check OddsPapi credits and plan, or add the backup ODDS_API_KEY secret.
 
 22 update: Dec 31 reach summed to 11 across 2 carousels (34 views) at about 9:45 PM. Followers 23, no change. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
+
+44. [closed 2027-01-01: Weather lesson now says compare two forecasts and name the source and time] The Jan 1 Weather post (https://www.instagram.com/p/DhqR0gGoRzl/) calls Texans at Packers the windiest game, from Open-Meteo. The National Weather Service tonight has Packers at 12 mph and Lions at Bears at 15 mph, so the sources disagree. The Open-Meteo numbers were read correctly. The post was left alone.
+
+33 update: NFL touchdown prices held for a second build on Jan 1. The cause of the outage was never confirmed and no backup key is set, so it can happen again. Optional for the owner: add the backup ODDS_API_KEY secret.
+
+28 update: no Ladder on Jan 1 (audit grade F, third day in a row), 6 games. The finder board had 0 props and no usable leg cleared the filters. The filters worked, so no lesson. The climb is alive at Rung 2. Still needs owner: set the rung by hand, change the filters, or change the +100 floor.
+
+15, 27 and 35 update: no Best 5 on Jan 1 (audit grade F, second day in a row). The daily card gave 1 pick, Sengun 8+ rebounds -214, minimum 3. The 4 PM card locked 4 picks with no prices and none was usable. Skipping followed the rules, so no lesson. Needs owner: say if fewer than 3 picks may post on a thin board.
+
+22 update: Jan 1 reach summed to 8 across 2 carousels (34 views) at about 9:45 PM. Followers 23, no change. The bio still says 'Day 6 (1)', which is out of date. Still needs owner: bio and pins, manual comments, trending sound on reels.
