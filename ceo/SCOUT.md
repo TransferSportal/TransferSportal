@@ -1,29 +1,29 @@
-# Scout, 2027-01-01 (replaced every day)
+# Scout, 2027-01-02 (replaced every day)
 
 ## Today's hooks
-1. Rung 2. Can $20 turn into $40?
-2. First picks of 2027. Riding or fading?
-3. Six NBA games tonight. Which one are you on?
-4. Week 17 cheat sheet. Who makes your card?
-5. New year, same rule. We post the misses too.
+1. Week 17 Top 15. Who did we leave off?
+2. Two NFL games on a Saturday. Who scores first?
+3. Ten NBA games today. Which one are you on?
+4. One leg you trust. One leg you fade. Go.
+5. $20 on the table. Rung 2 is next.
 
-(Hook 1 only fits the Rung 2 Ladder post, if one goes up. Hook 2 only works today. Hook 3: 6 NBA games, first tip SA at WSH 5:00 PM ET. Hook 4 is for the Friday cheat sheet. Check every player's status before naming him.)
+(Hook 1 is for the Top 15 post. Hook 2: WSH at JAX 4:30 and KC at LAC 8:00 PM ET. Hook 3: first tip CLE at CHA 1:00 PM ET. Hook 5 only fits the Rung 2 Ladder post, if one goes up. Check every player's status before naming him.)
 
 ## Formats working today
-- A one line joke right after a big game: barstoolgambling's Ravens carousel has 7,941 likes in about 10 hours, against 4,619 and 546 on its two reels.
-- Player bonuses before Week 17: codybrownpicks' 52 second reel is at 128,692 plays and 1,508 likes, against 469 likes on his free plays carousel and 827 on his New Year photo.
-- One blunt opinion to camera: vipsportslv's 45 second reel on treating betting like a business has 230,825 plays and 3,750 likes. His 54 second money management reel has 154,432 plays and 3,951 likes.
+- Coach quotes as a swipe carousel: codybrownpicks' "coaches are telling you how to cash in Week 17" has 1,461 likes in about 20 hours, against 599 on his Saturday props carousel.
+- A prediction reel that starts an argument: codybrownpicks' 40 second Week 17 red zone reel has 95 comments on 37,115 plays, against 42 and 43 comments on his two carousels.
+- A one line post right after a big game: barstoolgambling's Cotton Bowl carousel has 2,289 likes, against 826 and 569 on its next two posts. Its $15 pick-your-event question has the fewest likes of the three but 64 comments, about the same as the 65 on the Cotton Bowl post.
 
 ## Do less of
-- Prop lists with no story around them. None of the 18 captions scraped today is a graded results recap either. Ours stay up (owner's order), so keep them short.
+- Posts that only list and never ask. The posts with the most comments for their size today ask for a pick or make a call people argue with. End the caption with one real question.
 
 ## Comment targets (by hand, no follow or promo lines; ages as of 9:45 AM ET)
-All 5 are under 12 hours old.
-1. https://www.instagram.com/p/Dhp-vNPqLzo/ (vipsportslv, reel on Vegas teams and high roller tickets, about 35 minutes): "Do all those high roller seats ever make it feel like a road game for the Raiders?"
-2. https://www.instagram.com/p/Dhp5KEjAQm3/ (bettingprosnfl, NFL meme reel, about 1.5 hours; the scraper cannot watch the video, so look before you paste): "Depends who they have to get through first."
-3. https://www.instagram.com/p/DhpAr_vsoi3/ (codybrownpicks, New Year photo, about 9.5 hours): "What's the first game you're looking at in 2027?"
-4. https://www.instagram.com/p/Dho_hGUDeJC/ (dpattofficial, New Year carousel, about 10 hours): "Happy New Year. NFL or NBA for the first play of 2027?"
-5. https://www.instagram.com/p/Dho_AVCG0Pk/ (barstoolgambling, Ravens carousel, about 10 hours): "Up 24-23 going into the fourth and it still got away in overtime. Rough one."
+None of the posts scraped today is under 12 hours old. These are the 5 freshest worth a comment.
+1. https://www.instagram.com/p/DhrJuhjMVe7/ (codybrownpicks, Week 17 red zone predictions reel, about 13.5 hours; the scraper cannot watch the video, so look before you paste): "Which one of these are you least sure about?"
+2. https://www.instagram.com/p/DhrGKatmxG7/ (barstoolgambling, Georgia carousel, about 14 hours): "Somebody has to make them play from behind first. Who has the best shot at it?"
+3. https://www.instagram.com/p/Dhq-EfNNEQt/ (barstoolgambling, $15 pick your events photo, about 15.5 hours; look at the options before you paste): "Spending most of it on one football game and watching the rest on the couch."
+4. https://www.instagram.com/p/Dhq1Wk5JLLP/ (codybrownpicks, Saturday NFL props carousel, about 16.5 hours): "Which one of these has the toughest matchup today?"
+5. https://www.instagram.com/p/DhqgcU8JEUY/ (codybrownpicks, coach quotes carousel, about 19.5 hours): "Which coach do you actually believe here? Some of them say this every week."
 
 ## Test next
-- Player bonuses, third day running near the top: add one confirmed bonus fact to the Week 17 cheat sheet (today) or Top 15 (Saturday). Only with a same-week report for the number, and never a new post type.
+- Coach quotes: when a Top 15 or lottery pick has a same-week coach quote about his role, put it in that player's caption line with the source checked. Never a new post type.
