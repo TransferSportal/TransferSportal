@@ -1,456 +1,432 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "nfl": {
   "flags": [
    {
     "player": "Christian McCaffrey",
     "team": "SF",
-    "status": "Doubtful",
-    "note": "Kidney, did not practice Wednesday or Thursday. Expected to miss Sunday vs PHI per NFL Network, Dec 31. ESPN lists him Doubtful. Kaelon Black is next up"
+    "status": "Out",
+    "note": "Kidney, ruled out for Sunday vs PHI. Kaelon Black leads the backfield. NFL.com final report Jan 1"
    },
    {
     "player": "Jahmyr Gibbs",
     "team": "DET",
     "status": "Questionable",
-    "note": "Ankle, back at practice Friday and listed questionable for Sunday at CHI. RotoWire and ESPN Jan 1"
+    "note": "Ankle, limited Friday after a precautionary day off. He says he expects to play at CHI. NFL.com final report Jan 1"
    },
    {
     "player": "Josh Jacobs",
     "team": "GB",
     "status": "Questionable",
-    "note": "Quadriceps, not practicing Friday, plays Monday. ESPN Jan 1"
+    "note": "Quadriceps, did not practice Thursday or Friday and LaFleur is concerned. Plays Monday, final status due tonight. Packers report Jan 1"
    },
    {
     "player": "Tommy DeVito",
     "team": "NE",
     "status": "Questionable",
-    "note": "Chest, limited Wednesday and Thursday. NFL.com report Dec 31"
-   },
-   {
-    "player": "Kyle Williams",
-    "team": "NE",
-    "status": "Questionable",
-    "note": "Knee, limited Thursday. NFL.com report Dec 31"
-   },
-   {
-    "player": "Darnell Mooney",
-    "team": "NYG",
-    "status": "Questionable",
-    "note": "Knee, full Wednesday, limited Thursday. NFL.com report Dec 31"
+    "note": "Chest. NFL.com final report Jan 1"
    },
    {
     "player": "Sione Vaki",
     "team": "DET",
     "status": "Questionable",
-    "note": "Ribs, limited Thursday. NFL.com report Dec 31"
+    "note": "Ribs. NFL.com final report Jan 1"
    },
    {
     "player": "Nikko Remigio",
     "team": "HOU",
-    "status": "Questionable",
-    "note": "Concussion, did not practice Thursday. NFL.com report Dec 31"
-   },
-   {
-    "player": "Robert Tonyan",
-    "team": "PIT",
-    "status": "Questionable",
-    "note": "Hip, limited Wednesday and Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Concussion, placed on IR Friday. ESPN Jan 1"
    },
    {
     "player": "Tucker Kraft",
     "team": "GB",
     "status": "Out",
-    "note": "IR, knee, back in the offseason program. ESPN list Jan 1"
+    "note": "IR, knee, back in the offseason program. ESPN list checked Jan 2"
    },
    {
     "player": "Jayden Reed",
     "team": "GB",
     "status": "Out",
-    "note": "IR, neck, season-ending. ESPN list Jan 1"
+    "note": "IR, neck, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Jalen Hurts",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, season over. ESPN list Jan 1"
+    "note": "IR, season over. ESPN list checked Jan 2"
    },
    {
     "player": "De'Von Achane",
     "team": "MIA",
     "status": "Out",
-    "note": "IR, knee ACL, season-ending. ESPN list Jan 1"
+    "note": "IR, knee ACL, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Malik Washington",
     "team": "MIA",
     "status": "Out",
-    "note": "IR, knee ACL, season-ending. ESPN list Jan 1"
+    "note": "IR, knee ACL, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Terry McLaurin",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, patellar tendon, season-ending. ESPN list Jan 1"
+    "note": "IR, patellar tendon, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Dyami Brown",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, knee. ESPN list Jan 1"
+    "note": "IR, knee. ESPN list checked Jan 2"
    },
    {
     "player": "Luke McCaffrey",
     "team": "WAS",
     "status": "Out",
-    "note": "IR, neck stinger, eligible Week 18. ESPN list Jan 1"
+    "note": "IR, neck stinger, eligible Week 18. ESPN list checked Jan 2"
    },
    {
     "player": "Jaxson Dart",
     "team": "NYG",
     "status": "Out",
-    "note": "IR, knee, season over. ESPN list Jan 1"
+    "note": "IR, knee, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Deshaun Watson",
     "team": "CLE",
     "status": "Out",
-    "note": "IR, left knee, season-ending. ESPN list Jan 1"
+    "note": "IR, left knee, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Puka Nacua",
     "team": "LA",
     "status": "Out",
-    "note": "IR, knee. ESPN list Jan 1"
+    "note": "IR, knee. ESPN list checked Jan 2"
    },
    {
     "player": "Terrance Ferguson",
     "team": "LA",
     "status": "Out",
-    "note": "IR, ankle, will not be activated this season. ESPN list Jan 1"
+    "note": "IR, ankle, will not be activated this season. ESPN list checked Jan 2"
    },
    {
     "player": "Davis Allen",
     "team": "LA",
     "status": "Out",
-    "note": "IR, ankle. ESPN list Jan 1"
+    "note": "IR, ankle. ESPN list checked Jan 2"
    },
    {
     "player": "A.J. Brown",
     "team": "NE",
     "status": "Out",
-    "note": "IR, hamstring, playoffs at the earliest. ESPN list Jan 1"
+    "note": "IR, hamstring, playoffs at the earliest. ESPN list checked Jan 2"
    },
    {
     "player": "Drake Maye",
     "team": "NE",
     "status": "Out",
-    "note": "Fibula, will not practice this week per Vrabel. No practice Thursday. Tommy DeVito is next up. NFL.com report Dec 31"
+    "note": "Fibula. Tommy DeVito is next up. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "TreVeyon Henderson",
     "team": "NE",
     "status": "Out",
-    "note": "IR, illness, did not practice Thursday. ESPN Dec 31"
+    "note": "Illness, on IR. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Michael Penix Jr.",
     "team": "ATL",
     "status": "Out",
-    "note": "IR, shoulder, not expected to start again this season. Daniel Jones starts. ESPN list Jan 1"
+    "note": "IR, shoulder, not expected to start again this season. Daniel Jones starts. ESPN list checked Jan 2"
    },
    {
     "player": "Kenny Gainwell",
     "team": "TB",
     "status": "Out",
-    "note": "IR, shoulder, not expected back this season per Bowles, Dec 28. ESPN list Jan 1"
+    "note": "IR, shoulder, not expected back this season per Bowles, Dec 28. ESPN list checked Jan 2"
    },
    {
     "player": "Jadarian Price",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, torn ACL, season-ending. ESPN list Jan 1"
+    "note": "IR, torn ACL, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "George Holani",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, knee. Practicing in full but not activated yet. ESPN Dec 31"
+    "note": "Knee, on IR. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Drew Lock",
     "team": "SEA",
     "status": "Out",
-    "note": "IR, elbow, season over. ESPN list Jan 1"
+    "note": "IR, elbow, season over. ESPN list checked Jan 2"
    },
    {
     "player": "David Montgomery",
     "team": "HOU",
     "status": "Out",
-    "note": "IR, foot, season-ending. Woody Marks leads the backfield. ESPN list Jan 1"
+    "note": "IR, foot, season-ending. Woody Marks leads the backfield. ESPN list checked Jan 2"
    },
    {
     "player": "Jaylin Noel",
     "team": "HOU",
     "status": "Out",
-    "note": "IR, toe surgery, season over. ESPN list Jan 1"
+    "note": "IR, toe surgery, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Alec Pierce",
     "team": "IND",
     "status": "Out",
-    "note": "IR, heel. ESPN list Jan 1"
+    "note": "IR, heel. ESPN list checked Jan 2"
    },
    {
     "player": "Wan'Dale Robinson",
     "team": "TEN",
     "status": "Out",
-    "note": "IR, ankle, season over. ESPN list Jan 1"
+    "note": "IR, ankle, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Tyjae Spears",
     "team": "TEN",
     "status": "Out",
-    "note": "IR, knee. ESPN list Jan 1"
+    "note": "IR, knee. ESPN list checked Jan 2"
    },
    {
     "player": "Lamar Jackson",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, thumb. Will not play in the final two games, reported Dec 28. Jacoby Brissett starts. ESPN list Jan 1"
+    "note": "IR, thumb. Will not play in the final two games, reported Dec 28. Jacoby Brissett starts. ESPN list checked Jan 2"
    },
    {
     "player": "Tyler Huntley",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, toe, season over. ESPN list Jan 1"
+    "note": "IR, toe, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Devontez Walker",
     "team": "BAL",
     "status": "Out",
-    "note": "IR, knee. ESPN list Jan 1"
+    "note": "IR, knee. ESPN list checked Jan 2"
    },
    {
     "player": "Rashod Bateman",
     "team": "BAL",
     "status": "Out",
-    "note": "Commissioner Exempt List. ESPN list Jan 1"
+    "note": "Commissioner Exempt List. ESPN list checked Jan 2"
    },
    {
     "player": "Michael Wilson",
     "team": "ARI",
     "status": "Out",
-    "note": "IR, neck, season-ending. ESPN list Jan 1"
+    "note": "IR, neck, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Gardner Minshew",
     "team": "ARI",
     "status": "Out",
-    "note": "IR, elbow, season-ending. ESPN list Jan 1"
+    "note": "IR, elbow, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Cole Kmet",
     "team": "CHI",
     "status": "Out",
-    "note": "IR, knee, season-ending. ESPN list Jan 1"
+    "note": "IR, knee, season-ending. ESPN list checked Jan 2"
    },
    {
     "player": "Josh Palmer",
     "team": "BUF",
     "status": "Out",
-    "note": "IR, hamstring, will not be designated to return this week per Brady. ESPN Dec 30"
+    "note": "IR, hamstring. The team said Wednesday he stays on IR this week. Heavy Dec 30"
    },
    {
     "player": "Xavier Legette",
     "team": "CAR",
     "status": "Out",
-    "note": "IR, knee, cannot return in the regular season. ESPN list Jan 1"
+    "note": "IR, knee, cannot return in the regular season. ESPN list checked Jan 2"
    },
    {
     "player": "Tyquan Thornton",
     "team": "KC",
     "status": "Out",
-    "note": "IR, ankle. ESPN list Jan 1"
+    "note": "IR, ankle. ESPN list checked Jan 2"
    },
    {
     "player": "Jalen Royals",
     "team": "KC",
     "status": "Out",
-    "note": "IR, ankle, can be activated this week. ESPN list Jan 1"
+    "note": "IR, ankle, can be activated this week. ESPN list checked Jan 2"
    },
    {
     "player": "Tyler Shough",
     "team": "NO",
     "status": "Out",
-    "note": "Right shoulder, going on IR. Spencer Rattler starts. ESPN list Jan 1"
+    "note": "Right shoulder, going on IR. Spencer Rattler starts. ESPN list checked Jan 2"
    },
    {
     "player": "Mason Rudolph",
     "team": "PIT",
     "status": "Out",
-    "note": "Hamstring, did not practice Wednesday or Thursday. Drew Allar starts. NFL.com report Dec 31"
+    "note": "Hamstring. Drew Allar starts. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Joe Milton III",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, ankle, season over. Tanner McKee is the starter. ESPN list Jan 1"
+    "note": "IR, ankle, season over. Tanner McKee is the starter. ESPN list checked Jan 2"
    },
    {
     "player": "Treylon Burks",
     "team": "WAS",
     "status": "Out",
-    "note": "Quadriceps, ruled out for Saturday at JAX. NFL.com final report Dec 31"
+    "note": "Quadriceps. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Saquon Barkley",
     "team": "PHI",
     "status": "Out",
-    "note": "IR, neck, season over. ESPN list Jan 1"
-   },
-   {
-    "player": "Zach Charbonnet",
-    "team": "SEA",
-    "status": "Questionable",
-    "note": "Concussion, full practice Wednesday and Thursday, no game status yet. ESPN Jan 1"
+    "note": "IR, neck, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Davante Adams",
     "team": "LA",
     "status": "Out",
-    "note": "IR, hamstring, did not practice Thursday. NFL.com report Dec 31"
+    "note": "Hamstring, on IR. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Bucky Irving",
     "team": "TB",
     "status": "Out",
-    "note": "Personal, ruled out for Sunday per Fox Sports. ESPN Jan 1"
+    "note": "Ankle and personal. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Kedon Slovis",
     "team": "ARI",
-    "status": "Questionable",
-    "note": "Chest, did not practice Wednesday or Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Chest. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Darren Waller",
     "team": "CAR",
-    "status": "Questionable",
-    "note": "Knee, limited Wednesday, did not practice Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Knee. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Tre Harris",
     "team": "LAC",
     "status": "Questionable",
-    "note": "Back, limited all week. Questionable on the final report for Saturday, Dec 31"
+    "note": "Back. NFL.com final report Jan 1"
    },
    {
     "player": "Carnell Tate",
     "team": "TEN",
     "status": "Out",
-    "note": "Ankle, ruled out for Sunday per the team site. ESPN Jan 1"
+    "note": "Ankle. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Mike Evans",
     "team": "SF",
-    "status": "Questionable",
-    "note": "Achilles, did not practice Wednesday or Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Achilles. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Deebo Samuel Sr.",
     "team": "SF",
-    "status": "Questionable",
-    "note": "Shoulder, did not practice Wednesday or Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Shoulder. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "LeQuint Allen Jr.",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Shoulder, limited all week. Questionable on the final report for Saturday, Dec 31"
+    "note": "Shoulder. NFL.com final report Jan 1"
    },
    {
     "player": "Jake Ferguson",
     "team": "DAL",
     "status": "Out",
-    "note": "IR, knee, season over. ESPN list Jan 1"
+    "note": "IR, knee, season over. ESPN list checked Jan 2"
    },
    {
     "player": "Kameron Johnson",
     "team": "TB",
     "status": "Out",
-    "note": "IR, ankle. ESPN list Jan 1"
+    "note": "IR, ankle. ESPN list checked Jan 2"
    },
    {
     "player": "Michael Mayer",
     "team": "LV",
     "status": "Out",
-    "note": "IR as of Dec 29, knee. ESPN list Jan 1"
+    "note": "IR as of Dec 29, knee. ESPN list checked Jan 2"
    },
    {
     "player": "Travis Hunter",
     "team": "JAX",
     "status": "Questionable",
-    "note": "Thumb, officially questionable for Saturday vs WAS. ESPN Dec 31"
+    "note": "Thumb, officially questionable but expected to play today per NFL Network. ESPN Jan 1"
    },
    {
     "player": "Josh Oliver",
     "team": "MIN",
-    "status": "Out",
-    "note": "IR, biceps. Full practice Wednesday and Thursday but not activated yet. NFL.com report Dec 31"
+    "status": "Questionable",
+    "note": "Biceps, still on IR but listed questionable for Sunday. NFL.com final report Jan 1"
    },
    {
     "player": "Camden Brown",
     "team": "DAL",
     "status": "Out",
-    "note": "IR, collarbone. ESPN list Jan 1"
+    "note": "IR, collarbone. ESPN list checked Jan 2"
    },
    {
     "player": "CeeDee Lamb",
     "team": "DAL",
     "status": "Doubtful",
-    "note": "Concussion, coach does not expect him to play Sunday. ESPN lists him Doubtful, Jan 1"
+    "note": "Concussion, still in the protocol. NFL.com final report Jan 1"
    },
    {
     "player": "Kyle Monangai",
     "team": "CHI",
     "status": "Out",
-    "note": "Left knee MCL sprain, did not practice Thursday. Swift gets the work. NFL.com report Dec 31"
+    "note": "Knee. Swift gets the work. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Brian Thomas Jr.",
     "team": "JAX",
     "status": "Out",
-    "note": "Hamstring, ruled out for Saturday vs WAS. NFL.com final report Dec 31"
+    "note": "Hamstring. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Mike Washington Jr.",
     "team": "LV",
     "status": "Out",
-    "note": "Concussion, will not play Sunday per ESPN, Jan 1"
+    "note": "Concussion. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Ian Thomas",
     "team": "LV",
     "status": "Out",
-    "note": "Concussion, ruled out for Sunday per ESPN, Jan 1"
+    "note": "Concussion. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "J.J. McCarthy",
     "team": "NYG",
     "status": "Out",
-    "note": "Fractured right thumb, did not practice Thursday. Jameis Winston starts vs DAL. NFL.com report Dec 31"
+    "note": "Fractured right thumb, placed on IR Friday. Jameis Winston starts at DAL. ESPN Jan 1"
    },
    {
     "player": "Geno Smith",
     "team": "NYJ",
     "status": "Questionable",
-    "note": "Knee, will be listed questionable for Sunday per the team site. Cade Klubnik is next up. ESPN Jan 1"
+    "note": "Knee. Starter will be named at game time. NFL.com final report Jan 1"
    },
    {
     "player": "Malik Willis",
     "team": "MIA",
     "status": "Out",
-    "note": "IR as of Dec 29. Core muscle surgery, season over. Kyle McCord is next up. ESPN list Jan 1"
+    "note": "IR as of Dec 29. Core muscle surgery, season over. Kyle McCord is next up. ESPN list checked Jan 2"
    },
    {
     "player": "Luke Schoonmaker",
@@ -462,470 +438,572 @@
     "player": "Dalton Kincaid",
     "team": "BUF",
     "status": "Questionable",
-    "note": "Hip, listed questionable for Sunday per The Athletic. ESPN Jan 1"
+    "note": "Hip. NFL.com final report Jan 1"
    },
    {
     "player": "DJ Moore",
     "team": "BUF",
     "status": "Out",
-    "note": "Knee, ruled out for Sunday per Joe Brady. ESPN Jan 1"
+    "note": "Knee. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Xavier Worthy",
     "team": "KC",
     "status": "Out",
-    "note": "Shoulder, ruled out for Saturday at LAC. NFL.com final report Dec 31"
+    "note": "Shoulder. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Stefon Diggs",
     "team": "WAS",
     "status": "Questionable",
-    "note": "Illness, limited Thursday. Questionable on the final report for Saturday, Dec 31"
+    "note": "Illness. NFL.com final report Jan 1"
    },
    {
     "player": "David Martin-Robinson",
     "team": "TEN",
     "status": "Out",
-    "note": "IR as of Dec 29. ESPN list Jan 1"
+    "note": "IR as of Dec 29. ESPN list checked Jan 2"
    },
    {
     "player": "Keleki Latu",
     "team": "BUF",
-    "status": "Questionable",
-    "note": "Thumb, limited Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Thumb. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Marlin Klein",
     "team": "HOU",
     "status": "Questionable",
-    "note": "Concussion, full practice Thursday, plays Monday. ESPN Jan 1"
+    "note": "Concussion, full practice Thursday and Friday. Plays Monday, final status due tonight. NFL.com report Jan 1"
    },
    {
     "player": "Tank Dell",
     "team": "HOU",
     "status": "Questionable",
-    "note": "Abdomen, did not practice Thursday, plays Monday. NFL.com report Dec 31"
+    "note": "Abdomen, did not practice Thursday or Friday. Plays Monday, final status due tonight. NFL.com report Jan 1"
    },
    {
     "player": "Will Shipley",
     "team": "PHI",
-    "status": "Questionable",
-    "note": "Abdomen, did not practice Wednesday or Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Abdomen. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Darius Cooper",
     "team": "PHI",
     "status": "Questionable",
-    "note": "Knee, limited Thursday. NFL.com report Dec 31"
-   },
-   {
-    "player": "Trey McBride",
-    "team": "ARI",
-    "status": "Questionable",
-    "note": "Knee, limited Wednesday and Thursday. NFL.com report Dec 31"
+    "note": "Knee. NFL.com final report Jan 1"
    },
    {
     "player": "DeVonta Smith",
     "team": "PHI",
-    "status": "Questionable",
-    "note": "Calf, did not practice Wednesday or Thursday. NFL.com report Dec 31"
+    "status": "Out",
+    "note": "Calf. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Audric Estime",
     "team": "NO",
     "status": "Questionable",
-    "note": "Illness, back at practice Friday and officially questionable for Sunday. NOLA.com Jan 1"
-   },
-   {
-    "player": "Tyler Goodson",
-    "team": "DAL",
-    "status": "Questionable",
-    "note": "Knee and illness, did not practice Thursday. NFL.com report Dec 31"
+    "note": "Illness. Coach expects him to play. NFL.com final report Jan 1"
    },
    {
     "player": "Dawson Knox",
     "team": "BUF",
     "status": "Out",
-    "note": "Ankle and knee, ruled out for Sunday. ESPN Jan 1"
+    "note": "Ankle and knee. Ruled out for this week. NFL.com final report Jan 1"
    },
    {
     "player": "Jonathan Mingo",
     "team": "DAL",
     "status": "Out",
-    "note": "Ankle, placed on IR Thursday. ESPN list Jan 1"
+    "note": "Ankle, placed on IR Thursday. ESPN list checked Jan 2"
    },
    {
     "player": "Rhamondre Stevenson",
     "team": "NE",
     "status": "Questionable",
-    "note": "Knee, limited Wednesday, did not practice Thursday. NFL.com report Dec 31"
+    "note": "Knee, back at a limited practice Friday and expected to play. NFL.com final report Jan 1"
    },
    {
     "player": "Woody Marks",
     "team": "HOU",
     "status": "Questionable",
-    "note": "Ankle, did not practice Friday, plays Monday. ESPN Jan 1"
+    "note": "Ankle, did not practice Thursday or Friday. Plays Monday, final status due tonight. Packers report Jan 1"
    },
    {
     "player": "Sam Roush",
     "team": "CHI",
     "status": "Out",
-    "note": "Kidney, will not play Sunday and is expected to go on IR. NFL.com and ESPN Jan 1"
+    "note": "Kidney. Ruled out for this week. NFL.com final report Jan 1"
+   },
+   {
+    "player": "Jalen Nailor",
+    "team": "LV",
+    "status": "Questionable",
+    "note": "Personal and illness. NFL.com final report Jan 1"
+   },
+   {
+    "player": "Blake Whiteheart",
+    "team": "CLE",
+    "status": "Questionable",
+    "note": "Illness, did not practice Friday. NFL.com final report Jan 1"
+   },
+   {
+    "player": "Jalen Milroe",
+    "team": "SEA",
+    "status": "Questionable",
+    "note": "Oblique. NFL.com final report Jan 1"
+   },
+   {
+    "player": "Irvin Charles",
+    "team": "SEA",
+    "status": "Questionable",
+    "note": "Ribs. NFL.com final report Jan 1"
    }
   ],
-  "notes": "4 PM check Jan 1. Ruled out for Sunday today: DJ Moore, Dawson Knox, Carnell Tate, Mike Washington Jr., Ian Thomas, Sam Roush. CeeDee Lamb is Doubtful. Jahmyr Gibbs practiced Friday and is Questionable. Christian McCaffrey was not seen at Friday practice and stays Doubtful. Colby Parkinson, Pat Freiermuth and Denzel Boston have no designation, so their flags are off. Trey McBride practiced in full Friday but has no final status yet. Drake London, Kyle Pitts and Barion Brown have no designation on the final ATL and NO reports, so their flags are off."
+  "notes": "Morning check Jan 2, from the NFL.com final report for every team but HOU and GB, who play Monday and file tonight. New Out: Christian McCaffrey, Mike Evans, Deebo Samuel Sr., DeVonta Smith, Darren Waller, Will Shipley, Keleki Latu, Kedon Slovis. Off the list with a full Friday practice and no designation: Zach Charbonnet, Trey McBride, Kyle Williams, Darnell Mooney, Robert Tonyan, Tyler Goodson. Washington elevated Jauan Jennings for today."
  },
  "nba": {
   "flags": [
    {
-    "player": "Justin Champagnie",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Kyshawn George",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Right Groin Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Tristan Vukcevic",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Left Hip Impingement. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jamir Watkins",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Left ACL Surgery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Anthony Davis",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Traded to Golden State, so he does not play for Washington tonight. ESPN Dec 29 to Jan 1. Not on the Washington report"
-   },
-   {
-    "player": "Will Riley",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Migraine. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Anthony Gill",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Not with team. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Draymond Green",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Trade pending. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Moses Moody",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Trade pending. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Kristaps Porzingis",
-    "team": "WSH",
-    "status": "Out",
-    "note": "Trade pending. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "De'Aaron Fox",
-    "team": "SA",
-    "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Keldon Johnson",
-    "team": "SA",
-    "status": "Out",
-    "note": "Right Hamstring Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jayden Quaintance",
-    "team": "SA",
-    "status": "Out",
-    "note": "Right Knee Surgery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Stephon Castle",
-    "team": "SA",
-    "status": "Out",
-    "note": "Rest. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Julian Champagnie",
-    "team": "SA",
-    "status": "Out",
-    "note": "Rest. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Scottie Barnes",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Right Knee Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Trayce Jackson-Davis",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Kawhi Leonard",
-    "team": "TOR",
-    "status": "Out",
-    "note": "Left Knee Surgery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jakob Poeltl",
-    "team": "TOR",
+    "player": "Jarrett Allen",
+    "team": "CLE",
     "status": "Questionable",
-    "note": "Right Rib Contusion. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right Knee Injury Management. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Immanuel Quickley",
-    "team": "TOR",
+    "player": "Nae'Qwan Tomlin",
+    "team": "CLE",
+    "status": "Out",
+    "note": "Low Back Stress Reaction. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jaylon Tyson",
+    "team": "CLE",
     "status": "Questionable",
-    "note": "Right Finger Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right Ankle Injury Management. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Bradley Beal",
-    "team": "LAC",
+    "player": "Kon Knueppel",
+    "team": "CHA",
     "status": "Out",
-    "note": "Right Knee Injury Management. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left Hamstring Strain. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Jordan Miller",
-    "team": "LAC",
+    "player": "Coby White",
+    "team": "CHA",
     "status": "Out",
-    "note": "Left Rotator Cuff Surgery. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left Groin Strain. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Baba Miller",
-    "team": "LAC",
-    "status": "Out",
-    "note": "Illness. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Darius Garland",
-    "team": "LAC",
-    "status": "Out",
-    "note": "Left Ankle Injury Management. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "John Collins",
-    "team": "DET",
-    "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Cade Cunningham",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Tendinopathy. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Taurean Prince",
-    "team": "DET",
-    "status": "Out",
-    "note": "Right Knee Arthroscopy. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Franz Wagner",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Left Ankle Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Noah Penda",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Right Hamstring Tear. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jonathan Isaac",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Paolo Banchero",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Right High Ankle Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Goga Bitadze",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Left Pectoral Tendon Rupture. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Izaiyah Nelson",
-    "team": "ORL",
-    "status": "Out",
-    "note": "Left Ankle Injury Recovery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Kentavious Caldwell-Pope",
-    "team": "PHI",
+    "player": "OG Anunoby",
+    "team": "NY",
     "status": "Questionable",
-    "note": "Left Toe Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left Toe Sprain. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "VJ Edgecombe",
-    "team": "PHI",
+    "player": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "note": "Right Foot Soreness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Mohamed Diawara",
+    "team": "NY",
+    "status": "Out",
+    "note": "Left Calf Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Miles McBride",
+    "team": "NY",
+    "status": "Out",
+    "note": "Left Athletic Pubalgia. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Landry Shamet",
+    "team": "NY",
+    "status": "Doubtful",
+    "note": "Right Shoulder Soreness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Kris Dunn",
+    "team": "DEN",
+    "status": "Out",
+    "note": "League Suspension. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Rui Hachimura",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Illness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Derrick Jones Jr.",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Right Adductor Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "note": "Left Thumb Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Tim Hardaway Jr.",
+    "team": "MIA",
     "status": "Questionable",
-    "note": "Lumbar Spine Contusion. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Head Illness. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Ariel Hukporti",
-    "team": "PHI",
-    "status": "Out",
-    "note": "Right Achilles Tear. NBA official report Jan 1, 4:00 PM ET"
+    "player": "Pelle Larsson",
+    "team": "MIA",
+    "status": "Probable",
+    "note": "Left Ankle Soreness. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Jaime Jaquez Jr.",
-    "team": "MIL",
-    "status": "Out",
-    "note": "Left Ankle Synovitis. NBA official report Jan 1, 4:00 PM ET"
+    "player": "Saddiq Bey",
+    "team": "NO",
+    "status": "Probable",
+    "note": "Illness. NBA official report Jan 2, 9:00 AM ET"
    },
    {
-    "player": "Myles Turner",
-    "team": "MIL",
+    "player": "Herbert Jones",
+    "team": "NO",
+    "status": "Questionable",
+    "note": "Right Ankle Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "team": "NO",
+    "status": "Questionable",
+    "note": "Illness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Zion Williamson",
+    "team": "NO",
+    "status": "Probable",
+    "note": "Lower Back Pain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Joan Beringer",
+    "team": "MIN",
     "status": "Out",
-    "note": "Right MCL Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left Knee Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Anthony Edwards",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Knee Arthroscopy. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Bones Hyland",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Ankle Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "team": "MIN",
+    "status": "Out",
+    "note": "Right Shoulder Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "status": "Questionable",
+    "note": "Left Wrist Contusion. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left Hamstring Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Quenton Jackson",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left 5th Metatarsal Fracture. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Ben Sheppard",
+    "team": "IND",
+    "status": "Out",
+    "note": "Left Meniscus Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Foot Fracture. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jalen Johnson",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Ankle Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jock Landale",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Knee Inflammation. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Asa Newell",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Great Toe Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Henri Veesaar",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Right ACL Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Aaron Wiggins",
+    "team": "ATL",
+    "status": "Out",
+    "note": "Left Achilles Tendinitis. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Walker Kessler",
+    "team": "LAL",
+    "status": "Questionable",
+    "note": "Illness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Josh Giddey",
+    "team": "CHI",
+    "status": "Questionable",
+    "note": "Right Low Back Spasms. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jalen Smith",
+    "team": "CHI",
+    "status": "Out",
+    "note": "Left Calf Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Chet Holmgren",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Right Knee Injury Recovery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Ajay Mitchell",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Knee ACL and MCL Tear. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Thomas Sorber",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Right Knee Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Cason Wallace",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Shoulder Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jalen Williams",
+    "team": "OKC",
+    "status": "Out",
+    "note": "Left Ankle Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Nolan Traore",
+    "team": "BKN",
+    "status": "Out",
+    "note": "Right Hamstring Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Jimmy Butler III",
+    "team": "GS",
+    "status": "Out",
+    "note": "Right ACL Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Stephen Curry",
+    "team": "GS",
+    "status": "Probable",
+    "note": "Right Knee Contusion. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "De'Anthony Melton",
+    "team": "GS",
+    "status": "Out",
+    "note": "Left Knee Injury Management. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Gary Payton II",
+    "team": "GS",
+    "status": "Out",
+    "note": "Left Knee Injury Management. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Brandin Podziemski",
+    "team": "GS",
+    "status": "Out",
+    "note": "Left Oblique Tear. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Leaky Black",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Left Plantar Fasciitis. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "De'Andre Hunter",
+    "team": "SAC",
+    "status": "Questionable",
+    "note": "Right Hip Soreness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Ben Simmons",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Right Achilles Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Gabe Vincent",
+    "team": "SAC",
+    "status": "Out",
+    "note": "Right MCL Sprain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Dillon Brooks",
+    "team": "PHX",
+    "status": "Out",
+    "note": "Left Knee Tendon Strain. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Koa Peat",
+    "team": "PHX",
+    "status": "Out",
+    "note": "Left Ankle Boney Edema. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Mark Williams",
+    "team": "PHX",
+    "status": "Out",
+    "note": "Left Shoulder Surgery. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Vit Krejci",
+    "team": "POR",
+    "status": "Out",
+    "note": "Left Ankle Fracture. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Ja Morant",
+    "team": "POR",
+    "status": "Questionable",
+    "note": "Illness. NBA official report Jan 2, 9:00 AM ET"
+   },
+   {
+    "player": "Shaedon Sharpe",
+    "team": "POR",
+    "status": "Out",
+    "note": "Right Meniscus Surgery. NBA official report Jan 2, 9:00 AM ET"
    },
    {
     "player": "Cooper Flagg",
     "team": "DAL",
-    "status": "Doubtful",
-    "note": "Right Arm Contusion. NBA official report Jan 1, 4:00 PM ET"
+    "status": "Questionable",
+    "note": "Right arm contusion, missed Friday at HOU. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Daniel Gafford",
     "team": "DAL",
-    "status": "Doubtful",
-    "note": "Left Knee Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "status": "Questionable",
+    "note": "Left knee sprain, missed Friday at HOU. Team has not filed yet. ESPN Jan 2"
    },
    {
-    "player": "Jett Howard",
+    "player": "Caleb Martin",
     "team": "DAL",
-    "status": "Out",
-    "note": "Right Knee Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "status": "Questionable",
+    "note": "Left ankle contusion, missed Friday at HOU. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Kyrie Irving",
     "team": "DAL",
     "status": "Out",
-    "note": "Left Knee Injury Management. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left knee, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Tobi Lawal",
     "team": "DAL",
     "status": "Out",
-    "note": "Right Ankle Impingement. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right ankle, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Dereck Lively II",
     "team": "DAL",
     "status": "Out",
-    "note": "Right Foot Surgery. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Caleb Martin",
-    "team": "DAL",
-    "status": "Doubtful",
-    "note": "Left Ankle Contusion. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right foot surgery, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "P.J. Washington",
     "team": "DAL",
     "status": "Out",
-    "note": "Left Fourth Finger Sprain. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Left finger sprain, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
-    "player": "Tari Eason",
-    "team": "HOU",
-    "status": "Questionable",
-    "note": "Left IT Band Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Marcus Smart",
-    "team": "HOU",
-    "status": "Questionable",
-    "note": "Illness. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Devin Carter",
-    "team": "BOS",
+    "player": "Jett Howard",
+    "team": "DAL",
     "status": "Out",
-    "note": "Right Wrist Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Mitchell Robinson",
-    "team": "BOS",
-    "status": "Out",
-    "note": "Rest. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jayson Tatum",
-    "team": "BOS",
-    "status": "Out",
-    "note": "Rest. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right knee sprain, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Ace Bailey",
     "team": "UTAH",
-    "status": "Out",
-    "note": "Right Hip Soreness. NBA official report Jan 1, 4:00 PM ET"
+    "status": "Questionable",
+    "note": "Right hip soreness, missed Friday vs BOS. Team has not filed yet. ESPN Jan 2"
+   },
+   {
+    "player": "Jaxson Hayes",
+    "team": "UTAH",
+    "status": "Questionable",
+    "note": "Left knee tendinitis, missed Friday vs BOS. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Josh Green",
     "team": "UTAH",
     "status": "Out",
-    "note": "Right Ankle Sprain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Jaxson Hayes",
-    "team": "UTAH",
-    "status": "Out",
-    "note": "Left Knee Tendinitis. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right ankle sprain, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Jusuf Nurkic",
     "team": "UTAH",
     "status": "Out",
-    "note": "Right Foot Injury Management. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right foot, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
     "player": "Darryn Peterson",
     "team": "UTAH",
     "status": "Out",
-    "note": "Right Adductor Strain. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right adductor strain, ESPN lists him Out. Team has not filed yet. ESPN Jan 2"
    },
    {
-    "player": "Kyle Kuzma",
-    "team": "MIL",
-    "status": "Out",
-    "note": "Right External Oblique Strain. NBA official report Jan 1, 4:00 PM ET"
-   },
-   {
-    "player": "Ryan Rollins",
-    "team": "MIL",
+    "player": "Devin Carter",
+    "team": "BOS",
     "status": "Questionable",
-    "note": "Lumbar Spine Spasm. NBA official report Jan 1, 4:00 PM ET"
+    "note": "Right wrist sprain, missed Friday at UTAH. Team has not filed yet. ESPN Jan 2"
    }
   ],
-  "notes": "6 games tonight, first tip 5:00 PM ET. All statuses checked against the 4:00 PM ET NBA report, and every team playing tonight has filed. Alex Sarr is Available, so his flag is off. Tatum, Mitchell Robinson, Devin Carter and Will Riley moved to Out. Kyle Kuzma is Out and Ryan Rollins is Questionable. Anthony Davis is flagged only because the player file still lists him with Washington."
+  "notes": "10 games today, first tip 1:00 PM ET (CLE at CHA). From the 9:00 AM ET NBA report. Dallas, Utah and Boston played Friday and have not filed, so their flags come from ESPN and need the 4 PM check. Jayson Tatum and Mitchell Robinson sat Friday for rest and are not flagged. Stephen Curry is Probable."
  }
 }
